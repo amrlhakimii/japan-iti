@@ -300,7 +300,7 @@ const GEO = {
   "klia": "Check-in island A closes 11:15 PM for the 12:15 AM flight. Pray Maghrib and Isyak at the surau.",
   "narita2": "Pray Zohor + Asar (jamak) in the airport prayer room before meeting the van. Your driver takes you to the Airbnb door.",
   "nippori": "Change from the Keisei Skyliner to the JR Joban Line here. Use the station lifts.",
-  "kameari_stn": "The van drops you at the Airbnb door, so you do not need a train or walk. This pin marks the area (Kameari Station); buy water and easy breakfast nearby.",
+  "kameari_stn": "The van drops you at the Airbnb door, so you do not need a train or walk. The Airbnb is at 3-20-4 Kameari (125-0061). This pin marks Kameari Station only, so use Maps for the exact door; buy water and easy breakfast nearby.",
   "karemen": "Halal ramen in Kanda/Akihabara. If everyone is tired, pick a closer halal dinner or delivery.",
   "ginza_stn": "Use the lifts. Everything today is within about 10 minutes on foot from here.",
   "gu_ginza": "Pick two priority shops only. Everything else is a bonus.",

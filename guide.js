@@ -15,7 +15,7 @@ const dayGuide = [
       ["KLIA → Shanghai Pudong", "Flight MU8584", "At check-in ask for bags to be tagged all the way to Narita. Confirm the transfer rules for the connection."],
       ["Shanghai T1 → Narita T2", "Flight MU523", "Stay in Terminal 1 for the whole connection. Keep a feed, nappies and a change of clothes in the cabin bag."],
       ["Narita T2 → Kameari (Airbnb)", "Pre-booked private van (about 1 hour)", "Klook booking UYX696452 with Deren International, pickup after MU523 lands at 12:50. The driver waits 90 minutes free. Confirm a rear-facing baby seat and the meeting point with the operator."],
-      ["Airbnb arrival", "Van drops you at the door", "No train or walk needed. Follow the host's key or lockbox instructions."]
+      ["Airbnb arrival", "Van drops you at the door", "3-20-4 Kameari, Katsushika City, Tokyo 125-0061. No train or walk needed. Follow the host's key or lockbox instructions."]
     ],
     solat: [
       "Subuh (about 5:00 AM Shanghai time): pray at the gate area on a travel prayer mat, before sunrise at about 6:30.",
