@@ -15,7 +15,7 @@ const dayGuide = [
       ["KLIA → Shanghai Pudong", "Flight MU8584", "At check-in ask for bags to be tagged all the way to Narita. Confirm the transfer rules for the connection."],
       ["Shanghai T1 → Narita T2", "Flight MU523", "Stay in Terminal 1 for the whole connection. Keep a feed, nappies and a change of clothes in the cabin bag."],
       ["Narita T2 → Kameari (Airbnb)", "Pre-booked private van (about 1 hour)", "Klook booking UYX696452 with Deren International, pickup after MU523 lands at 12:50. The driver waits 90 minutes free. Confirm a rear-facing baby seat and the meeting point with the operator."],
-      ["Airbnb arrival", "Van drops you at the door", "3-20-4 Kameari, Katsushika City, Tokyo 125-0061. No train or walk needed. Follow the host's key or lockbox instructions."]
+      ["Airbnb arrival", "Van drops you at the door", "3-20-4 Kameari, Katsushika City, Tokyo 125-0061. No train or walk needed. Kameari Station is a 3-minute walk (220 m) away. Follow the host's key or lockbox instructions."]
     ],
     solat: [
       "Subuh (about 5:00 AM Shanghai time): pray at the gate area on a travel prayer mat, before sunrise at about 6:30.",
@@ -25,9 +25,9 @@ const dayGuide = [
   },
   { // Day 02 · Sat 28 Nov
     legs: [
-      ["Airbnb → Ginza", "JR Joban Line + Tokyo Metro", "About 40–50 min with one transfer. Typical route is Kameari → Ayase, then Chiyoda Line to Hibiya, then a 5–8 min walk to Ginza. Use station lifts. Taxi costs roughly ¥5,000–7,000 per car, so only use it if the baby is upset."],
+      ["Airbnb → Ginza", "Walk to Kameari, Joban Line to Kita-Senju, then Hibiya Line to Ginza", "The Airbnb is a 3-minute walk (220 m) from Kameari Station. About 35–45 min door to door with one change at Kita-Senju. Most Kameari trains run straight onto the Chiyoda Line, so there is usually no change at Ayase. Staying on to Hibiya Station also works: it is linked underground to Ginza. Use station lifts. Taxi roughly ¥5,000–7,000 per car."],
       ["Inside Ginza", "Walk", "Everything in the plan (shops, Tendon Itsuki, Matsuya, UNIQLO, Polène, Gyumon) is within about 10 minutes on foot. Do not take trains inside Ginza."],
-      ["Ginza → Airbnb", "Same route back", "Leave Gyumon by 8:00 PM and avoid a late crowded train."]
+      ["Ginza → Airbnb", "Hibiya Line to Kita-Senju, then Joban/Chiyoda Line to Kameari (about 35–45 min)", "Leave Gyumon by 8:00 PM and avoid a late crowded train."]
     ],
     solat: [
       "Subuh: pray at the Airbnb before breakfast. Sunrise is about 6:30 AM.",
@@ -37,10 +37,10 @@ const dayGuide = [
   },
   { // Day 03 · Sun 29 Nov
     legs: [
-      ["Airbnb → Ohi Racecourse (Oi Keibajo-mae)", "Train via Hamamatsucho and the Tokyo Monorail, or taxi", "About 1 hr 15 min by train. Taxi is roughly ¥10,000-12,000 per car, so use it only if needed. Check route lifts."],
+      ["Airbnb → Ohi Racecourse (Oi Keibajo-mae)", "Chiyoda Line to Hibiya, walk to JR Yurakucho, JR to Hamamatsucho, then Tokyo Monorail", "The Airbnb is a 3-minute walk (220 m) from Kameari Station. About 1 hr 5 min–1 hr 15 min door to door with two changes. Taxi is roughly ¥8,000–10,000 per car via the expressway, so use it only if needed. Check route lifts."],
       ["Ohi → Akihabara", "Monorail to Hamamatsucho, then JR Keihin-Tohoku Line", "About 45 min. Check lifts at both ends."],
       ["Akihabara shops and lunch", "Walk", "Electric Town, Chuo-dori and Yodobashi are all within about 10 minutes of each other."],
-      ["Akihabara → Airbnb", "JR Joban Line route (check your maps app) or taxi", "Leave by about 5:00-6:00 PM. Buy dinner near the Airbnb on the way."]
+      ["Akihabara → Airbnb", "Hibiya Line to Kita-Senju, then Joban/Chiyoda Line to Kameari", "About 30 min, then the 3-minute walk. Leave by about 5:00-6:00 PM. Buy dinner near the Airbnb on the way."]
     ],
     solat: [
       "Subuh: before leaving, about 5:00-6:30 AM.",
@@ -50,11 +50,11 @@ const dayGuide = [
   },
   { // Day 04 · Mon 30 Nov
     legs: [
-      ["Airbnb → Shibuya", "JR Joban Line + Chiyoda Line (or taxi)", "About 50–60 min with a transfer. Joban Line trains from Kameari run onto the Chiyoda Line, so check which stations you can reach without changing."],
+      ["Airbnb → Shibuya", "Chiyoda Line (straight from Kameari) to Omotesando, then one stop to Shibuya", "The Airbnb is a 3-minute walk (220 m) from Kameari Station. About 50–55 min door to door. Most Kameari trains run straight onto the Chiyoda Line, so the only change is at Omotesando. Leave by about 8:35 AM for Don Quijote at 9:30. For Harajuku (Palace, Cat Street) stay on to Meiji-jingumae instead, with no change. Taxi roughly ¥7,000–9,000 per car."],
       ["MEGA Don Quijote → streetwear loop → lunch", "Walk", "All in Shibuya. Don Quijote is near Shibuya Station. Master Chicken is in Udagawacho."],
       ["Shibuya → Tokyo Camii, Oyamacho", "Taxi (about 10 min)", "About ¥1,500 per car, so two cars. The mosque is a short walk from Yoyogi-Uehara Station. Check its opening hours and visiting rules first."],
       ["Tokyo Camii → Shibuya Sky", "Taxi (10 min)", "Book the Sky ticket for around 3:30–4:00 PM, with sunset at about 4:30 PM."],
-      ["Shibuya → Airbnb", "Train (about 55 min) or taxi", "Buy breakfast on the way."]
+      ["Shibuya → Airbnb", "Train (about 50–55 min, change at Omotesando onto the Chiyoda Line) or taxi", "Buy breakfast on the way."]
     ],
     solat: [
       "Zohor + Asar: jamak at Tokyo Camii after lunch, at about 2:10 PM. It is the one proper mosque on this trip, so plan to use it.",
@@ -63,7 +63,7 @@ const dayGuide = [
   },
   { // Day 05 · Tue 1 Dec
     legs: [
-      ["Airbnb → Tokyo Station", "Joban Line, Chiyoda Line, then walk (about 50 min)", "Joban Line to Ayase, Chiyoda Line to Otemachi, then walk to the Yaesu south side. Use lifts. Leave by 7:30 AM for the 9:50 AM bus. Two taxis cost roughly ¥8,000–10,000 per car if you prefer."],
+      ["Airbnb → Tokyo Station", "Joban Line to Kita-Senju, then JR Joban Line (Ueno-Tokyo Line) to Tokyo", "The Airbnb is a 3-minute walk (220 m) from Kameari Station. About 40–45 min door to door. This lands you on the JR side of Tokyo Station, a short walk to the Yaesu south bus terminal, unlike Otemachi which is a long underground walk with bags. Check that the train at Kita-Senju runs through to Tokyo (not terminating at Ueno). It is weekday rush hour, so leave by about 7:45 AM for the 9:50 AM bus. Two taxis cost roughly ¥6,000–8,000 per car if you prefer."],
       ["Tokyo Station → Kawaguchiko", "Klook highway bus (about 2 hr)", "JR Bus Expressway Bus Terminal, Yaesu south side. Arrive 30 minutes early with the Klook voucher. Suitcases go in the lower hold, so carry only overnight bags. Yamato can forward your main suitcases to Kyoto, so ask the Airbnb host."],
       ["Kawaguchiko Station → rental car", "Walk or short taxi", "The Toyota Fujikawaguchiko Shop is a 7-minute walk from the station. Fit the infant seat before leaving the lot."],
       ["Lawson → Lake Kawaguchi / Oishi Park → Airbnb", "Drive (about 10–20 min each)", "All close together. Oishi Park is about 15 minutes by car from the station."]
@@ -76,9 +76,9 @@ const dayGuide = [
   },
   { // Day 06 · Wed 2 Dec
     legs: [
-      ["Airbnb → Honcho Street → Arakura Shrine", "Drive (about 20–30 min, then 10 min)", "Both are in Fujiyoshida, so do them together. Check out of the Airbnb by 10:00 AM and keep the luggage in the car."],
+      ["Airbnb → Honcho Street → Arakura Shrine", "Drive (about 20–30 min, then 10 min)", "Both are in Fujiyoshida, so do them together. Leave the luggage at the Airbnb and come back to check out by 10:00 AM."],
       ["Arakura → Airbnb", "Drive (about 20–30 min)", "Back to the Airbnb to check out by 10:00 AM and load the overnight bags into the van."],
-      ["Airbnb → Mishima", "Drive one-way (about 1 hr 30 min)", "Leave by 10:30 AM. Refuel near Mishima, then return the van at the Toyota Mishima Shinkansen Ext. shop by 12:30 PM. Reservation 99951151400. Your brother drives, and must be registered as driver at pickup. He needs his passport, International Driving Permit and Malaysian licence."],
+      ["Airbnb → Mishima", "Drive one-way (about 1 hr 15 min–1 hr 30 min)", "Leave by 10:30 AM. Refuel near Mishima, then return the van at the Toyota Mishima Shinkansen Ext. shop by 12:30 PM. Reservation 99951151400. Your brother drives, and must be registered as driver at pickup. He needs his passport, International Driving Permit and Malaysian licence."],
       ["Toyota shop → Mishima Station", "Walk or short taxi", "Walk to the Shinkansen entrance with the overnight bags. Eat lunch near the station and keep a buffer for traffic."],
       ["Mishima → Kyoto", "Hikari 713 (about 1 hr 51 min)", "Leaves Mishima at 1:46 PM, reaches Kyoto at 3:37 PM. Car 13, seats 3A–3C and 4A–4C. Two taxis from Kyoto Station to the Airbnb, which is on the east side of the city."]
     ],
@@ -90,7 +90,7 @@ const dayGuide = [
   },
   { // Day 07 · Thu 3 Dec
     legs: [
-      ["Airbnb → Arashiyama", "JR via Kyoto Station, or taxi", "The Airbnb is in Yamashina Ward on the east side, so Arashiyama is on the far west side. By train about 45–60 min via Kyoto Station and the JR Sagano Line to Saga-Arashiyama. Taxi about 40 min (¥6,000+ per car). Leave by 7:30 AM."],
+      ["Airbnb → Arashiyama", "JR via Kyoto Station, or taxi", "The Airbnb is in Yamashina Ward on the east side, so Arashiyama is on the far west side. By train about 40–50 min: JR from Yamashina to Kyoto (about 5 min), then the JR Sagano Line to Saga-Arashiyama (about 15 min), plus the walk to Yamashina Station and the transfer. Taxi about 40 min (¥6,000+ per car). Leave by 7:30 AM."],
       ["Saga-Arashiyama → Bamboo Grove → Togetsukyo → Yoshiya → Kimono Forest", "Walk", "Order is closest to farthest. About 10 minutes between each. The Kimono Forest is at the Randen Arashiyama station."],
       ["Arashiyama → Airbnb", "JR + taxi or taxi", "Take a taxi if the baby is tired."]
     ],

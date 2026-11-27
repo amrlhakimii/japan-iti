@@ -23,9 +23,9 @@ const days = [
       ["9:10 AM–12:50 PM", "Flight Shanghai → Narita", "MU523 departs PVG T1 at 9:10 AM and lands at Narita T2 at 12:50 PM (Tokyo is 1 hour ahead), per your booking.", "Flight"],
       ["12:50–2:20 PM", "Immigration, luggage & Suica", "Open the Visit Japan Web QR code prepared before departure, then collect bags. Use digital Suica if your phone supports it; otherwise buy a physical IC card. Allow 90 minutes.", "Airport", [{ label: "Prepare arrival QR", url: "https://services.digital.go.jp/en/visit-japan-web/" }]],
       ["2:20–3:30 PM", "Private van, Narita T2 → Kameari", "Booked on Klook with Deren International (UYX696452). The driver tracks MU523 and waits 90 minutes from landing, then ¥2,000 per 30 minutes. About 1 hour to the Airbnb door. The voucher shows the T2 arrivals hall with counters A and B but does not say which one, so confirm the meeting point and a rear-facing baby seat with the operator beforehand. Max 9 passengers and 9 bags.", "Booked"],
-      ["4:30–5:00 PM", "Van drops you at the Airbnb", "The driver takes you to the Airbnb door, so there is no train or walk. Address: 3-20-4 Kameari, Katsushika City, Tokyo 125-0061. Follow the host's key or lockbox instructions. Maghrib starts at about 4:30 PM: pray it on arrival, and jamak it with Isyak after 6:00 PM if you prefer.", "Door-to-door", [{ label: "Open Airbnb in Maps", url: "https://www.google.com/maps/search/?api=1&query=3-20-4+Kameari+Katsushika+City+Tokyo+125-0061" }]],
+      ["4:30–5:00 PM", "Van drops you at the Airbnb", "The driver takes you to the Airbnb door, so there is no train or walk. Address: 3-20-4 Kameari, Katsushika City, Tokyo 125-0061, a 3-minute walk (220 m) from Kameari Station. Follow the host's key or lockbox instructions. Maghrib starts at about 4:30 PM: pray it on arrival, and jamak it with Isyak after 6:00 PM if you prefer.", "Door-to-door", [{ label: "Open Airbnb in Maps", url: "https://www.google.com/maps/search/?api=1&query=3-20-4+Kameari+Katsushika+City+Tokyo+125-0061" }]],
       ["5:00–6:30 PM", "Check in, feed & rest", "Unpack only the first-night essentials and let the baby settle.", "Rest"],
-      ["6:45–8:00 PM", "Dinner at Halal Karemen King", "The restaurant is in Kanda/Akihabara—not Ginza. If everyone is tired, switch to a closer halal dinner or delivery.", "Halal"],
+      ["6:45–8:00 PM", "Dinner at Halal Karemen King", "The restaurant is in Kanda/Akihabara, about 35 minutes each way (Joban Line to Kita-Senju, then Hibiya Line to Akihabara). If everyone is tired, switch to a closer halal dinner or delivery.", "Halal"],
       ["8:30 PM", "Convenience-store breakfast", "Pick up water, fruit, yoghurt, bread and easy snacks near the Airbnb.", "Flexible"]
     ],
     tip: "Best arrival choice: private door-to-door transfer for a larger group, but ask in writing whether an age-appropriate baby seat is provided. The van takes you to the Airbnb door, so you do not need trains or a walk on arrival."
@@ -38,7 +38,7 @@ const days = [
     lede: "Ginza works well with a stroller: wide pavements, department-store lifts, nursing rooms and plenty of indoor breaks.",
     events: [
       ["8:30 AM", "Breakfast at the Airbnb", "Eat before leaving and pack one feed plus a full baby change.", "Easy start"],
-      ["9:30 AM", "Train to Ginza", "Avoid rushing through peak transfers; use station lifts even if the route is slightly longer.", "Transit"],
+      ["9:15 AM", "Train to Ginza", "3-minute walk to Kameari, then Joban Line to Kita-Senju and Hibiya Line to Ginza, about 35–45 minutes. Use station lifts even if the route is slightly longer.", "Transit"],
       ["10:00 AM–12:30 PM", "Ginza shopping loop", "GU, Onitsuka Tiger and nearby stores. Choose two priority shops; treat everything else as a bonus.", "Stroller-friendly"],
       ["1:00 PM", "Lunch at Tendon Itsuki", "Ginza INZ 1, 2F. It can queue and does not usually take reservations, so one adult can line up while the other settles the baby.", "Halal"],
       ["2:00 PM", "Prayer at Matsuya Ginza", "Rooftop prayer room with wudu facilities. Reconfirm same-day access and department-store hours.", "Prayer"],
@@ -58,7 +58,7 @@ const days = [
     category: "tokyo",
     lede: "An early outdoor flea market at Ohi Racecourse, then the afternoon in Akihabara's big stores. Confirm the market is running before you leave, as it can be cancelled in rain.",
     events: [
-      ["8:00 AM", "Leave the Airbnb", "Feed the baby before you go and pack a full change and warm layers. Ohi is far from Kameari, about 1 hour 15 minutes by train, so a taxi is worth it if the baby is fussy. Bring cash.", "Early start"],
+      ["8:00 AM", "Leave the Airbnb", "Feed the baby before you go and pack a full change and warm layers. Walk 3 minutes to Kameari Station. Ohi is far, about 1 hour 5–15 minutes by train with two changes (Hibiya/Yurakucho and Hamamatsucho), so a taxi is worth it if the baby is fussy. Bring cash.", "Early start"],
       ["9:30–11:30 AM", "Ohi Racecourse Flea Market", "Tokyo's biggest flea market, at Oi Keibajo-mae Station (Tokyo Monorail). It is outdoors and cash-heavy. Use the carrier on the crowded rows. Check the organiser's page the night before for the date, hours (about 8:45 AM–2:15 PM) and any rain cancellation.", "Flea market", [{ label: "Ohi flea market info", url: "https://tokyocheapo.com/events/ohi-racecourse-flea-market/" }]],
       ["11:30 AM–12:30 PM", "Train to Akihabara", "Monorail to Hamamatsucho, then JR Keihin-Tohoku Line to Akihabara, about 45 minutes. Check the route for lifts. Feed on the train if you can.", "Transit"],
       ["12:30–1:30 PM", "Lunch, then Zohor + Asar (jamak)", "Halal Karemen King is in Kanda/Akihabara; go today if you skip it on arrival night, and reconfirm hours. Pray Zohor then Asar together (jamak taqdim). No prayer room is confirmed here, so use a portable mat in a quiet corner.", "Halal · Prayer"],
@@ -76,6 +76,7 @@ const days = [
     category: "tokyo",
     lede: "A compact Shibuya day with a dedicated streetwear loop, halal lunch, a proper reset and a pre-booked skyline moment near sunset.",
     events: [
+      ["8:35 AM", "Train to Shibuya", "3-minute walk to Kameari, then the Chiyoda Line straight to Omotesando and one stop to Shibuya, about 50–55 minutes.", "Transit"],
       ["9:30–10:30 AM", "MEGA Don Quijote Shibuya", "Shop from a list; the aisles are tight, so use a carrier and park or fold the stroller if requested.", "Shopping"],
       ["11:00 AM–1:00 PM", "Shibuya streetwear loop", "Start at Kith Tokyo in Miyashita Park, then prioritise Stüssy Shibuya, Supreme Shibuya and BAPE Shibuya. Choose two or three must-visits so queues do not take over the day.", "Streetwear"],
       ["1:10–2:00 PM", "Lunch at Master Chicken", "Halal-certified casual lunch at 33-10 Udagawacho, B1F. Access may be awkward with a stroller.", "Halal"],
@@ -94,7 +95,7 @@ const days = [
     category: "fuji",
     lede: "Take the highway bus from Tokyo Station to Kawaguchiko, collect the van after lunch, then keep the first afternoon light and local.",
     events: [
-      ["7:30 AM", "Check out & travel to Tokyo Station", "Joban Line to Ayase, Chiyoda Line to Otemachi, then walk to Tokyo Station. About 50 minutes, so use the lifts. Carry only overnight bags, because the big suitcases are forwarded to Kyoto by Yamato.", "Travel"],
+      ["7:45 AM", "Check out & travel to Tokyo Station", "3-minute walk to Kameari, Joban Line to Kita-Senju, then the JR Joban Line (Ueno-Tokyo Line) through to Tokyo Station, about 40–45 minutes. This avoids the long underground walk from Otemachi. It is weekday rush hour, so use the lifts. Carry only overnight bags, because the big suitcases are forwarded to Kyoto by Yamato.", "Travel"],
       ["9:20–9:50 AM", "Find the highway bus terminal", "The JR Bus Expressway Bus Terminal is on the Yaesu south side. Reviewers say it is hard to find, so arrive 30 minutes early with the Klook voucher on your phone.", "Early arrival"],
       ["9:50–11:50 AM", "Highway bus to Kawaguchiko", "Bus 0115-01, about 2 hours, 6 adults, one Klook order (ref FSS898620). Seats 2A–2D and 3C–3D. Suitcases go in the lower hold. Traffic can add time, so keep the baby feed ready.", "Booked"],
       ["11:50 AM–12:30 PM", "Lunch near the station", "The Lawson is right outside Kawaguchiko Station. Eat nearby, and ask the Airbnb host about early bag drop before check-in.", "Reset"],
@@ -113,7 +114,7 @@ const days = [
     category: "fuji",
     lede: "See Fuji early, check out by 10:00, drive the van to Mishima, return it by 12:30 and take Hikari 713 at 1:46 PM to Kyoto.",
     events: [
-      ["7:15–8:00 AM", "Honcho Street", "Go early for lighter traffic and clearer Fuji views. Take photos only from the pavement and watch for vehicles. Check out of the Airbnb first and keep the luggage in the car.", "Early start"],
+      ["7:15–8:00 AM", "Honcho Street", "Go early for lighter traffic and clearer Fuji views. Take photos only from the pavement and watch for vehicles. Leave the luggage at the Airbnb: you come back to check out at 9:30.", "Early start"],
       ["8:15–9:15 AM", "Arakura Shrine base", "It is a few minutes from Honcho Street. Enjoy the lower shrine area. The famous pagoda viewpoint has roughly 400 steps—carrier only and optional.", "Optional climb"],
       ["9:30–10:00 AM", "Back to the Airbnb & check out", "Checkout is 10:00 AM. Load the van with the overnight bags and check that nothing is left behind.", "Checkout"],
       ["10:15 AM–12:00 PM", "Drive to Mishima", "About 1.5 hours. Leave by 10:30 AM at the latest. Your brother drives, so check the weather and road conditions first and use winter tyres. Refuel near Mishima before returning the van.", "Drive"],
