@@ -38,23 +38,24 @@ const dayGuide = [
   { // Day 03 · Sun 29 Nov
     legs: [
       ["Airbnb → Ohi Racecourse (Oi Keibajo-mae)", "Chiyoda Line to Hibiya, walk to JR Yurakucho, JR to Hamamatsucho, then Tokyo Monorail", "The Airbnb is a 3-minute walk (220 m) from Kameari Station. About 1 hr 5 min–1 hr 15 min door to door with two changes. Taxi is roughly ¥8,000–10,000 per car via the expressway, so use it only if needed. Check route lifts."],
-      ["Ohi → Akihabara", "Monorail to Hamamatsucho, then JR Keihin-Tohoku Line", "About 45 min. Check lifts at both ends."],
-      ["Akihabara shops and lunch", "Walk", "Electric Town, Chuo-dori and Yodobashi are all within about 10 minutes of each other."],
-      ["Akihabara → Airbnb", "Hibiya Line to Kita-Senju, then Joban/Chiyoda Line to Kameari", "About 30 min, then the 3-minute walk. Leave by about 5:00-6:00 PM. Buy dinner near the Airbnb on the way."]
+      ["Ohi → Asakusa", "Monorail to Hamamatsucho, walk to Daimon, then Toei Asakusa Line", "About 45 min. Daimon is a short walk from Hamamatsucho. Check lifts."],
+      ["Asakusa Station → Sensoji → river or Kappabashi", "Walk", "Sensoji is about 5 min from the station. Sumida River is 5 min; Kappabashi about 15 min."],
+      ["Asakusa → Airbnb", "Tobu Skytree Line to Kita-Senju, then Joban/Chiyoda Line to Kameari", "About 30 min, then the 3-minute walk. Sunday, so no rush hour."]
     ],
     solat: [
       "Subuh: before leaving, about 5:00-6:30 AM.",
-      "Zohor + Asar: jamak taqdim at lunch, about 12:30 PM. No prayer room is confirmed in Akihabara, so use a quiet corner with a portable mat. Reconfirm before you go.",
-      "Maghrib: about 4:30 PM in Akihabara or on the way home. Isyak at the Airbnb (jamak ta'khir) after dinner."
+      "Zohor + Asar: jamak taqdim at lunch in Asakusa, about 12:30 PM. No prayer room is confirmed, so use a quiet corner with a portable mat. Reconfirm before you go.",
+      "Maghrib: about 4:30 PM at Sensoji or on the way home. Isyak at the Airbnb (jamak ta'khir) after dinner."
     ]
   },
   { // Day 04 · Mon 30 Nov
     legs: [
-      ["Airbnb → Shibuya", "Chiyoda Line (straight from Kameari) to Omotesando, then one stop to Shibuya", "The Airbnb is a 3-minute walk (220 m) from Kameari Station. About 50–55 min door to door. Most Kameari trains run straight onto the Chiyoda Line, so the only change is at Omotesando. Leave by about 8:35 AM for Don Quijote at 9:30. For Harajuku (Palace, Cat Street) stay on to Meiji-jingumae instead, with no change. Taxi roughly ¥7,000–9,000 per car."],
-      ["MEGA Don Quijote → streetwear loop → lunch", "Walk", "All in Shibuya. Don Quijote is near Shibuya Station. Master Chicken is in Udagawacho."],
-      ["Shibuya → Tokyo Camii, Oyamacho", "Taxi (about 10 min)", "About ¥1,500 per car, so two cars. The mosque is a short walk from Yoyogi-Uehara Station. Check its opening hours and visiting rules first."],
+      ["Airbnb → Harajuku (Meiji-jingumae)", "Chiyoda Line straight from Kameari, no change", "The Airbnb is a 3-minute walk (220 m) from Kameari Station. About 45 min door to door. Leave at 9:30 AM, after the worst of the weekday rush. Taxi roughly ¥7,000–9,000 per car."],
+      ["Harajuku → Cat Street → Shibuya", "Walk (about 15–20 min, plus shopping)", "Cat Street is a pedestrian street from Harajuku to Shibuya. Palace is at the Harajuku end; Supreme, Kith (Miyashita Park), BAPE and Stüssy are at the Shibuya end. Family meets at Miyashita Park at about 12:50 PM."],
+      ["Shibuya → Master Chicken", "Walk", "In Udagawacho, a few minutes from Miyashita Park."],
+      ["Shibuya → Tokyo Camii, Oyamacho", "Taxi (about 10 min)", "About ¥1,500 per car, so two cars. Check its opening hours and visiting rules first."],
       ["Tokyo Camii → Shibuya Sky", "Taxi (10 min)", "Book the Sky ticket for around 3:30–4:00 PM, with sunset at about 4:30 PM."],
-      ["Shibuya → Airbnb", "Train (about 50–55 min, change at Omotesando onto the Chiyoda Line) or taxi", "Buy breakfast on the way."]
+      ["Shibuya → Airbnb", "Ginza/Hanzomon Line one stop to Omotesando, then Chiyoda Line straight to Kameari", "About 50–55 min. Leave at about 7:30 PM, after the evening rush. Buy breakfast near the Airbnb."]
     ],
     solat: [
       "Zohor + Asar: jamak at Tokyo Camii after lunch, at about 2:10 PM. It is the one proper mosque on this trip, so plan to use it.",

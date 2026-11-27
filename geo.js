@@ -96,22 +96,28 @@ const GEO = {
    "label": "Ohi Racecourse Flea Market (approx)",
    "kind": "shop"
   },
-  "akihabara_stn": {
-   "lat": 35.69803,
-   "lng": 139.77307,
-   "label": "Akihabara Electric Town",
+  "asakusa_stn": {
+   "lat": 35.7106,
+   "lng": 139.7967,
+   "label": "Asakusa Station",
    "kind": "transport"
   },
-  "gashapon": {
-   "lat": 35.6983,
-   "lng": 139.7716,
-   "label": "Gashapon Kaikan & Radio Kaikan (approx)",
-   "kind": "shop"
+  "sensoji": {
+   "lat": 35.71476,
+   "lng": 139.79669,
+   "label": "Sensoji & Nakamise-dori",
+   "kind": "sight"
   },
-  "yodobashi_akiba": {
-   "lat": 35.6988,
-   "lng": 139.7745,
-   "label": "Yodobashi Akiba (approx)",
+  "meiji_shrine": {
+   "lat": 35.6764,
+   "lng": 139.6993,
+   "label": "Meiji Shrine",
+   "kind": "sight"
+  },
+  "palace_tokyo": {
+   "lat": 35.6683,
+   "lng": 139.7071,
+   "label": "Palace Tokyo / Cat Street (approx)",
    "kind": "shop"
   },
   "donki_shibuya": {
@@ -311,11 +317,12 @@ const GEO = {
   "polene": "Allow queue time. One adult browses while the other takes a quiet stroller loop. Pin is approximate.",
   "gyumon": "6-12-1 Ginza, B1F. Reserve ahead and check the basement entrance for lifts. Pin is approximate.",
   "ohi_flea": "Outdoor and cash-heavy. Use the carrier. Check the organiser page for the date and rain cancellation. Pin is approximate.",
-  "akihabara_stn": "Use the Electric Town exit. Check lifts on your route and carry the baby where the stroller will not fit.",
-  "gashapon": "Narrow, multi-storey shops: use the carrier. Pin is approximate.",
-  "yodobashi_akiba": "Large store with lifts. Check for a baby room for a feed and nappy change. Pin is approximate.",
+  "asakusa_stn": "Toei Asakusa Line from Daimon arrives here. Home is the Tobu Skytree Line to Kita-Senju, then the Joban/Chiyoda Line to Kameari.",
+  "sensoji": "Very crowded on Sundays: use the carrier. Free entry. Lit up after sunset.",
+  "meiji_shrine": "Calm forest walk on gravel paths. Carrier is easier than the stroller.",
+  "palace_tokyo": "Streetwear from about 11 AM. Walk down Cat Street to Shibuya afterwards. Pin is approximate.",
   "donki_shibuya": "Tight aisles: use a carrier and park or fold the stroller if asked.",
-  "kith": "Start of the streetwear loop. Pick two or three must-visits. Pin is approximate.",
+  "kith": "In Miyashita Park, with a rooftop park on top: the family meeting point at about 12:50 PM. Pin is approximate.",
   "master_chicken": "Halal-certified lunch at 33-10 Udagawacho, B1F. Stroller access may be awkward. Pin is approximate.",
   "camii": "Tokyo's mosque. Pray Zohor + Asar (jamak) here at about 2:10 PM. Check opening hours and visiting rules first.",
   "crossing": "View once from street level. Do not repeat it with a stroller.",
@@ -372,20 +379,21 @@ const GEO = {
    "stay": "tokyo",
    "stops": [
     "ohi_flea",
-    "akihabara_stn",
-    "gashapon",
-    "yodobashi_akiba"
+    "asakusa_stn",
+    "sensoji"
    ]
   },
   {
    "stay": "tokyo",
    "stops": [
-    "donki_shibuya",
+    "meiji_shrine",
+    "palace_tokyo",
     "kith",
     "master_chicken",
     "camii",
     "crossing",
-    "shibuya_sky"
+    "shibuya_sky",
+    "donki_shibuya"
    ]
   },
   {

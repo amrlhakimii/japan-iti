@@ -54,39 +54,41 @@ const days = [
   {
     number: "Day 03",
     date: "Sun · 29 Nov",
-    title: "Flea market & Akihabara",
+    title: "Flea market & Asakusa",
     category: "tokyo",
-    lede: "An early outdoor flea market at Ohi Racecourse, then the afternoon in Akihabara's big stores. Confirm the market is running before you leave, as it can be cancelled in rain.",
+    lede: "An early outdoor flea market at Ohi Racecourse, then old Tokyo in Asakusa: Sensoji, Nakamise-dori and the temple at sunset. Confirm the market is running before you leave, as it can be cancelled in rain.",
     events: [
-      ["8:00 AM", "Leave the Airbnb", "Feed the baby before you go and pack a full change and warm layers. Walk 3 minutes to Kameari Station. Ohi is far, about 1 hour 5–15 minutes by train with two changes (Hibiya/Yurakucho and Hamamatsucho), so a taxi is worth it if the baby is fussy. Bring cash.", "Early start"],
+      ["8:00 AM", "Leave the Airbnb", "Walk 3 minutes to Kameari Station. Ohi is far, about 1 hour 5–15 minutes by train with two changes (Hibiya/Yurakucho and Hamamatsucho), so a taxi is worth it if the baby is fussy. Feed the baby first, pack a full change and warm layers, and bring cash.", "Early start"],
       ["9:30–11:30 AM", "Ohi Racecourse Flea Market", "Tokyo's biggest flea market, at Oi Keibajo-mae Station (Tokyo Monorail). It is outdoors and cash-heavy. Use the carrier on the crowded rows. Check the organiser's page the night before for the date, hours (about 8:45 AM–2:15 PM) and any rain cancellation.", "Flea market", [{ label: "Ohi flea market info", url: "https://tokyocheapo.com/events/ohi-racecourse-flea-market/" }]],
-      ["11:30 AM–12:30 PM", "Train to Akihabara", "Monorail to Hamamatsucho, then JR Keihin-Tohoku Line to Akihabara, about 45 minutes. Check the route for lifts. Feed on the train if you can.", "Transit"],
-      ["12:30–1:30 PM", "Lunch, then Zohor + Asar (jamak)", "Halal Karemen King is in Kanda/Akihabara; go today if you skip it on arrival night, and reconfirm hours. Pray Zohor then Asar together (jamak taqdim). No prayer room is confirmed here, so use a portable mat in a quiet corner.", "Halal · Prayer"],
-      ["1:30–3:00 PM", "Akihabara Electric Town", "Walk Chuo-dori. Browse Gashapon Kaikan, Radio Kaikan and Super Potato (retro games). Many shops are narrow and multi-storey, so use the carrier where the stroller will not fit.", "Shopping"],
-      ["3:00–4:00 PM", "Yodobashi Akiba & arcades", "A big store with lifts. Check for a nursing/baby room on arrival, and use it for a feed and nappy change. Leave arcades for anyone not carrying the baby.", "Indoor"],
-      ["4:30 PM", "Maghrib", "Pray Maghrib on time in a quiet corner, or on the train home.", "Prayer"],
-      ["5:00–6:30 PM", "Easy dinner or head home", "Pick the shortest queue, or buy dinner near the Airbnb on the way back. Isyak at home (jamak).", "Flexible"]
+      ["11:30 AM–12:15 PM", "Train to Asakusa", "Monorail to Hamamatsucho, walk to Daimon, then the Toei Asakusa Line straight to Asakusa, about 45 minutes. Check lifts at Daimon.", "Transit"],
+      ["12:15–1:30 PM", "Halal lunch, then Zohor + Asar (jamak)", "Search Halal Gourmet Japan or Google Maps for a halal place near Asakusa Station and reconfirm hours. Pray Zohor then Asar together (jamak taqdim). No prayer room is confirmed here, so use a portable mat in a quiet corner.", "Halal · Prayer"],
+      ["1:30–3:00 PM", "Kaminarimon, Nakamise-dori & Sensoji", "Walk under the giant lantern gate, along the snack and souvenir street to the main hall and pagoda. Free entry; omikuji fortunes are about ¥100. Very crowded on Sundays, so use the carrier. Check snack ingredients for halal.", "Sight"],
+      ["3:00–4:15 PM", "Choose one: Sumida River & Skytree view, or Kappabashi", "Walk to the riverside for the Tokyo Skytree view, or about 15 minutes to Kappabashi for Japanese knives, kitchenware and plastic food models (many shops close on Sundays, so check). Or simply rest in a café.", "Flexible"],
+      ["4:30 PM", "Sensoji at dusk & Maghrib", "The temple is lit up after sunset and quieter. Pray Maghrib on time in a quiet corner, or at home with Isyak (jamak).", "Prayer"],
+      ["5:00–6:00 PM", "Head home", "Tobu Skytree Line from Asakusa to Kita-Senju, then the Joban/Chiyoda Line to Kameari, about 30 minutes. Buy dinner near the Airbnb on the way.", "Home"]
     ],
-    tip: "If the flea market is cancelled, start at Akihabara late morning and add Asakusa (Sensoji, about 20-25 minutes away) in the afternoon. Bring cash for the flea market, and dress warmly as it is outdoors."
+    tip: "If the flea market is cancelled, have a slow morning and go straight to Asakusa for late morning. Bring cash for the market, and dress warmly as it is outdoors. Akihabara was covered on arrival night."
   },
   {
     number: "Day 04",
     date: "Mon · 30 Nov",
-    title: "Shibuya, at your pace",
+    title: "Harajuku & Shibuya",
     category: "tokyo",
-    lede: "A compact Shibuya day with a dedicated streetwear loop, halal lunch, a proper reset and a pre-booked skyline moment near sunset.",
+    lede: "Leave after the morning rush, start in Harajuku, shop your way down Cat Street to Shibuya, then halal lunch, prayer and Shibuya Sky at sunset. The family has their own easy options while the streetwear runs.",
     events: [
-      ["8:35 AM", "Train to Shibuya", "3-minute walk to Kameari, then the Chiyoda Line straight to Omotesando and one stop to Shibuya, about 50–55 minutes.", "Transit"],
-      ["9:30–10:30 AM", "MEGA Don Quijote Shibuya", "Shop from a list; the aisles are tight, so use a carrier and park or fold the stroller if requested.", "Shopping"],
-      ["11:00 AM–1:00 PM", "Shibuya streetwear loop", "Start at Kith Tokyo in Miyashita Park, then prioritise Stüssy Shibuya, Supreme Shibuya and BAPE Shibuya. Choose two or three must-visits so queues do not take over the day.", "Streetwear"],
+      ["9:30 AM", "Train to Harajuku", "3-minute walk to Kameari, then the Chiyoda Line straight to Meiji-jingumae (Harajuku) with no change, about 45 minutes. Leaving at 9:30 avoids the worst of the weekday rush.", "Transit"],
+      ["10:15–11:00 AM", "Meiji Shrine or Takeshita-dori", "Streetwear shops open around 11. Meiji Shrine is a calm forest walk on gravel paths (carrier better than stroller). Or take a quick look at Takeshita-dori, which is very crowded.", "Sight"],
+      ["11:00 AM–12:15 PM", "Harajuku streetwear: Palace & Cat Street", "Start at Palace Tokyo, then walk down Cat Street towards Shibuya, browsing on the way. Family break nearby: Kiddy Land (toys, Sanrio, Ghibli) on Omotesando, or the free rooftop terrace at Tokyu Plaza Omotesando for sitting and feeding.", "Streetwear"],
+      ["12:15–1:00 PM", "Shibuya streetwear: Supreme, Kith, BAPE, Stüssy", "At the bottom of Cat Street. Pick your must-haves so queues do not take over. Family break: the rooftop park at Miyashita Park (same building as Kith), or Shibuya Parco for the Pokémon Center and Nintendo Tokyo. Meet everyone at Miyashita Park at about 12:50 PM.", "Streetwear"],
       ["1:10–2:00 PM", "Lunch at Master Chicken", "Halal-certified casual lunch at 33-10 Udagawacho, B1F. Access may be awkward with a stroller.", "Halal"],
-      ["2:00–3:00 PM", "Prayer, feed & indoor rest", "Use a booked private room, suitable prayer space or a nearby family facility. Keep this block protected.", "Reset"],
+      ["2:00–3:00 PM", "Prayer, feed & indoor rest", "Taxi about 10 minutes to Tokyo Camii for Zohor + Asar (jamak), or use a suitable prayer space or family facility nearby. Keep this block protected.", "Reset"],
       ["3:00–3:20 PM", "Shibuya Crossing & Hachiko", "View once from street level; there is no need to repeat the crossing with a stroller.", "Icon"],
       ["3:30–5:00 PM", "Shibuya Sky", "Book a timed entry around sunset. Outdoor areas can close in bad weather; strollers must be stored, so bring the carrier.", "Book ahead", [{ label: "Book official ticket", url: "https://www.shibuya-scramble-square.com/sky/ticket/" }]],
-      ["5:00–6:00 PM", "Early dinner or return home", "Choose the option with the shortest queue. Buy breakfast on the way back.", "Flexible"],
-      ["7:00 PM", "Pack for Fuji", "Prepare one overnight bag and keep warm layers accessible for the next morning.", "Prep"]
+      ["5:00–7:00 PM", "MEGA Don Quijote & early dinner", "Don Quijote is open 24 hours, so shop now from a list; the aisles are tight, so use the carrier. Then an early dinner in Shibuya while the evening rush passes.", "Shopping"],
+      ["7:30 PM", "Train home", "Shibuya to Omotesando, then the Chiyoda Line straight to Kameari, about 50–55 minutes. After 7:30 the trains are calmer. Buy breakfast near the Airbnb.", "Home"],
+      ["8:30 PM", "Pack for Fuji", "Prepare one overnight bag and keep warm layers accessible for the next morning.", "Prep"]
     ],
-    tip: "Most streetwear stores open around 11 AM. Reconfirm hours and release-day entry rules; Supreme and other limited drops can involve queues or lotteries."
+    tip: "Most streetwear stores open around 11 AM. Reconfirm hours and release-day entry rules; Supreme, Palace and other limited drops can involve queues or lotteries. Share live locations so the family can meet you easily."
   },
   {
     number: "Day 05",
@@ -659,7 +661,7 @@ placesRoot.addEventListener("click", event => {
 
 applyPlaceFilters();
 
-const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Akiba", "Shibuya", "Fuji", "To Kyoto", "Kyoto", "To Osaka", "Osaka", "Osaka", "Home"];
+const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Kyoto", "To Osaka", "Osaka", "Osaka", "Home"];
 const dayRail = document.querySelector("[data-day-rail]");
 const dayCount = document.querySelector("[data-day-count]");
 const dayPrev = document.querySelector("[data-day-prev]");
