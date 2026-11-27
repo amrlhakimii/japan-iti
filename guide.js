@@ -37,15 +37,15 @@ const dayGuide = [
   },
   { // Day 03 · Sun 29 Nov
     legs: [
-      ["Airbnb → Akihabara", "JR Joban Line (check route in your maps app)", "About 30-40 min. Use station lifts. A taxi costs roughly ¥6,000-8,000 per car (two cars), so only use it if needed."],
+      ["Airbnb → Ohi Racecourse (Oi Keibajo-mae)", "Train via Hamamatsucho and the Tokyo Monorail, or taxi", "About 1 hr 15 min by train. Taxi is roughly ¥10,000-12,000 per car, so use it only if needed. Check route lifts."],
+      ["Ohi → Akihabara", "Monorail to Hamamatsucho, then JR Keihin-Tohoku Line", "About 45 min. Check lifts at both ends."],
       ["Akihabara shops and lunch", "Walk", "Electric Town, Chuo-dori and Yodobashi are all within about 10 minutes of each other."],
-      ["Akihabara → Asakusa", "Train (about 20-25 min) or taxi", "Check the route for lifts. Taxi is about ¥2,000 per car."],
-      ["Asakusa → Airbnb", "Train or taxi", "Leave by about 5:00-6:00 PM. Buy dinner near the Airbnb on the way."]
+      ["Akihabara → Airbnb", "JR Joban Line route (check your maps app) or taxi", "Leave by about 5:00-6:00 PM. Buy dinner near the Airbnb on the way."]
     ],
     solat: [
       "Subuh: before leaving, about 5:00-6:30 AM.",
       "Zohor + Asar: jamak taqdim at lunch, about 12:30 PM. No prayer room is confirmed in Akihabara, so use a quiet corner with a portable mat. Reconfirm before you go.",
-      "Maghrib: about 4:30 PM near Sensoji, or on the way home. Isyak at the Airbnb (jamak ta'khir) after dinner."
+      "Maghrib: about 4:30 PM in Akihabara or on the way home. Isyak at the Airbnb (jamak ta'khir) after dinner."
     ]
   },
   { // Day 04 · Mon 30 Nov

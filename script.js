@@ -54,21 +54,20 @@ const days = [
   {
     number: "Day 03",
     date: "Sun · 29 Nov",
-    title: "Akihabara & Asakusa",
+    title: "Flea market & Akihabara",
     category: "tokyo",
-    lede: "A slower Sunday close to home: a late start, a few hours in Akihabara's big stores with lifts and baby rooms, then Sensoji at golden hour before an early night.",
+    lede: "An early outdoor flea market at Ohi Racecourse, then the afternoon in Akihabara's big stores. Confirm the market is running before you leave, as it can be cancelled in rain.",
     events: [
-      ["9:00 AM", "Slow breakfast at the Airbnb", "No rush after Saturday. Feed the baby and pack a full change and a feed.", "Easy start"],
-      ["10:15–11:00 AM", "Train to Akihabara", "Check the route in your maps app, ideally one with lifts at both ends. Akihabara Electric Town exit is the closest to the shops. A taxi is an option if the baby is fussy.", "Transit"],
-      ["11:00 AM–12:30 PM", "Akihabara Electric Town", "Walk Chuo-dori. Browse Gashapon Kaikan, Radio Kaikan and Super Potato (retro games). Many shops are narrow and multi-storey, so use the carrier where the stroller will not fit.", "Shopping"],
+      ["8:00 AM", "Leave the Airbnb", "Feed the baby before you go and pack a full change and warm layers. Ohi is far from Kameari, about 1 hour 15 minutes by train, so a taxi is worth it if the baby is fussy. Bring cash.", "Early start"],
+      ["9:30–11:30 AM", "Ohi Racecourse Flea Market", "Tokyo's biggest flea market, at Oi Keibajo-mae Station (Tokyo Monorail). It is outdoors and cash-heavy. Use the carrier on the crowded rows. Check the organiser's page the night before for the date, hours (about 8:45 AM–2:15 PM) and any rain cancellation.", "Flea market", [{ label: "Ohi flea market info", url: "https://tokyocheapo.com/events/ohi-racecourse-flea-market/" }]],
+      ["11:30 AM–12:30 PM", "Train to Akihabara", "Monorail to Hamamatsucho, then JR Keihin-Tohoku Line to Akihabara, about 45 minutes. Check the route for lifts. Feed on the train if you can.", "Transit"],
       ["12:30–1:30 PM", "Lunch, then Zohor + Asar (jamak)", "Halal Karemen King is in Kanda/Akihabara; go today if you skip it on arrival night, and reconfirm hours. Pray Zohor then Asar together (jamak taqdim). No prayer room is confirmed here, so use a portable mat in a quiet corner.", "Halal · Prayer"],
-      ["1:30–2:30 PM", "Yodobashi Akiba & arcades", "A big department-style store with lifts. Check for a nursing/baby room on arrival, and use it for a feed and nappy change. Leave arcades for anyone not carrying the baby.", "Indoor"],
-      ["2:30–3:15 PM", "Train to Asakusa", "About 20–25 minutes. Take a taxi if everyone is tired.", "Transit"],
-      ["3:15–4:30 PM", "Sensoji & Nakamise-dori", "Kaminarimon, the shopping street and the main hall. Crowded on Sundays; use the carrier and skip long queues. Sunset is about 4:30 PM, so catch the temple in warm light.", "Sight"],
-      ["4:30–5:00 PM", "Maghrib near Asakusa", "Pray Maghrib on time in a quiet corner or wherever you find a room. No prayer room is confirmed; reconfirm before you go.", "Prayer"],
-      ["5:00–6:00 PM", "Easy dinner or head home", "Pick the shortest queue, or buy dinner near the Airbnb on the way back. Isyak can wait until home (jamak).", "Flexible"]
+      ["1:30–3:00 PM", "Akihabara Electric Town", "Walk Chuo-dori. Browse Gashapon Kaikan, Radio Kaikan and Super Potato (retro games). Many shops are narrow and multi-storey, so use the carrier where the stroller will not fit.", "Shopping"],
+      ["3:00–4:00 PM", "Yodobashi Akiba & arcades", "A big store with lifts. Check for a nursing/baby room on arrival, and use it for a feed and nappy change. Leave arcades for anyone not carrying the baby.", "Indoor"],
+      ["4:30 PM", "Maghrib", "Pray Maghrib on time in a quiet corner, or on the train home.", "Prayer"],
+      ["5:00–6:30 PM", "Easy dinner or head home", "Pick the shortest queue, or buy dinner near the Airbnb on the way back. Isyak at home (jamak).", "Flexible"]
     ],
-    tip: "Sunday is the busiest day for Akihabara and Asakusa. If the baby is struggling, drop Asakusa and finish after Yodobashi. Kamakura has been removed from the plan; if you want it back, a weekday morning in Tokyo is the best fit."
+    tip: "If the flea market is cancelled, start at Akihabara late morning and add Asakusa (Sensoji, about 20-25 minutes away) in the afternoon. Bring cash for the flea market, and dress warmly as it is outdoors."
   },
   {
     number: "Day 04",
@@ -659,7 +658,7 @@ placesRoot.addEventListener("click", event => {
 
 applyPlaceFilters();
 
-const dayShort = ["KLIA", "Tokyo", "Ginza", "Akiba", "Shibuya", "Fuji", "To Kyoto", "Kyoto", "To Osaka", "Osaka", "Osaka", "Home"];
+const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Akiba", "Shibuya", "Fuji", "To Kyoto", "Kyoto", "To Osaka", "Osaka", "Osaka", "Home"];
 const dayRail = document.querySelector("[data-day-rail]");
 const dayCount = document.querySelector("[data-day-count]");
 const dayPrev = document.querySelector("[data-day-prev]");

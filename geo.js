@@ -90,6 +90,12 @@ const GEO = {
    "label": "Tokyo Station",
    "kind": "transport"
   },
+  "ohi_flea": {
+   "lat": 35.5918,
+   "lng": 139.7456,
+   "label": "Ohi Racecourse Flea Market (approx)",
+   "kind": "shop"
+  },
   "akihabara_stn": {
    "lat": 35.69803,
    "lng": 139.77307,
@@ -107,18 +113,6 @@ const GEO = {
    "lng": 139.7745,
    "label": "Yodobashi Akiba (approx)",
    "kind": "shop"
-  },
-  "asakusa_stn": {
-   "lat": 35.7106,
-   "lng": 139.7967,
-   "label": "Asakusa Station",
-   "kind": "transport"
-  },
-  "sensoji": {
-   "lat": 35.71476,
-   "lng": 139.79669,
-   "label": "Sensoji & Nakamise-dori",
-   "kind": "sight"
   },
   "donki_shibuya": {
    "lat": 35.66045,
@@ -316,11 +310,10 @@ const GEO = {
   "uniqlo_ginza": "Explore a few floors, then take a coffee break. Do not try to cover the whole building.",
   "polene": "Allow queue time. One adult browses while the other takes a quiet stroller loop. Pin is approximate.",
   "gyumon": "6-12-1 Ginza, B1F. Reserve ahead and check the basement entrance for lifts. Pin is approximate.",
+  "ohi_flea": "Outdoor and cash-heavy. Use the carrier. Check the organiser page for the date and rain cancellation. Pin is approximate.",
   "akihabara_stn": "Use the Electric Town exit. Check lifts on your route and carry the baby where the stroller will not fit.",
   "gashapon": "Narrow, multi-storey shops: use the carrier. Pin is approximate.",
   "yodobashi_akiba": "Large store with lifts. Check for a baby room for a feed and nappy change. Pin is approximate.",
-  "asakusa_stn": "About 20-25 minutes from Akihabara. Taxi if everyone is tired.",
-  "sensoji": "Crowded on Sundays. Use the carrier and skip queues. Sunset is about 4:30 PM. Pray Maghrib here if you can find a quiet corner.",
   "donki_shibuya": "Tight aisles: use a carrier and park or fold the stroller if asked.",
   "kith": "Start of the streetwear loop. Pick two or three must-visits. Pin is approximate.",
   "master_chicken": "Halal-certified lunch at 33-10 Udagawacho, B1F. Stroller access may be awkward. Pin is approximate.",
@@ -379,11 +372,10 @@ const GEO = {
   {
    "stay": "tokyo",
    "stops": [
+    "ohi_flea",
     "akihabara_stn",
     "gashapon",
-    "yodobashi_akiba",
-    "asakusa_stn",
-    "sensoji"
+    "yodobashi_akiba"
    ]
   },
   {
