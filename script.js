@@ -23,12 +23,12 @@ const days = [
       ["9:10 AM–12:50 PM", "Flight Shanghai → Narita", "MU523 departs PVG T1 at 9:10 AM and lands at Narita T2 at 12:50 PM (Tokyo is 1 hour ahead), per your booking.", "Flight"],
       ["12:50–2:20 PM", "Immigration, luggage & Suica", "Open the Visit Japan Web QR code prepared before departure, then collect bags. Use digital Suica if your phone supports it; otherwise buy a physical IC card. Allow 90 minutes.", "Airport", [{ label: "Prepare arrival QR", url: "https://services.digital.go.jp/en/visit-japan-web/" }]],
       ["2:20–3:30 PM", "Private van, Narita T2 → Kameari", "Booked on Klook with Deren International (UYX696452). The driver tracks MU523 and waits 90 minutes from landing, then ¥2,000 per 30 minutes. About 1 hour to the Airbnb door. The voucher shows the T2 arrivals hall with counters A and B but does not say which one, so confirm the meeting point and a rear-facing baby seat with the operator beforehand. Max 9 passengers and 9 bags.", "Booked"],
-      ["4:30–5:00 PM", "Kameari Station → Airbnb", "Short walk or taxi. Maghrib starts at about 4:30 PM: pray it on arrival, and jamak it with Isyak after 6:00 PM if you prefer.", "Low walking"],
+      ["4:30–5:00 PM", "Van drops you at the Airbnb", "The driver takes you to the Airbnb door, so there is no train or walk. Follow the host's key or lockbox instructions. Maghrib starts at about 4:30 PM: pray it on arrival, and jamak it with Isyak after 6:00 PM if you prefer.", "Door-to-door"],
       ["5:00–6:30 PM", "Check in, feed & rest", "Unpack only the first-night essentials and let the baby settle.", "Rest"],
       ["6:45–8:00 PM", "Dinner at Halal Karemen King", "The restaurant is in Kanda/Akihabara—not Ginza. If everyone is tired, switch to a closer halal dinner or delivery.", "Halal"],
       ["8:30 PM", "Convenience-store breakfast", "Pick up water, fruit, yoghurt, bread and easy snacks near the Airbnb.", "Flexible"]
     ],
-    tip: "Best arrival choice: private door-to-door transfer for a larger group, but ask in writing whether an age-appropriate baby seat is provided. Otherwise Skyliner plus Joban Line is much cheaper."
+    tip: "Best arrival choice: private door-to-door transfer for a larger group, but ask in writing whether an age-appropriate baby seat is provided. The van takes you to the Airbnb door, so you do not need trains or a walk on arrival."
   },
   {
     number: "Day 02",

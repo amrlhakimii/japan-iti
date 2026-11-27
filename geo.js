@@ -298,9 +298,9 @@ const GEO = {
  },
  "notes": {
   "klia": "Check-in island A closes 11:15 PM for the 12:15 AM flight. Pray Maghrib and Isyak at the surau.",
-  "narita2": "Pray Zohor + Asar (jamak) in the airport prayer room before the train. Buy the Skyliner ticket at the Keisei counter.",
+  "narita2": "Pray Zohor + Asar (jamak) in the airport prayer room before meeting the van. Your driver takes you to the Airbnb door.",
   "nippori": "Change from the Keisei Skyliner to the JR Joban Line here. Use the station lifts.",
-  "kameari_stn": "Short walk or taxi to the Airbnb. Buy water and easy breakfast near here.",
+  "kameari_stn": "The van drops you at the Airbnb door, so you do not need a train or walk. This pin marks the area (Kameari Station); buy water and easy breakfast nearby.",
   "karemen": "Halal ramen in Kanda/Akihabara. If everyone is tired, pick a closer halal dinner or delivery.",
   "ginza_stn": "Use the lifts. Everything today is within about 10 minutes on foot from here.",
   "gu_ginza": "Pick two priority shops only. Everything else is a bonus.",
@@ -351,7 +351,6 @@ const GEO = {
    "stay": "tokyo",
    "stops": [
     "narita2",
-    "nippori",
     "kameari_stn",
     "karemen"
    ]
