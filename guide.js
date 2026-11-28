@@ -40,12 +40,13 @@ const dayGuide = [
       ["Airbnb → Ohi Racecourse (Oi Keibajo-mae)", "Chiyoda Line to Hibiya, walk to JR Yurakucho, JR to Hamamatsucho, then Tokyo Monorail", "The Airbnb is a 3-minute walk (220 m) from Kameari Station. About 1 hr 5 min–1 hr 15 min door to door with two changes. Taxi is roughly ¥8,000–10,000 per car via the expressway, so use it only if needed. Check route lifts."],
       ["Ohi → Asakusa", "Monorail to Hamamatsucho, walk to Daimon, then Toei Asakusa Line", "About 45 min. Daimon is a short walk from Hamamatsucho. Check lifts."],
       ["Asakusa Station → Sensoji → river or Kappabashi", "Walk", "Sensoji is about 5 min from the station. Sumida River is 5 min; Kappabashi about 15 min."],
-      ["Asakusa → Airbnb", "Tobu Skytree Line to Kita-Senju, then Joban/Chiyoda Line to Kameari", "About 30 min, then the 3-minute walk. Sunday, so no rush hour."]
+      ["Baby group: Airbnb → Asakusa", "Joban/Chiyoda Line to Kita-Senju, then Tobu Skytree Line, or taxi", "Leave at about 11:30 AM. About 30–35 min by train; taxi roughly ¥3,500–4,500 (about 8 km). Meet at Shunpudou for lunch."],
+      ["Asakusa → Airbnb", "Tobu Skytree Line to Kita-Senju, then Joban/Chiyoda Line to Kameari", "After dinner at Sushi Ken, about 6:30 PM. About 30 min, then the 3-minute walk. Sunday, so no rush hour."]
     ],
     solat: [
       "Subuh: before leaving, about 5:00-6:30 AM.",
       "Zohor + Asar: jamak taqdim at lunch at Shunpudou (2-6-11 Asakusa), about 12:30 PM. It lists a prayer space with a mat and wudu sink, so ask staff. Reconfirm before you go.",
-      "Maghrib: about 4:30 PM at Sensoji or on the way home. Isyak at the Airbnb (jamak ta'khir) after dinner."
+      "Maghrib: about 4:30 PM at Sensoji, or at Sushi Ken if they have a prayer space. Isyak at the Airbnb (jamak ta'khir) after dinner."
     ]
   },
   { // Day 04 · Mon 30 Nov

@@ -108,6 +108,12 @@ const GEO = {
    "label": "Shunpudou halal lunch (approx)",
    "kind": "food"
   },
+  "sushi_ken": {
+   "lat": 35.7109,
+   "lng": 139.7943,
+   "label": "Asakusa Sushi Ken (approx)",
+   "kind": "food"
+  },
   "sensoji": {
    "lat": 35.71476,
    "lng": 139.79669,
@@ -325,6 +331,7 @@ const GEO = {
   "ohi_flea": "Outdoor and cash-heavy. Use the carrier. Check the organiser page for the date and rain cancellation. Pin is approximate.",
   "asakusa_stn": "Toei Asakusa Line from Daimon arrives here. Home is the Tobu Skytree Line to Kita-Senju, then the Joban/Chiyoda Line to Kameari.",
   "shunpudou": "Halal wagyu ramen and beef cutlet, 2-6-11 Asakusa. Prayer space with wudu sink. Pin is approximate; use the Maps link.",
+  "sushi_ken": "Halal sushi dinner from about 5 PM, near Asakusa Station Exit A1. Call 03-5246-6547 to confirm Sunday hours. Pin is approximate.",
   "sensoji": "Very crowded on Sundays: use the carrier. Free entry. Lit up after sunset.",
   "meiji_shrine": "Calm forest walk on gravel paths. Carrier is easier than the stroller.",
   "palace_tokyo": "Streetwear from about 11 AM. Walk down Cat Street to Shibuya afterwards. Pin is approximate.",
@@ -388,7 +395,8 @@ const GEO = {
     "ohi_flea",
     "asakusa_stn",
     "shunpudou",
-    "sensoji"
+    "sensoji",
+    "sushi_ken"
    ]
   },
   {
