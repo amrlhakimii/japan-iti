@@ -44,7 +44,7 @@ const dayGuide = [
     ],
     solat: [
       "Subuh: before leaving, about 5:00-6:30 AM.",
-      "Zohor + Asar: jamak taqdim at lunch in Asakusa, about 12:30 PM. No prayer room is confirmed, so use a quiet corner with a portable mat. Reconfirm before you go.",
+      "Zohor + Asar: jamak taqdim at lunch at Shunpudou (2-6-11 Asakusa), about 12:30 PM. It lists a prayer space with a mat and wudu sink, so ask staff. Reconfirm before you go.",
       "Maghrib: about 4:30 PM at Sensoji or on the way home. Isyak at the Airbnb (jamak ta'khir) after dinner."
     ]
   },
