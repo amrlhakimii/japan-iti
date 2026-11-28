@@ -409,7 +409,7 @@ const GEO = {
     "camii",
     "crossing",
     "shibuya_sky",
-    "donki_shibuya"
+    "gyumon"
    ]
   },
   {

@@ -57,7 +57,8 @@ const dayGuide = [
       ["Shibuya → Master Chicken", "Walk", "In Udagawacho, a few minutes from Miyashita Park."],
       ["Shibuya → Tokyo Camii, Oyamacho", "Taxi (about 10 min)", "About ¥1,500 per car, so two cars. Check its opening hours and visiting rules first."],
       ["Tokyo Camii → Shibuya Sky", "Taxi (10 min)", "Book the Sky ticket for around 3:30–4:00 PM, with sunset at about 4:30 PM."],
-      ["Shibuya → Airbnb", "Ginza/Hanzomon Line one stop to Omotesando, then Chiyoda Line straight to Kameari", "About 50–55 min. Leave at about 7:30 PM, after the evening rush. Buy breakfast near the Airbnb."]
+      ["Shibuya → Ginza (Gyumon dinner)", "Tokyo Metro Ginza Line, no change", "About 16 min. Gyumon is at 6-12-1 Ginza, a few minutes from Ginza Station."],
+      ["Ginza → Airbnb", "Hibiya Line to Kita-Senju, then Joban/Chiyoda Line to Kameari", "About 35–45 min. Leave at about 7:30 PM, after the evening rush. Buy breakfast near the Airbnb."]
     ],
     solat: [
       "Zohor + Asar: jamak at Tokyo Camii after lunch, at about 2:10 PM. It is the one proper mosque on this trip, so plan to use it.",

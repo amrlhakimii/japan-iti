@@ -47,7 +47,7 @@ const days = [
       ["After UNIQLO", "Dover Street Market Ginza", "Bought here on 28 Nov: a Palace Realtree cap and a BAPE x Dover Street Market Ginza T-shirt. DSMG is a few minutes from UNIQLO Ginza and stocks Palace, BAPE, Supreme and more across several floors.", "Bought"],
       ["4:30–5:30 PM", "Polène Ginza", "Allow queue time. One adult can browse while the other takes a quiet stroller loop.", "Shopping"],
       ["5:30–6:30 PM", "Unscheduled rest window", "Sit, feed or return early. This buffer protects the dinner plan.", "Rest"],
-      ["6:30–8:00 PM", "Dinner at Gyumon Ginza", "6-12-1 Ginza, B1F. Reserve ahead and check whether the basement entrance has lift access.", "Halal"],
+      ["6:30–8:00 PM", "Dinner at Gyumon Ginza", "Skipped on 28 Nov and moved to Monday 30 Nov. You also visited Don Quijote Ginza before going home.", "Moved"],
       ["8:00 PM", "Return to the Airbnb", "Skip extra shopping if the baby is overstimulated.", "Home"]
     ],
     tip: "Ginza’s pedestrian paradise may operate on weekend afternoons, but crossings can still be crowded. Department stores are your best base for lifts and baby rooms."
@@ -88,8 +88,9 @@ const days = [
       ["2:00–3:00 PM", "Prayer, feed & indoor rest", "Taxi about 10 minutes to Tokyo Camii for Zohor + Asar (jamak), or use a suitable prayer space or family facility nearby. Keep this block protected.", "Reset"],
       ["3:00–3:20 PM", "Shibuya Crossing & Hachiko", "View once from street level; there is no need to repeat the crossing with a stroller.", "Icon"],
       ["3:30–5:00 PM", "Shibuya Sky", "Book a timed entry around sunset. Outdoor areas can close in bad weather; strollers must be stored, so bring the carrier.", "Book ahead", [{ label: "Book official ticket", url: "https://www.shibuya-scramble-square.com/sky/ticket/" }]],
-      ["5:00–7:00 PM", "MEGA Don Quijote & early dinner", "Don Quijote is open 24 hours, so shop now from a list; the aisles are tight, so use the carrier. Then an early dinner in Shibuya while the evening rush passes.", "Shopping"],
-      ["7:30 PM", "Train home", "Shibuya to Omotesando, then the Chiyoda Line straight to Kameari, about 50–55 minutes. After 7:30 the trains are calmer. Buy breakfast near the Airbnb.", "Home"],
+      ["5:00–5:30 PM", "Ginza Line to Ginza", "Tokyo Metro Ginza Line straight from Shibuya to Ginza, about 16 minutes, no change. You already did Don Quijote in Ginza on Saturday, so MEGA Don Quijote Shibuya is optional (open 24 hours).", "Transit"],
+      ["5:30–7:00 PM", "Dinner at Gyumon Ginza", "Halal wagyu yakiniku at 6-12-1 Ginza, B1F, moved here from Saturday. Reserve ahead for 6 plus a baby, and check whether the basement entrance has lift access. Reconfirm hours and payment.", "Halal", [{ label: "Gyumon in Maps", url: "https://www.google.com/maps/search/?api=1&query=Halal+Gyumon+Ginza+6-12-1+Ginza+Chuo+Tokyo" }]],
+      ["7:30 PM", "Train home", "Hibiya Line from Ginza to Kita-Senju, then the Joban/Chiyoda Line to Kameari, about 35–45 minutes. After 7:30 the trains are calmer. Buy breakfast near the Airbnb.", "Home"],
       ["8:30 PM", "Pack for Fuji", "Prepare one overnight bag and keep warm layers accessible for the next morning.", "Prep"]
     ],
     tip: "Most streetwear stores open around 11 AM. Reconfirm hours and release-day entry rules; Supreme, Palace and other limited drops can involve queues or lotteries. Share live locations so the family can meet you easily."
