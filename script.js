@@ -44,6 +44,7 @@ const days = [
       ["2:00 PM", "Prayer at Matsuya Ginza", "Rooftop prayer room with wudu facilities. Reconfirm same-day access and department-store hours.", "Prayer"],
       ["2:30–3:00 PM", "Feed & nappy reset", "Use Matsuya or another department store’s family facilities before continuing.", "Baby reset"],
       ["3:00–4:15 PM", "UNIQLO Ginza & coffee", "Explore a few floors, then pause at the café rather than trying to cover the whole building.", "Indoor"],
+      ["After UNIQLO", "Dover Street Market Ginza", "Bought here on 28 Nov: a Palace Realtree cap and a BAPE x Dover Street Market Ginza T-shirt. DSMG is a few minutes from UNIQLO Ginza and stocks Palace, BAPE, Supreme and more across several floors.", "Bought"],
       ["4:30–5:30 PM", "Polène Ginza", "Allow queue time. One adult can browse while the other takes a quiet stroller loop.", "Shopping"],
       ["5:30–6:30 PM", "Unscheduled rest window", "Sit, feed or return early. This buffer protects the dinner plan.", "Rest"],
       ["6:30–8:00 PM", "Dinner at Gyumon Ginza", "6-12-1 Ginza, B1F. Reserve ahead and check whether the basement entrance has lift access.", "Halal"],
