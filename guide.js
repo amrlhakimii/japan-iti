@@ -51,6 +51,7 @@ const dayGuide = [
   },
   { // Day 04 · Mon 30 Nov
     legs: [
+      ["Airbnb → Yamato office or 7-Eleven (luggage)", "Walk or taxi, 8:15–9:15 AM", "Send the 8 suitcases for delivery to the Kyoto Airbnb on 1 Dec, morning (午前中). FamilyMart cannot do Yamato. Check the Yamato office opening time the night before."],
       ["Airbnb → Harajuku (Meiji-jingumae)", "Chiyoda Line straight from Kameari, no change", "The Airbnb is a 3-minute walk (220 m) from Kameari Station. About 45 min door to door. Leave at 9:30 AM, after the worst of the weekday rush. Taxi roughly ¥7,000–9,000 per car."],
       ["Harajuku → Cat Street → Shibuya", "Walk (about 15–20 min, plus shopping)", "Cat Street is a pedestrian street from Harajuku to Shibuya. Palace is at the Harajuku end; Supreme, Kith (Miyashita Park), BAPE and Stüssy are at the Shibuya end. Family meets at Miyashita Park at about 12:50 PM."],
       ["Shibuya → Master Chicken", "Walk", "In Udagawacho, a few minutes from Miyashita Park."],
