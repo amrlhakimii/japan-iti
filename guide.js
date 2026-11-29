@@ -84,7 +84,8 @@ const dayGuide = [
       ["Arakura → Airbnb", "Drive (about 20–30 min)", "Back to the Airbnb to check out by 10:00 AM and load the overnight bags into the van."],
       ["Airbnb → Mishima", "Drive one-way (about 1 hr 15 min–1 hr 30 min)", "Leave by 10:30 AM. Refuel near Mishima, then return the van at the Toyota Mishima Shinkansen Ext. shop by 12:30 PM. Reservation 99951151400. Your brother drives, and must be registered as driver at pickup. He needs his passport, International Driving Permit and Malaysian licence."],
       ["Toyota shop → Mishima Station", "Walk or short taxi", "Walk to the Shinkansen entrance with the overnight bags. Eat lunch near the station and keep a buffer for traffic."],
-      ["Mishima → Kyoto", "Hikari 713 (about 1 hr 51 min)", "Leaves Mishima at 1:46 PM, reaches Kyoto at 3:37 PM. Car 13, seats 3A–3C and 4A–4C. Two taxis from Kyoto Station to the Airbnb, which is on the east side of the city."]
+      ["Mishima → Kyoto", "Hikari 713 (about 1 hr 51 min)", "Leaves Mishima at 1:46 PM, reaches Kyoto at 3:37 PM. Car 13, seats 3A–3C and 4A–4C."],
+      ["Kyoto Station → Kyoto Airbnb (Yamashina)", "JR Biwako Line to Yamashina, then walk or short taxi (default); two taxis optional", "Only two suitcases and the stroller today. JR about 5 min, roughly ¥200 per adult. Taxi from the Hachijo-side rank about 20–25 min, roughly ¥3,000–4,000 per car, if it is cold, wet, crowded or everyone is tired."]
     ],
     solat: [
       "Subuh: before the 6:45 AM departure, about 5:00–6:30.",
@@ -106,9 +107,9 @@ const dayGuide = [
   },
   { // Day 08 · Fri 4 Dec
     legs: [
-      ["Kyoto Airbnb → Kyoto Station", "Taxi or train", "Check out by 10:00 AM. Two taxis for the group and luggage."],
-      ["Kyoto → Shin-Osaka", "Shinkansen (about 15 min) or JR Special Rapid (about 30 min)", "Shinkansen is faster. Both are good with a stroller."],
-      ["Osaka → Airbnb (Izuo, Taisho Ward)", "Taxi (about 20–25 min) or JR Loop Line to Taisho", "Check-in is after 16:00. Store bags in a coin locker or ask the host about early drop-off. Taxi is the sensible choice with luggage."]
+      ["Kyoto Airbnb → JR Yamashina Station", "Taxi (about 10 min)", "Leave at about 9:30 AM. Roughly ¥1,000–1,500 per car; budget four standard taxis for 6 adults, 1 infant, 9–10 suitcases and a stroller, with an infant car seat in one."],
+      ["JR Yamashina → JR Osaka", "JR Special Rapid (新快速), direct", "About 35–40 min, roughly ¥600–700 per adult on Suica, no reservation. Use the JR station, not the subway."],
+      ["JR Osaka Station → Osaka Airbnb (Izuo, Taisho Ward)", "Taxi (about 15–20 min)", "Roughly ¥2,500–3,500 per car, four cars. Drop the luggage early only if the host confirms; otherwise use Osaka Station coin lockers until check-in after 16:00."]
     ],
     solat: [
       "Subuh: before leaving, about 5:30–6:50.",
@@ -138,13 +139,13 @@ const dayGuide = [
   },
   { // Day 11 · Mon 7 Dec
     legs: [
-      ["Airbnb → Shin-Osaka", "Two pre-booked taxis (about 25 min)", "Leave at about 5:40 AM so you reach the station by about 6:10. Book them on 5 or 6 Dec through the host or the GO app, and confirm the night before."],
+      ["Airbnb → Shin-Osaka", "Pre-booked taxis (about 25 min)", "Pickup at about 5:00 AM, at the station by about 5:30. Roughly ¥3,500–4,500 per car, four standard taxis for 6 adults, 1 infant, 9–10 suitcases and a stroller (or fewer larger vehicles if confirmed), with an infant car seat in one. Book on 5 or 6 Dec and confirm the night before."],
       ["Shin-Osaka → Tokyo", "Shinkansen Nozomi (about 2.5 hr)", "Nozomi 68, 6:33 AM to 8:57 AM. Booked on Klook with reserved ordinary-car seats (Car 4, seats 5A–C and 6A–C) and QR-code boarding."],
       ["Tokyo Station → Narita", "Narita Express (about 1 hr)", "Narita Express 15, 10:03 AM to 10:54 AM, car 10. Booked on Klook. You have about 66 minutes after the Shinkansen lands, so use lifts, and exchange the QR slips at a JR East machine if your voucher says so."],
       ["Narita → Shanghai → KLIA", "Two flights", "The Shanghai connection is only 45 min, so ask for bags to be tagged through to KLIA."]
     ],
     solat: [
-      "Subuh: begins at about 5:25 AM, so pray at the Airbnb just before the 5:40 AM taxi, or on the Shinkansen. Check the exact time in Muslim Pro.",
+      "Subuh: begins at about 5:25 AM, after the 5:00 AM pickup, so pray at Shin-Osaka Station before the 6:33 train, or on the Shinkansen. Check the exact time in Muslim Pro.",
       "Zohor + Asar: jamak at the Narita prayer room at about 11:30 AM, after bag drop.",
       "Maghrib + Isyak: jamak on the Shanghai → KLIA flight or at the gate, before landing at 11:15 PM."
     ]

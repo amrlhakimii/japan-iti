@@ -128,7 +128,8 @@ const days = [
       ["12:30 PM", "Return the van at Mishima", "Toyota Mishima Shinkansen Ext. shop, due back at 12:30 PM. Aim to return it by about 12:00 to keep a buffer for the 1:46 PM train. Allow time for inspection and repacking.", "Car return"],
       ["12:45–1:30 PM", "Lunch & buffer near Mishima Station", "Eat near the station and keep this slack for traffic. If the drive runs late, the next Hikari 717 leaves at 3:46 PM.", "Buffer"],
       ["1:46–3:37 PM", "Hikari 713 Mishima → Kyoto", "About 1 h 51 min. Reserved ordinary car, 6 adults, Klook order 5603694494 (RM 1,767.49), QR boarding. Car 13, seats 3A–3C and 4A–4C, reservation 2931. Platform 5.", "Booked", [{ label: "Check trains", url: "https://smart-ex.jp/en/" }]],
-      ["4:15 PM", "Kyoto check-in", "Check-in opens at 3:00 PM. Take two taxis from Kyoto Station to avoid another luggage-heavy transfer.", "Low walking"],
+      ["3:40–4:30 PM", "Kyoto Station → Kyoto Airbnb", "Light load today: only two suitcases and the stroller, because the rest is forwarded by Yamato. Default is public transport: JR Biwako Line from Kyoto to Yamashina (about 5 minutes, roughly ¥200 per adult on Suica), then walk or a short taxi to 79-4 Yamada-cho, Kitakazan; check the walk in Google Maps first. Switch to two taxis from the Kyoto Station Hachijo-side rank (about 20–25 minutes, roughly ¥3,000–4,000 per car) if it is cold, raining, crowded or everyone is tired.", "Flexible"],
+      ["4:30 PM", "Kyoto check-in", "Check-in opens at 3:00 PM. Check that the Yamato suitcases have arrived (or are due 6–8 PM if delivery moved to 2 Dec).", "Check-in"],
       ["7:00 PM", "Simple dinner & early night", "Use a nearby halal restaurant or takeaway. Save Kyoto sightseeing for tomorrow.", "Rest"]
     ],
     tip: "Plan: one-way van to Mishima, then Hikari 713 at 1:46 PM. If the drive runs late, the next Hikari 717 leaves at 3:46 PM, and the Klook ticket is changeable. Fall back to the Fujikyu highway bus if the weather or roads look bad."
@@ -156,17 +157,17 @@ const days = [
     date: "Fri · 4 Dec",
     title: "Kyoto to Osaka",
     category: "transit",
-    lede: "Kyoto checkout is 10:00 and the Osaka Airbnb opens at 16:00, so this is a light travel day with a luggage plan for the gap.",
+    lede: "Taxi to JR Yamashina, the JR Special Rapid straight to Osaka, then taxis to the Airbnb. All the luggage travels with you today, so the plan keeps walking and transfers to a minimum.",
     events: [
       ["8:00 AM", "Slow breakfast & final pack", "Repack feeds, nappies and one change of clothes in the day bag. Leave the Kyoto annex tidy and follow the host's check-out instructions for the key.", "Easy start"],
-      ["By 10:00 AM", "Check out of Kyoto", "Checkout is before 10:00. Ask the host early if a later bag drop is possible.", "Checkout"],
-      ["10:30–11:30 AM", "Kyoto Station to Osaka", "Take a reserved Shinkansen to Shin-Osaka or the JR line to Osaka Station, with a taxi for any luggage-heavy leg.", "Short ride"],
-      ["12:00–2:00 PM", "Lunch, prayer & baby reset", "Eat near the station and confirm a halal-friendly option before arriving. Protect a full feed and nap window.", "Reset"],
-      ["2:00–4:00 PM", "Bridge the check-in gap", "Check-in is after 16:00. Use Airbnb luggage storage, station lockers or Yamato forwarding rather than carrying bags around.", "Luggage plan"],
+      ["9:30 AM", "Check out & taxis to JR Yamashina", "Checkout is before 10:00. Pre-booked taxis from the Airbnb to JR Yamashina Station, about 10 minutes, roughly ¥1,000–1,500 per car (about ¥4,000–6,000 for four cars). Taxi plan for luggage-heavy transfers: 6 adults, 1 infant, 9–10 medium (24-inch) suitcases and 1 full-size foldable stroller. Budget four standard taxis, subject to confirmed capacity (ask whether two jumbo/van taxis can replace them), and request an infant car seat in one car.", "Taxi"],
+      ["10:00–10:45 AM", "JR Special Rapid Yamashina → Osaka", "新快速 (Special Rapid) on the JR Biwako/Kyoto Line towards 大阪, about 35–40 minutes direct, roughly ¥600–700 per adult on Suica, no reservation. Use the JR station, not the subway. After the morning rush; board at the front or back car and keep the suitcases by the doors.", "Train"],
+      ["10:45–11:30 AM", "Taxis Osaka Station → Osaka Airbnb", "Taxi rank at Osaka Station, about 15–20 minutes to Izuo, roughly ¥2,500–3,500 per car (about ¥10,000–14,000 for four cars). Drop the luggage early only if the host has confirmed it.", "Taxi"],
+      ["11:30 AM–4:00 PM", "Lunch, prayer & baby reset", "With the bags dropped, eat and pray Zohor + Asar (jamak) nearby, and protect a full feed and nap window. If early drop-off is not possible, use Osaka Station coin lockers (large ones fill early) before taking the taxis later.", "Reset"],
       ["4:00–5:00 PM", "Osaka check-in", "1-chōme-18-25 Izuo, Osaka 551-0031. The lockbox code comes from the host, so message Tatsu before arriving.", "Check-in"],
       ["6:30 PM", "Simple dinner & early night", "Pick up easy food near the Airbnb and save sightseeing for tomorrow.", "Rest"]
     ],
-    tip: "Check-in and checkout are six hours apart, so the luggage plan is the whole day. Sort it before leaving Kyoto."
+    tip: "Confirm early luggage drop-off with the Osaka host (Tatsu) before 4 Dec. Book the Kyoto taxis to Yamashina the day before through the host or the GO app."
   },
   {
     number: "Day 09",
@@ -206,9 +207,9 @@ const days = [
     category: "transit",
     lede: "Taxi to Shin-Osaka, the 6:33 AM Nozomi to Tokyo, the 10:03 Narita Express, then a 1:50 PM flight. Both trains are booked on Klook, and you reach Narita at about 10:54 AM.",
     events: [
-      ["4:45 AM", "Wake up", "Feed the baby, dress and do a last check of the Airbnb. Checkout is before 10:00, so leaving early is fine; follow the host's key and lockbox instructions.", "Early start"],
-      ["5:25–5:40 AM", "Subuh prayer", "Osaka Subuh begins at about 5:25 AM. Pray at the Airbnb just before the taxi, or on the Shinkansen if running late.", "Prayer"],
-      ["5:40 AM", "Taxis to Shin-Osaka", "Two taxis, about 25 minutes, so you reach the station by about 6:10. Book them on 5 or 6 Dec through the host or the GO app, and confirm the night before. Take everything, since the next bag drop is at Narita.", "Travel"],
+      ["4:15 AM", "Wake up", "Feed the baby, dress and do a last check of the Airbnb. Checkout is before 10:00, so leaving early is fine; follow the host's key and lockbox instructions.", "Early start"],
+      ["5:00 AM", "Pre-booked taxis to Shin-Osaka", "Pickup at about 5:00 AM, about 25 minutes, so you reach Shin-Osaka by about 5:30. Roughly ¥3,500–4,500 per car (about ¥14,000–18,000 for four cars, plus any booking fee or early-hour surcharge). Taxi plan for luggage-heavy transfers: 6 adults, 1 infant, 9–10 medium (24-inch) suitcases and 1 full-size foldable stroller. Budget four standard taxis, subject to confirmed capacity (ask whether two jumbo/van taxis can replace them), and request an infant car seat in one car. Book on 5 or 6 Dec and confirm the night before. Take everything, since the next bag drop is at Narita.", "Booked taxis"],
+      ["5:30–6:20 AM", "Subuh prayer at Shin-Osaka", "Osaka Subuh begins at about 5:25 AM, after you leave the Airbnb. Pray at Shin-Osaka Station in a quiet corner with a portable mat, then head to the Shinkansen gates by about 6:15.", "Prayer"],
       ["6:33–8:57 AM", "Shinkansen Nozomi 68 Shin-Osaka → Tokyo", "Booked on Klook: reserved ordinary car, 6 adults, Car 4 seats 5A–C and 6A–C, QR-code boarding. About 2 h 24 min. Feed the baby on the train.", "Booked"],
       ["9:00–10:03 AM", "Tokyo Station → Narita Express 15", "You have about 66 minutes. Use the lifts to the Narita Express platform. Your Klook slips may need a QR scan at a JR East machine for the basic fare ticket, so follow the voucher's how-to-use notes and allow 10 minutes. Board car 10 at 10:03: seats 1-A to 1-D, 2-C and 2-D.", "Booked"],
       ["10:54–11:15 AM", "Narita check-in & bag drop", "The train reaches Narita Terminal 2-3 at 10:54. MU524 departs Narita Terminal 2 at 1:50 PM per your booking. Do the tax-free departure steps first if you bought tax-free goods.", "Check-in"],
@@ -512,7 +513,9 @@ const checklist = [
   "Decide on any Airbnb changes before the cancellation deadlines: Tokyo 20 Nov, Fuji 24 Nov, Kyoto 25 Nov, Osaka 27 Nov",
   "Save all 7 Visit Japan Web QR codes offline (one per traveller) on two devices",
   "Check the Shanghai arrival-card rule for airside transit on the China NIA site",
-  "Book the Osaka taxis for about 5:40 AM on 7 Dec through the host or the GO app, on 5 or 6 Dec, and confirm the night before",
+  "Book the 7 Dec taxis for a 5:00 AM pickup from the Osaka Airbnb to Shin-Osaka (on 5 or 6 Dec, via the host or the GO app): 6 adults, 1 infant, 9–10 × 24-inch suitcases, 1 full-size stroller, four standard taxis or confirmed larger vehicles, one infant car seat. Confirm the night before",
+  "Book the 4 Dec taxis from the Kyoto Airbnb to JR Yamashina for about 9:30 AM (same group, luggage and infant seat); use the Osaka Station taxi rank on arrival",
+  "Ask the Osaka host (Tatsu) to confirm early luggage drop-off on 4 Dec at about 11:15 AM",
   "Message the Fuji, Tokyo and Kyoto hosts about van parking and Yamato forwarding of the big suitcases"
 ];
 
