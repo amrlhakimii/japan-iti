@@ -51,7 +51,6 @@ const dayGuide = [
   },
   { // Day 04 · Mon 30 Nov
     legs: [
-      ["Airbnb → Yamato office or 7-Eleven (luggage)", "Walk or taxi, 8:15–9:15 AM", "Send the 8 suitcases for delivery to the Kyoto Airbnb on 1 Dec, morning (午前中). FamilyMart cannot do Yamato. Check the Yamato office opening time the night before."],
       ["Airbnb → Harajuku (Meiji-jingumae)", "Chiyoda Line straight from Kameari, no change", "The Airbnb is a 3-minute walk (220 m) from Kameari Station. About 45 min door to door. Leave at 9:30 AM, after the worst of the weekday rush. Taxi roughly ¥7,000–9,000 per car."],
       ["Harajuku → Cat Street → Shibuya", "Walk (about 15–20 min, plus shopping)", "Cat Street is a pedestrian street from Harajuku to Shibuya. Palace is at the Harajuku end; Supreme, Kith (Miyashita Park), BAPE and Stüssy are at the Shibuya end. Family meets at Miyashita Park at about 12:50 PM."],
       ["Shibuya → Master Chicken", "Walk", "In Udagawacho, a few minutes from Miyashita Park."],
@@ -85,7 +84,7 @@ const dayGuide = [
       ["Airbnb → Mishima", "Drive one-way (about 1 hr 15 min–1 hr 30 min)", "Leave by 10:30 AM. Refuel near Mishima, then return the van at the Toyota Mishima Shinkansen Ext. shop by 12:30 PM. Reservation 99951151400. Your brother drives, and must be registered as driver at pickup. He needs his passport, International Driving Permit and Malaysian licence."],
       ["Toyota shop → Mishima Station", "Walk or short taxi", "Walk to the Shinkansen entrance with the overnight bags. Eat lunch near the station and keep a buffer for traffic."],
       ["Mishima → Kyoto", "Hikari 713 (about 1 hr 51 min)", "Leaves Mishima at 1:46 PM, reaches Kyoto at 3:37 PM. Car 13, seats 3A–3C and 4A–4C."],
-      ["Kyoto Station → Kyoto Airbnb (Yamashina)", "JR Biwako Line to Yamashina, then walk or short taxi (default); two taxis optional", "Only two suitcases and the stroller today. JR about 5 min, roughly ¥200 per adult. Taxi from the Hachijo-side rank about 20–25 min, roughly ¥3,000–4,000 per car, if it is cold, wet, crowded or everyone is tired."]
+      ["Kyoto Station → Kyoto Airbnb (Yamashina)", "Subway to Misasagi, then 13-min walk (default); two taxis optional", "Only two suitcases and the stroller today. Best public route: Karasuma Line to Karasuma-Oike, Tozai Line to Misasagi (御陵), about 20–25 min and ¥260–290, then a 13-min walk. JR Yamashina is a 25–30 min walk, so add a short taxi from there. Taxi from Kyoto Station about 20 min, roughly ¥3,000–3,500 per car."]
     ],
     solat: [
       "Subuh: before the 6:45 AM departure, about 5:00–6:30.",
@@ -107,9 +106,9 @@ const dayGuide = [
   },
   { // Day 08 · Fri 4 Dec
     legs: [
-      ["Kyoto Airbnb → JR Yamashina Station", "Taxi (about 10 min)", "Leave at about 9:30 AM. Roughly ¥1,000–1,500 per car; budget four standard taxis for 6 adults, 1 infant, 9–10 suitcases and a stroller, with an infant car seat in one."],
-      ["JR Yamashina → JR Osaka", "JR Special Rapid (新快速), direct", "About 35–40 min, roughly ¥600–700 per adult on Suica, no reservation. Use the JR station, not the subway."],
-      ["JR Osaka Station → Osaka Airbnb (Izuo, Taisho Ward)", "Taxi (about 15–20 min)", "Roughly ¥2,500–3,500 per car, four cars. Drop the luggage early only if the host confirms; otherwise use Osaka Station coin lockers until check-in after 16:00."]
+      ["Kyoto Airbnb → JR Yamashina Station", "Taxi (about 10 min)", "Leave at about 9:30 AM. About 2 km, roughly ¥1,000–1,300 per car; budget four standard taxis for 6 adults, 1 infant, 9–10 suitcases and a stroller, with an infant car seat in one."],
+      ["JR Yamashina → JR Osaka", "JR Special Rapid (新快速), direct", "About 33–40 min, roughly ¥800–900 per adult on Suica, no reservation. Use the JR station, not the subway."],
+      ["JR Osaka Station → Osaka Airbnb (Izuo, Taisho Ward)", "Taxi (about 15–20 min)", "Roughly ¥2,500–3,000 per car, four cars. Drop the luggage early only if the host confirms; otherwise use Osaka Station coin lockers until check-in after 16:00."]
     ],
     solat: [
       "Subuh: before leaving, about 5:30–6:50.",
@@ -139,7 +138,7 @@ const dayGuide = [
   },
   { // Day 11 · Mon 7 Dec
     legs: [
-      ["Airbnb → Shin-Osaka", "Pre-booked taxis (about 25 min)", "Pickup at about 5:00 AM, at the station by about 5:30. Roughly ¥3,500–4,500 per car, four standard taxis for 6 adults, 1 infant, 9–10 suitcases and a stroller (or fewer larger vehicles if confirmed), with an infant car seat in one. Book on 5 or 6 Dec and confirm the night before."],
+      ["Airbnb → Shin-Osaka", "Pre-booked taxis (about 25 min)", "Pickup at about 5:00 AM, at the station by about 5:30. About 11–13 km, roughly ¥5,000–6,500 per car, four standard taxis for 6 adults, 1 infant, 9–10 suitcases and a stroller (or fewer larger vehicles if confirmed), with an infant car seat in one. Book on 5 or 6 Dec and confirm the night before."],
       ["Shin-Osaka → Tokyo", "Shinkansen Nozomi (about 2.5 hr)", "Nozomi 68, 6:33 AM to 8:57 AM. Booked on Klook with reserved ordinary-car seats (Car 4, seats 5A–C and 6A–C) and QR-code boarding."],
       ["Tokyo Station → Narita", "Narita Express (about 1 hr)", "Narita Express 15, 10:03 AM to 10:54 AM, car 10. Booked on Klook. You have about 66 minutes after the Shinkansen lands, so use lifts, and exchange the QR slips at a JR East machine if your voucher says so."],
       ["Narita → Shanghai → KLIA", "MU524, then MU8591 (operated by Shanghai Airlines FM863)", "MU524 Narita T2 13:50 → Pudong T1 16:30. About 7 h 40 min in Shanghai. MU8591 Pudong T1 00:10 on 8 Dec → KLIA T1 6:00 AM. Ask Narita for bags tagged through to KUL and both boarding passes; otherwise use the Pudong transfer desk (check-in closes 23:20)."]
