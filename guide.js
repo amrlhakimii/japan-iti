@@ -142,12 +142,13 @@ const dayGuide = [
       ["Airbnb → Shin-Osaka", "Pre-booked taxis (about 25 min)", "Pickup at about 5:00 AM, at the station by about 5:30. Roughly ¥3,500–4,500 per car, four standard taxis for 6 adults, 1 infant, 9–10 suitcases and a stroller (or fewer larger vehicles if confirmed), with an infant car seat in one. Book on 5 or 6 Dec and confirm the night before."],
       ["Shin-Osaka → Tokyo", "Shinkansen Nozomi (about 2.5 hr)", "Nozomi 68, 6:33 AM to 8:57 AM. Booked on Klook with reserved ordinary-car seats (Car 4, seats 5A–C and 6A–C) and QR-code boarding."],
       ["Tokyo Station → Narita", "Narita Express (about 1 hr)", "Narita Express 15, 10:03 AM to 10:54 AM, car 10. Booked on Klook. You have about 66 minutes after the Shinkansen lands, so use lifts, and exchange the QR slips at a JR East machine if your voucher says so."],
-      ["Narita → Shanghai → KLIA", "Two flights", "The Shanghai connection is only 45 min, so ask for bags to be tagged through to KLIA."]
+      ["Narita → Shanghai → KLIA", "MU524, then MU8591 (operated by Shanghai Airlines FM863)", "MU524 Narita T2 13:50 → Pudong T1 16:30. About 7 h 40 min in Shanghai. MU8591 Pudong T1 00:10 on 8 Dec → KLIA T1 6:00 AM. Ask Narita for bags tagged through to KUL and both boarding passes; otherwise use the Pudong transfer desk (check-in closes 23:20)."]
     ],
     solat: [
       "Subuh: begins at about 5:25 AM, after the 5:00 AM pickup, so pray at Shin-Osaka Station before the 6:33 train, or on the Shinkansen. Check the exact time in Muslim Pro.",
       "Zohor + Asar: jamak at the Narita prayer room at about 11:30 AM, after bag drop.",
-      "Maghrib + Isyak: jamak on the Shanghai → KLIA flight or at the gate, before landing at 11:15 PM."
+      "Maghrib + Isyak: jamak at Pudong airport during the layover, about 5:00–6:30 PM Shanghai time.",
+      "Subuh (8 Dec): at the KLIA surau after landing at 6:00 AM, before sunrise at about 7:10."
     ]
   }
 ];

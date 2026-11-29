@@ -205,20 +205,20 @@ const days = [
     date: "Mon · 7 Dec",
     title: "Osaka to Tokyo to home",
     category: "transit",
-    lede: "Taxi to Shin-Osaka, the 6:33 AM Nozomi to Tokyo, the 10:03 Narita Express, then a 1:50 PM flight. Both trains are booked on Klook, and you reach Narita at about 10:54 AM.",
+    lede: "Taxi to Shin-Osaka, the 6:33 AM Nozomi to Tokyo, the 10:03 Narita Express, then the 1:50 PM flight to Shanghai, an overnight connection and MU8591 at 00:10, landing at KLIA at 6:00 AM on 8 Dec. Both trains are booked on Klook, and you reach Narita at about 10:54 AM.",
     events: [
       ["4:15 AM", "Wake up", "Feed the baby, dress and do a last check of the Airbnb. Checkout is before 10:00, so leaving early is fine; follow the host's key and lockbox instructions.", "Early start"],
       ["5:00 AM", "Pre-booked taxis to Shin-Osaka", "Pickup at about 5:00 AM, about 25 minutes, so you reach Shin-Osaka by about 5:30. Roughly ¥3,500–4,500 per car (about ¥14,000–18,000 for four cars, plus any booking fee or early-hour surcharge). Taxi plan for luggage-heavy transfers: 6 adults, 1 infant, 9–10 medium (24-inch) suitcases and 1 full-size foldable stroller. Budget four standard taxis, subject to confirmed capacity (ask whether two jumbo/van taxis can replace them), and request an infant car seat in one car. Book on 5 or 6 Dec and confirm the night before. Take everything, since the next bag drop is at Narita.", "Booked taxis"],
       ["5:30–6:20 AM", "Subuh prayer at Shin-Osaka", "Osaka Subuh begins at about 5:25 AM, after you leave the Airbnb. Pray at Shin-Osaka Station in a quiet corner with a portable mat, then head to the Shinkansen gates by about 6:15.", "Prayer"],
       ["6:33–8:57 AM", "Shinkansen Nozomi 68 Shin-Osaka → Tokyo", "Booked on Klook: reserved ordinary car, 6 adults, Car 4 seats 5A–C and 6A–C, QR-code boarding. About 2 h 24 min. Feed the baby on the train.", "Booked"],
       ["9:00–10:03 AM", "Tokyo Station → Narita Express 15", "You have about 66 minutes. Use the lifts to the Narita Express platform. Your Klook slips may need a QR scan at a JR East machine for the basic fare ticket, so follow the voucher's how-to-use notes and allow 10 minutes. Board car 10 at 10:03: seats 1-A to 1-D, 2-C and 2-D.", "Booked"],
-      ["10:54–11:15 AM", "Narita check-in & bag drop", "The train reaches Narita Terminal 2-3 at 10:54. MU524 departs Narita Terminal 2 at 1:50 PM per your booking. Do the tax-free departure steps first if you bought tax-free goods.", "Check-in"],
+      ["10:54–11:15 AM", "Narita check-in & bag drop", "The train reaches Narita Terminal 2-3 at 10:54. MU524 departs Narita Terminal 2 at 1:50 PM per your booking. Ask for bags tagged through to KUL and for both boarding passes (MU524 and MU8591). Do the tax-free departure steps first if you bought tax-free goods.", "Check-in"],
       ["11:15 AM–12:45 PM", "Zohor + Asar (jamak), feed & nappy", "Use the airport prayer room after bag drop. Tokyo Zohor is about 11:30 AM, so pray Zohor then Asar together (jamak taqdim) before boarding.", "Prayer + reset"],
       ["1:50–4:30 PM", "Flight Tokyo → Shanghai", "Lands at 4:30 PM Shanghai time. Asar is already done with the jamak, so just rest and feed the baby.", "Flight"],
-      ["4:30–5:15 PM", "Shanghai transit", "A 45-minute connection. Go straight to the gate and tell staff you have a baby.", "Tight"],
-      ["5:15–11:15 PM", "Flight Shanghai → KLIA", "Lands at KLIA at 11:15 PM. Pray Maghrib and Isyak together (jamak) on board or at the gate, before landing.", "Flight"]
+      ["4:30 PM–12:10 AM", "Shanghai transit (about 7 h 40 min)", "Rescheduled: the old 45-minute connection is gone. Stay airside in Pudong T1 international transfer if your bags are tagged through and you hold both boarding passes. If not, use the transfer desk; Shanghai Airlines check-in (economy counters H01–H13, J01–J13, L01–L26, M15–M22) closes at 23:20. Find a quiet spot near the gate for the baby, eat dinner, and pray Maghrib + Isyak together (jamak) at about 5:00–6:30 PM.", "Long layover"],
+      ["12:10–6:00 AM (8 Dec)", "Flight MU8591 Shanghai → KLIA", "MU8591, operated by Shanghai Airlines as FM863. Departs Pudong T1 at 00:10 on Tue 8 Dec and lands at KLIA T1 at 6:00 AM. Pray Subuh at the KLIA surau after landing, before sunrise at about 7:10.", "Flight"]
     ],
-    tip: "If the Shinkansen runs late, the Narita Express is the next thing to slip. A later Narita Express usually leaves about 30 minutes after, and would still get you to Narita by about 11:30. Ask Narita check-in to tag bags through to KLIA."
+    tip: "If the Shinkansen runs late, the Narita Express is the next thing to slip. A later Narita Express usually leaves about 30 minutes after, and would still get you to Narita by about 11:30. Ask Narita check-in to tag bags through to KLIA and to print the MU8591 boarding pass too."
   }
 ];
 
@@ -507,7 +507,7 @@ const checklist = [
   "Check the Klook emails for the 7 Dec Nozomi 68 and Narita Express 15 vouchers, and save every QR code offline",
   "Pack carrier, compact stroller, rain cover, tissues and hand towel",
   "Check prayer times, weather, market status and restaurant hours",
-  "Fix the 7 Dec return: the 45-minute Shanghai connection (MU524 → MU8583) is too tight, so ask Trip.com or China Eastern for a safer flight",
+  "Return rescheduled to MU8591 (FM863), Shanghai 00:10 → KLIA 6:00 AM on 8 Dec: arrange the KLIA pickup for about 7:00 AM on 8 Dec and pack an overnight transit kit for the baby",
   "Confirm the infant's ticket name matches her passport (the name-change request was cancelled)",
   "Confirm the infant does not count towards the 6-guest limit at the Tokyo and Kyoto Airbnbs",
   "Decide on any Airbnb changes before the cancellation deadlines: Tokyo 20 Nov, Fuji 24 Nov, Kyoto 25 Nov, Osaka 27 Nov",
