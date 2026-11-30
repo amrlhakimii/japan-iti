@@ -51,8 +51,8 @@ const dayGuide = [
   },
   { // Day 04 · Mon 30 Nov
     legs: [
-      ["Airbnb → Harajuku (Meiji-jingumae)", "Chiyoda Line straight from Kameari, no change", "The Airbnb is a 3-minute walk (220 m) from Kameari Station. About 45 min door to door. Leave at 9:30 AM, after the worst of the weekday rush. Taxi roughly ¥7,000–9,000 per car."],
-      ["Harajuku → Cat Street → Shibuya", "Walk (about 15–20 min, plus shopping)", "Cat Street is a pedestrian street from Harajuku to Shibuya. Palace is at the Harajuku end; Supreme, Kith (Miyashita Park), BAPE and Stüssy are at the Shibuya end. Family meets at Miyashita Park at about 12:50 PM."],
+      ["Airbnb → Harajuku (Meiji-jingumae)", "Chiyoda Line straight from Kameari, no change", "The Airbnb is a 3-minute walk (220 m) from Kameari Station. About 45 min door to door. Leave at 11:00 AM (late start on the day). Taxi roughly ¥7,000–9,000 per car."],
+      ["Harajuku → Cat Street → Shibuya", "Walk (about 15–20 min, plus shopping)", "Cat Street is a pedestrian street from Harajuku to Shibuya. Palace is at the Harajuku end; Supreme, Kith (Miyashita Park), BAPE and Stüssy are at the Shibuya end. Family meets at Miyashita Park at about 1:10 PM."],
       ["Shibuya → Master Chicken", "Walk", "In Udagawacho, a few minutes from Miyashita Park."],
       ["Shibuya → Tokyo Camii, Oyamacho", "Taxi (about 10 min)", "About ¥1,500 per car, so two cars. Check its opening hours and visiting rules first."],
       ["Tokyo Camii → Shibuya Sky", "Taxi (10 min)", "Book the Sky ticket for around 3:30–4:00 PM, with sunset at about 4:30 PM."],
