@@ -136,20 +136,22 @@ const days = [
   {
     number: "Day 07",
     date: "Thu · 3 Dec",
-    title: "Soft light in Arashiyama",
+    title: "Quiet east Kyoto",
     category: "kyoto",
-    lede: "Your open day becomes one calm Kyoto neighbourhood: bamboo, river views, halal lunch and prayer without racing across the city.",
+    lede: "Arashiyama swapped for the quieter east side, close to your Airbnb: Bishamon-do's maple steps, the Nanzen-ji aqueduct and Keage Incline, halal lunch with a prayer room in Gion, and Gion Shirakawa at dusk.",
     events: [
-      ["8:00 AM", "Taxi/train to Arashiyama", "An early arrival avoids the busiest part of the autumn crowd.", "Early start"],
-      ["8:45–9:45 AM", "Bamboo Grove", "The main path is paved. Keep the stroller compact and turn back before uneven temple paths if needed.", "Stroller-friendly"],
-      ["10:00–11:00 AM", "Togetsukyo Bridge riverside", "Flat, scenic and easy to shorten. Skip Monkey Park—it is a steep climb with a baby.", "Gentle walk"],
-      ["11:15 AM–12:45 PM", "Lunch at Yoshiya Arashiyama", "Halal-certified options plus a prayer room and wudu facilities. Reserve and reconfirm ahead.", "Halal + prayer"],
-      ["12:45–2:00 PM", "Feed, prayer & nap window", "Do not schedule another ticketed attraction here.", "Reset"],
-      ["2:00–3:30 PM", "Kimono Forest & café", "A compact, mostly flat afternoon close to transport and facilities.", "Easy"],
-      ["3:30–4:30 PM", "Return to accommodation", "Rest before dinner and keep the evening unhurried.", "Rest"],
-      ["6:00 PM", "Dinner in central Kyoto", "Honolu Grande Kyoto is a practical halal ramen option with prayer facilities; reconfirm hours and reserve if available.", "Halal"]
+      ["8:30–8:45 AM", "Taxis to Bishamon-do", "About 10 minutes from the Airbnb (two taxis, roughly ¥1,200–1,500 each), or about 25 minutes on foot. Arrive early, before the autumn visitors.", "Taxi"],
+      ["8:45–9:45 AM", "Bishamon-do (毘沙門堂)", "Famous in late November and early December for the red maple-leaf carpet on the stone steps. The approach and steps are free; the hall interior is a small fee. Far quieter than Arashiyama. Steps: carrier rather than stroller.", "Autumn leaves"],
+      ["10:00–10:20 AM", "Tozai Line to Keage", "Walk or taxi to Yamashina Station, then the subway Tozai Line to Keage (蹴上), about 10 minutes, roughly ¥260 on Suica. Lifts at both stations.", "Subway"],
+      ["10:20–11:45 AM", "Keage Incline & Nanzen-ji aqueduct", "Walk up the old railway track of the Keage Incline (free, flat, great photos), then into Nanzen-ji's grounds for the brick aqueduct (水路閣) and autumn colours. Grounds and aqueduct are free; the Sanmon gate climb is optional and steep. Skip Eikan-do next door: it is the crowded one.", "Quiet walk"],
+      ["11:45 AM–12:15 PM", "Philosopher's Path (south end), optional", "A short, flat canal-side stroll if everyone has energy; otherwise go straight to lunch.", "Optional"],
+      ["12:30–1:45 PM", "Lunch at Gion Naritaya, Zohor + Asar (jamak)", "Halal ramen in Rinka-cho, Higashiyama, about 10 minutes by taxi from Nanzen-ji. Listed with an on-site prayer room and wudu area: pray Zohor then Asar together. Reconfirm hours.", "Halal + prayer", [{ label: "Gion Naritaya in Maps", url: "https://www.google.com/maps/search/?api=1&query=Gion+Naritaya+Halal+Ramen+Kyoto" }]],
+      ["1:45–4:00 PM", "Back to the Airbnb to rest", "Tozai Line from Higashiyama to Misasagi, about 5 minutes, then the 13-minute walk. Feed and nap.", "Rest"],
+      ["4:30–5:45 PM", "Gion Shirakawa at dusk", "Tozai Line Misasagi to Higashiyama, then a short walk. The willow-lined Shirakawa canal and its stone bridge are calmer than Hanami-koji; skip Kiyomizu-dera, which is very crowded. Lanterns come on around sunset.", "Quiet evening"],
+      ["6:00–7:15 PM", "Dinner at Halal Wagyu Ramen Shinjuku-tei Gion", "Halal-certified, with a prayer room and wudu area, about a minute from the Gion bus stop. Pray Maghrib and Isyak together (jamak). Reserve on TableCheck and reconfirm hours.", "Halal + prayer", [{ label: "Shinjuku-tei Gion booking", url: "https://www.tablecheck.com/shinjukutei-gionkyoto" }]],
+      ["7:30 PM", "Home & pack for Osaka", "Tozai Line Higashiyama → Misasagi. Pack tonight: taxis to JR Yamashina leave at 9:30 tomorrow.", "Prep"]
     ],
-    tip: "Kyoto’s peak autumn season means crowds. Start early, skip Monkey Park and use taxis between the accommodation and station when the stroller day becomes long."
+    tip: "Chosen for fewer crowds. Bishamon-do and the Nanzen-ji aqueduct are best in the morning; Gion Shirakawa is calmest just after sunset. If it rains, Nanzen-ji's covered halls and an earlier rest at the Airbnb keep the day easy."
   },
   {
     number: "Day 08",
@@ -501,7 +503,7 @@ const checklist = [
   "Book the Tokyo Station to Kawaguchiko highway bus on Klook for 1 Dec (about 9:50 AM, 6 adults)",
   "Book Shibuya Sky timed entry",
   "Choose priority streetwear stores and check release-day rules",
-  "Reserve Gyumon Ginza and Yoshiya Kyoto",
+  "Reserve Gyumon Ginza (Mon 30 Nov) and Shinjuku-tei Gion Kyoto (Thu 3 Dec dinner)",
   "Confirm Airbnb luggage storage, cot and Yamato acceptance",
   "Check the Klook emails for the 7 Dec Nozomi 68 and Narita Express 15 vouchers, and save every QR code offline",
   "Pack carrier, compact stroller, rain cover, tissues and hand towel",
@@ -668,7 +670,7 @@ placesRoot.addEventListener("click", event => {
 
 applyPlaceFilters();
 
-const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Kyoto", "To Osaka", "Osaka", "Osaka", "Home"];
+const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Kyoto east", "To Osaka", "Osaka", "Osaka", "Home"];
 const dayRail = document.querySelector("[data-day-rail]");
 const dayCount = document.querySelector("[data-day-count]");
 const dayPrev = document.querySelector("[data-day-prev]");

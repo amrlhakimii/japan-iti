@@ -93,14 +93,17 @@ const dayGuide = [
   },
   { // Day 07 · Thu 3 Dec
     legs: [
-      ["Airbnb → Arashiyama", "JR via Kyoto Station, or taxi", "The Airbnb is in Yamashina Ward on the east side, so Arashiyama is on the far west side. By train about 40–50 min: JR from Yamashina to Kyoto (about 5 min), then the JR Sagano Line to Saga-Arashiyama (about 15 min), plus the walk to Yamashina Station and the transfer. Taxi about 40 min (¥6,000+ per car). Leave by 7:30 AM."],
-      ["Saga-Arashiyama → Bamboo Grove → Togetsukyo → Yoshiya → Kimono Forest", "Walk", "Order is closest to farthest. About 10 minutes between each. The Kimono Forest is at the Randen Arashiyama station."],
-      ["Arashiyama → Airbnb", "JR + taxi or taxi", "Take a taxi if the baby is tired."]
+      ["Airbnb → Bishamon-do", "Taxi (about 10 min) or walk (about 25 min)", "Two taxis, roughly ¥1,200–1,500 each. Leave at about 8:30 AM."],
+      ["Bishamon-do → Keage", "Walk or taxi to Yamashina Station, then Tozai Line to Keage", "About 10 min on the subway, roughly ¥260 on Suica. Lifts at both stations."],
+      ["Keage Incline → Nanzen-ji → Philosopher's Path (south end)", "Walk", "All flat and close together. Skip Eikan-do (crowded)."],
+      ["Nanzen-ji → Gion Naritaya", "Taxi (about 10 min)", "Lunch and prayer room."],
+      ["Gion → Airbnb", "Tozai Line Higashiyama → Misasagi (about 5 min), then 13-min walk", "Rest in the afternoon."],
+      ["Airbnb → Gion Shirakawa → Shinjuku-tei Gion → Airbnb", "Tozai Line Misasagi ↔ Higashiyama, short walks", "Evening out about 4:30–7:30 PM."]
     ],
     solat: [
-      "Subuh: before leaving at about 7:30 AM (Kyoto sunrise is about 6:50 AM).",
-      "Zohor + Asar: jamak at Yoshiya Arashiyama, which has a prayer room and wudu facilities, at about 12:00–1:00 PM.",
-      "Maghrib + Isyak: jamak at the Airbnb after dinner (jamak ta'khir). Be on the way back from Arashiyama by 4:00 PM."
+      "Subuh: at the Airbnb before leaving (Kyoto sunrise is about 6:50 AM).",
+      "Zohor + Asar: jamak at Gion Naritaya's prayer room at about 1:00 PM.",
+      "Maghrib + Isyak: jamak at Shinjuku-tei Gion's prayer room at about 6:00 PM, or at the Airbnb."
     ]
   },
   { // Day 08 · Fri 4 Dec

@@ -226,6 +226,12 @@ const GEO = {
    "label": "Kyoto Station",
    "kind": "transport"
   },
+  "bishamondo": {"lat": 34.9963, "lng": 135.8132, "label": "Bishamon-do (approx)", "kind": "sight"},
+  "keage": {"lat": 35.0090, "lng": 135.7905, "label": "Keage Incline", "kind": "sight"},
+  "nanzenji": {"lat": 35.0112, "lng": 135.7937, "label": "Nanzen-ji & aqueduct", "kind": "sight"},
+  "gion_naritaya": {"lat": 35.0046, "lng": 135.7810, "label": "Gion Naritaya halal ramen (approx)", "kind": "food"},
+  "shirakawa": {"lat": 35.0060, "lng": 135.7760, "label": "Gion Shirakawa", "kind": "sight"},
+  "shinjukutei_gion": {"lat": 35.0040, "lng": 135.7765, "label": "Shinjuku-tei Gion halal ramen (approx)", "kind": "food"},
   "saga": {
    "lat": 35.02066,
    "lng": 135.68099,
@@ -350,6 +356,12 @@ const GEO = {
   "yamanakako": "The farthest stop, so it comes after the nearby ones. This is likely the coldest part of the trip.",
   "mishima": "Fujikyu bus stops at the station. Then take the Shinkansen to Kyoto.",
   "kyoto_stn": "Taxi from here to the Airbnb, or take the JR line. Luggage storage is available in the station.",
+  "bishamondo": "Maple-leaf carpet on the steps in early December. Quieter than Arashiyama. Pin is approximate.",
+  "keage": "Old railway incline: flat, free, good photos.",
+  "nanzenji": "Free grounds and brick aqueduct. Skip Eikan-do next door (crowded).",
+  "gion_naritaya": "Halal ramen with a prayer room. Pin is approximate; use the Maps link.",
+  "shirakawa": "Willow-lined canal, calmest at dusk.",
+  "shinjukutei_gion": "Halal wagyu ramen with a prayer room. Reserve on TableCheck. Pin is approximate.",
   "saga": "JR Sagano Line from Kyoto Station, about 15 minutes. Start here and walk to the Bamboo Grove.",
   "bamboo": "The main path is paved. Turn back before uneven temple paths if needed.",
   "togetsukyo": "Flat and scenic. Skip Monkey Park, which is a steep climb with a baby.",
@@ -434,11 +446,12 @@ const GEO = {
   {
    "stay": "kyoto",
    "stops": [
-    "saga",
-    "bamboo",
-    "togetsukyo",
-    "yoshiya",
-    "kimono"
+    "bishamondo",
+    "keage",
+    "nanzenji",
+    "gion_naritaya",
+    "shirakawa",
+    "shinjukutei_gion"
    ]
   },
   {
