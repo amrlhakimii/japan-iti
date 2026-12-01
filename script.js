@@ -118,10 +118,10 @@ const days = [
     date: "Wed · 2 Dec",
     title: "Fuji morning, Kyoto evening",
     category: "fuji",
-    lede: "See Fuji early, check out by 10:00, drive the van to Mishima, return it by 12:30 and take Hikari 713 at 1:46 PM to Kyoto.",
+    lede: "Honcho Street early for Fuji (Chureito Pagoda skipped), check out by 10:00, drive the van to Mishima, return it by 12:30 and take Hikari 713 at 1:46 PM to Kyoto.",
     events: [
       ["7:15–8:00 AM", "Honcho Street", "Go early for lighter traffic and clearer Fuji views. Take photos only from the pavement and watch for vehicles. Leave the luggage at the Airbnb: you come back to check out at 9:30.", "Early start"],
-      ["8:15–9:15 AM", "Arakura Shrine base", "It is a few minutes from Honcho Street. Enjoy the lower shrine area. The famous pagoda viewpoint has roughly 400 steps—carrier only and optional.", "Optional climb"],
+      ["8:15–9:30 AM", "Back to the Airbnb, breakfast & pack", "Chureito Pagoda (Arakura) is skipped because of the long queues. Have a slow breakfast and pack the overnight bags.", "Easy"],
       ["9:30–10:00 AM", "Back to the Airbnb & check out", "Checkout is 10:00 AM. Load the van with the overnight bags and check that nothing is left behind.", "Checkout"],
       ["10:15 AM–12:00 PM", "Drive to Mishima", "About 1.5 hours. Leave by 10:30 AM at the latest. Your brother drives, so check the weather and road conditions first and use winter tyres. Refuel near Mishima before returning the van.", "Drive"],
       ["12:30 PM", "Return the van at Mishima", "Toyota Mishima Shinkansen Ext. shop, due back at 12:30 PM. Aim to return it by about 12:00 to keep a buffer for the 1:46 PM train. Allow time for inspection and repacking.", "Car return"],
