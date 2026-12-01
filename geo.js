@@ -424,7 +424,7 @@ const GEO = {
   {
    "stay": "kyoto",
    "stops": [
-    "honcho",
+    "lawson",
     "yamanakako",
     "kawaguchiko_stn",
     "mishima",
