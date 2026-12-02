@@ -96,12 +96,14 @@ const dayGuide = [
       ["Airbnb → Arashiyama", "Walk to Misasagi, Tozai Line to Nijo, JR Sagano Line to Saga-Arashiyama", "Leave at 7:45 AM. About 35–40 min with one change, roughly ¥500 per adult."],
       ["Saga-Arashiyama → Bamboo Grove → Togetsukyo → Kimono Forest → Yoshiya", "Walk", "About 10 minutes between each, mostly flat."],
       ["Arashiyama → Fushimi Inari", "JR Sagano Line to Kyoto, JR Nara Line to Inari", "About 25–30 min with one change, roughly ¥400 per adult. Inari Station is opposite the shrine gate."],
-      ["Fushimi Inari → Airbnb", "Keihan Main Line to Sanjo-Keihan, Tozai Line to Misasagi", "About 35–40 min, roughly ¥500. Two taxis (about 20 min) if tired."]
+      ["Fushimi Inari → Airbnb", "Keihan Main Line to Sanjo-Keihan, Tozai Line to Misasagi", "About 35–40 min, roughly ¥500. Two taxis (about 20 min) if tired."],
+      ["Airbnb → Higashiyama (evening)", "Tozai Line Misasagi → Higashiyama", "About 5 min. Walk Shirakawa, Hanami-koji, Yasaka Shrine, Ishibe-koji, Yasaka Pagoda and Ninenzaka."],
+      ["Gion → Airbnb", "Keihan Gion-Shijo → Sanjo-Keihan, then Tozai Line to Misasagi; or two taxis", "About 20–25 min; taxis about 15 min."]
     ],
     solat: [
       "Subuh: at the Airbnb before leaving (Subuh about 5:30, sunrise about 6:50).",
       "Zohor + Asar: jamak at Yoshiya Arashiyama, which has a prayer room and wudu facilities, at about 12:00 PM.",
-      "Maghrib + Isyak: jamak at the Airbnb after getting home, about 5:00 PM."
+      "Maghrib at the Airbnb at about 4:45 PM; Isyak at Shinjuku-tei Gion's prayer room at about 7:00 PM (or both together there)."
     ]
   },
   { // Day 08 · Fri 4 Dec

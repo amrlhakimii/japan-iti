@@ -226,6 +226,7 @@ const GEO = {
    "label": "Kyoto Station",
    "kind": "transport"
   },
+  "yasaka_pagoda": {"lat": 34.9986, "lng": 135.7792, "label": "Yasaka Pagoda & Ninenzaka", "kind": "sight"},
   "fushimi_inari": {"lat": 34.9671, "lng": 135.7727, "label": "Fushimi Inari Taisha", "kind": "sight"},
   "bishamondo": {"lat": 34.9963, "lng": 135.8132, "label": "Bishamon-do (approx)", "kind": "sight"},
   "keage": {"lat": 35.0090, "lng": 135.7905, "label": "Keage Incline", "kind": "sight"},
@@ -357,6 +358,7 @@ const GEO = {
   "yamanakako": "The farthest stop, so it comes after the nearby ones. This is likely the coldest part of the trip.",
   "mishima": "Fujikyu bus stops at the station. Then take the Shinkansen to Kyoto.",
   "kyoto_stn": "Taxi from here to the Airbnb, or take the JR line. Luggage storage is available in the station.",
+  "yasaka_pagoda": "Classic Kyoto photo at dusk. Stone slopes: carrier rather than stroller.",
   "fushimi_inari": "Open 24 hours, free. Go early; steps all the way, carrier only.",
   "bishamondo": "Maple-leaf carpet on the steps in early December. Quieter than Arashiyama. Pin is approximate.",
   "keage": "Old railway incline: flat, free, good photos.",
@@ -453,7 +455,10 @@ const GEO = {
     "togetsukyo",
     "kimono",
     "yoshiya",
-    "fushimi_inari"
+    "fushimi_inari",
+    "shirakawa",
+    "yasaka_pagoda",
+    "shinjukutei_gion"
    ]
   },
   {

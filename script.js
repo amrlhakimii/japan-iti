@@ -140,7 +140,7 @@ const days = [
     date: "Thu · 3 Dec",
     title: "Arashiyama bamboo & Fushimi Inari",
     category: "kyoto",
-    lede: "Bamboo Grove first while it is still quiet, Togetsukyo and halal lunch with a prayer room in Arashiyama, then Fushimi Inari's torii gates in the afternoon, climbing past the busy lower gates.",
+    lede: "Bamboo Grove first while it is still quiet, Togetsukyo and halal lunch with a prayer room in Arashiyama, then Fushimi Inari's torii gates in the afternoon, and an evening walk through Higashiyama with halal dinner in Gion.",
     events: [
       ["Before 7:45 AM", "Subuh & breakfast", "Kyoto Subuh is about 5:30 AM. Pack the carrier, a feed and warm layers.", "Easy start"],
       ["7:45–8:25 AM", "Train to Arashiyama", "Walk 10 minutes to Misasagi (Exit 3), subway Tozai Line straight to Nijo (二条), then the JR Sagano Line to Saga-Arashiyama (嵯峨嵐山), about 35–40 minutes, roughly ¥500 per adult on Suica. Lifts at Nijo.", "Train"],
@@ -151,9 +151,11 @@ const days = [
       ["1:15–2:00 PM", "Train to Fushimi Inari", "JR Sagano Line from Saga-Arashiyama to Kyoto (about 15 minutes), then the JR Nara Line to Inari (稲荷), 2 stops (about 5 minutes), roughly ¥400 per adult. Inari Station is right in front of the shrine gate.", "Train"],
       ["2:00–3:30 PM", "Fushimi Inari Taisha (伏見稲荷大社)", "Free. The lower gates are crowded in the afternoon, but it thins out quickly once you climb: walk the Senbon Torii and go as far as everyone likes (the Yotsutsuji viewpoint is about 30–40 minutes up). Steps all the way: carrier only, leave the stroller folded at the bottom. Light fades around 4:30.", "Torii gates"],
       ["3:45–4:30 PM", "Home", "Walk to Keihan Fushimi-Inari Station, Keihan Main Line to Sanjo-Keihan, then the Tozai Line to Misasagi, about 35–40 minutes, roughly ¥500. Two taxis (about 20 minutes, roughly ¥2,500–3,000 each) if everyone is tired.", "Home"],
-      ["4:30–6:00 PM", "Rest", "Pray Maghrib and Isyak together (jamak) at the house.", "Rest"],
-      ["6:30 PM", "Dinner", "Easy dinner from the supermarket near Misasagi Exit 2 (open until 8 PM), or, if you have energy, Halal Wagyu Ramen Shinjuku-tei Gion (Tozai Line Misasagi to Higashiyama, 5 minutes).", "Flexible", [{ label: "Shinjuku-tei Gion booking", url: "https://www.tablecheck.com/shinjukutei-gionkyoto" }]],
-      ["8:00 PM", "Pack for Osaka", "Taxis to JR Yamashina leave at 9:30 tomorrow.", "Prep"]
+      ["4:30–5:15 PM", "Rest", "Feed the baby and warm up. Pray Maghrib (about 4:45) at the house.", "Rest"],
+      ["5:15–5:30 PM", "Tozai Line to Higashiyama", "Misasagi to Higashiyama (東山), about 5 minutes, roughly ¥260.", "Subway"],
+      ["5:30–7:00 PM", "Higashiyama evening walk", "Calmer after the day crowds, with lanterns on. Route: Gion Shirakawa canal (白川), Hanami-koji (花見小路), Yasaka Shrine (八坂神社), the quiet stone lanes of Ishibe-koji and Nene-no-michi, then Yasaka Pagoda (八坂の塔) and Ninenzaka/Sannenzaka (二年坂・三年坂). Shops there close around 5–6 PM, but the streets are prettiest at dusk. Slopes and stone steps: carrier rather than stroller. Check sweets for ゼラチン and 洋酒.", "Old Kyoto"],
+      ["7:00–8:00 PM", "Dinner at Halal Wagyu Ramen Shinjuku-tei Gion", "Halal-certified with a prayer room and wudu area: pray Isyak there (or Maghrib + Isyak together if you did not pray at home). Reserve on TableCheck and reconfirm hours.", "Halal + prayer", [{ label: "Shinjuku-tei Gion booking", url: "https://www.tablecheck.com/shinjukutei-gionkyoto" }]],
+      ["8:00–8:30 PM", "Home & pack for Osaka", "Keihan Line from Gion-Shijo one stop to Sanjo-Keihan, then the Tozai Line to Misasagi; or two taxis (about 15 minutes). Pack tonight: taxis to JR Yamashina leave at 9:30 tomorrow.", "Home"]
     ],
     tip: "Order chosen for crowds: the Bamboo Grove is best early, while at Fushimi Inari you escape the crowds by climbing. No rental car needed today; every leg is a short train ride."
   },
