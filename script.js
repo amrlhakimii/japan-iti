@@ -150,7 +150,7 @@ const days = [
       ["10:15–11:15 AM", "Togetsukyo Bridge & riverside", "Autumn leaves may still be out. Matcha drinks and soft-serve on the main street (check sweets for ゼラチン and 洋酒). The riverside upstream is calmer than the bridge.", "Gentle walk"],
       ["11:30 AM–12:45 PM", "Lunch at Yoshiya Arashiyama", "Halal-certified options plus a prayer room and wudu facilities: pray Zohor and Asar together (jamak). Reserve and reconfirm ahead.", "Halal + prayer"],
       ["12:45–1:15 PM", "Kimono Forest", "The colourful pillars at Randen Arashiyama station, a quick flat stop.", "Easy"],
-      ["1:30–2:30 PM", "Back to the Airbnb", "JR Saga-Arashiyama to Kyoto, then JR to Yamashina and a short taxi; or two taxis direct (about 40 minutes, roughly ¥6,000+ each) if everyone is tired.", "Home"],
+      ["1:30–2:30 PM", "Back to the Airbnb", "JR Sagano Line from Saga-Arashiyama to Nijo (about 10 minutes), then the subway Tozai Line straight to Misasagi (about 15 minutes): one change and no Kyoto Station crowds, roughly ¥500 per adult. Then the 10-minute walk from Exit 3, or a short taxi. No rental car needed.", "Train"],
       ["2:30–5:00 PM", "Rest, feed & nap", "A long early day, so protect this block.", "Rest"],
       ["6:00–7:15 PM", "Dinner at Halal Wagyu Ramen Shinjuku-tei Gion (optional)", "Halal-certified with a prayer room: pray Maghrib and Isyak together (jamak). Tozai Line Misasagi to Higashiyama, about 5 minutes. A short walk along Gion Shirakawa afterwards if you have energy. Otherwise eat near the Airbnb.", "Halal + prayer", [{ label: "Shinjuku-tei Gion booking", url: "https://www.tablecheck.com/shinjukutei-gionkyoto" }]],
       ["8:00 PM", "Pack for Osaka", "Taxis to JR Yamashina leave at 9:30 tomorrow.", "Prep"]

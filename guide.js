@@ -96,7 +96,7 @@ const dayGuide = [
       ["Airbnb → Fushimi Inari", "Two taxis (about 20 min)", "Leave at 6:45 AM. Roughly ¥2,500–3,000 per car."],
       ["Fushimi Inari → Arashiyama", "JR Inari → Kyoto, then JR Sagano Line → Saga-Arashiyama", "About 35 min with the change, roughly ¥400 on Suica. Lifts at Kyoto Station."],
       ["Saga-Arashiyama → Bamboo Grove → Togetsukyo → Yoshiya → Kimono Forest", "Walk", "About 10 minutes between each, mostly flat."],
-      ["Arashiyama → Airbnb", "JR to Kyoto, JR to Yamashina, short taxi; or two taxis direct", "About 50 min by train, or about 40 min by taxi (roughly ¥6,000+ each)."],
+      ["Arashiyama → Airbnb", "JR Sagano Line to Nijo, then subway Tozai Line to Misasagi", "About 35–45 min with one change, roughly ¥500 per adult. 10-min walk from Misasagi Exit 3. A direct taxi is about 40–60 min and ¥6,000–8,000 per car."],
       ["Airbnb → Gion (dinner, optional)", "Tozai Line Misasagi ↔ Higashiyama", "About 5 min each way."]
     ],
     solat: [
