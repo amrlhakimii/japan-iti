@@ -83,7 +83,7 @@ const dayGuide = [
       ["Airbnb → Mishima", "Drive one-way (about 1 hr 15 min–1 hr 30 min)", "Leave Lawson at about 10:00 AM. Refuel near Mishima, then return the van at the Toyota Mishima Shinkansen Ext. shop by 12:30 PM. Reservation 99951151400. Your brother drives, and must be registered as driver at pickup. He needs his passport, International Driving Permit and Malaysian licence."],
       ["Toyota shop → Mishima Station", "Walk or short taxi", "Walk to the Shinkansen entrance with the overnight bags. Lunch is in Kyoto; buy snacks for the train."],
       ["Mishima → Kyoto", "Hikari 713 (about 1 hr 51 min)", "Leaves Mishima at 1:46 PM, reaches Kyoto at 3:37 PM. Car 13, seats 3A–3C and 4A–4C."],
-      ["Kyoto Station → Kyoto Airbnb (Yamashina)", "Subway to Misasagi, then 13-min walk (default); two taxis optional", "Only two suitcases and the stroller today. Best public route: Karasuma Line to Karasuma-Oike, Tozai Line to Misasagi (御陵), about 20–25 min and ¥260–290, then a 13-min walk. JR Yamashina is a 25–30 min walk, so add a short taxi from there. Taxi from Kyoto Station about 20 min, roughly ¥3,000–3,500 per car."]
+      ["Kyoto Station → Kyoto Airbnb (Yamashina)", "JR one stop to Yamashina, subway Tozai Line one stop to Misasagi, then 10-min walk (host's route); two taxis optional", "JR platform 2 or 3. At Misasagi take Exit 3 (lift), turn left, walk straight about 10 min past Lawson and a 7-Eleven. Do not follow Google Maps for the walk. Bakery and a supermarket (9:00–20:00) are near Exit 2."]
     ],
     solat: [
       "Subuh: before the 6:45 AM departure, about 5:00–6:30.",
