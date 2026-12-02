@@ -138,24 +138,24 @@ const days = [
   {
     number: "Day 07",
     date: "Thu · 3 Dec",
-    title: "Fushimi Inari & Arashiyama bamboo",
+    title: "Arashiyama bamboo & Fushimi Inari",
     category: "kyoto",
-    lede: "Beat the crowds by starting very early: the torii gates of Fushimi Inari at 7 AM, then the Arashiyama Bamboo Grove before mid-morning, halal lunch with a prayer room, and a quiet afternoon.",
+    lede: "Bamboo Grove first while it is still quiet, Togetsukyo and halal lunch with a prayer room in Arashiyama, then Fushimi Inari's torii gates in the afternoon, climbing past the busy lower gates.",
     events: [
-      ["Before 6:40 AM", "Subuh & quick breakfast", "Kyoto Subuh is about 5:30 AM and sunrise about 6:50 AM. Pack the carrier, a feed and warm layers. Leave the house by 6:30.", "Early start"],
-      ["6:30 AM", "Train to Fushimi Inari", "Walk 10 minutes to Misasagi (Exit 3), subway Tozai Line to Sanjo-Keihan (三条京阪), then the Keihan Main Line (京阪本線) towards Yodoyabashi to Fushimi-Inari (伏見稲荷), about 35–40 minutes in total, roughly ¥500 per adult on Suica. Use the lifts at Sanjo-Keihan. Backup: two taxis at 6:45 (about 20 minutes, roughly ¥2,500–3,000 each) if it is raining, very cold or everyone is tired.", "Train"],
-      ["7:10–8:30 AM", "Fushimi Inari Taisha (伏見稲荷大社)", "Open 24 hours and free. Walk the Senbon Torii (thousands of red gates) while it is still quiet; the higher you go, the fewer people. Turning back at the Yotsutsuji viewpoint (about 30–40 minutes up) is plenty. Steps all the way: carrier only, leave the stroller folded at the bottom.", "Torii gates"],
-      ["8:40–9:15 AM", "Train to Arashiyama", "JR Inari to Kyoto (about 5 minutes), then the JR Sagano Line to Saga-Arashiyama (about 15 minutes), roughly ¥400 in total on Suica.", "Train"],
-      ["9:20–10:15 AM", "Arashiyama Bamboo Grove (竹林の小径)", "Weekday mid-morning is busier than dawn but manageable. The main path is paved. Optional: Okochi Sanso at the far end (about ¥1,000, includes matcha and a sweet) is much calmer.", "Bamboo"],
-      ["10:15–11:15 AM", "Togetsukyo Bridge & riverside", "Autumn leaves may still be out. Matcha drinks and soft-serve on the main street (check sweets for ゼラチン and 洋酒). The riverside upstream is calmer than the bridge.", "Gentle walk"],
-      ["11:30 AM–12:45 PM", "Lunch at Yoshiya Arashiyama", "Halal-certified options plus a prayer room and wudu facilities: pray Zohor and Asar together (jamak). Reserve and reconfirm ahead.", "Halal + prayer"],
-      ["12:45–1:15 PM", "Kimono Forest", "The colourful pillars at Randen Arashiyama station, a quick flat stop.", "Easy"],
-      ["1:30–2:30 PM", "Back to the Airbnb", "JR Sagano Line from Saga-Arashiyama to Nijo (about 10 minutes), then the subway Tozai Line straight to Misasagi (about 15 minutes): one change and no Kyoto Station crowds, roughly ¥500 per adult. Then the 10-minute walk from Exit 3, or a short taxi. No rental car needed.", "Train"],
-      ["2:30–5:00 PM", "Rest, feed & nap", "A long early day, so protect this block.", "Rest"],
-      ["6:00–7:15 PM", "Dinner at Halal Wagyu Ramen Shinjuku-tei Gion (optional)", "Halal-certified with a prayer room: pray Maghrib and Isyak together (jamak). Tozai Line Misasagi to Higashiyama, about 5 minutes. A short walk along Gion Shirakawa afterwards if you have energy. Otherwise eat near the Airbnb.", "Halal + prayer", [{ label: "Shinjuku-tei Gion booking", url: "https://www.tablecheck.com/shinjukutei-gionkyoto" }]],
+      ["Before 7:45 AM", "Subuh & breakfast", "Kyoto Subuh is about 5:30 AM. Pack the carrier, a feed and warm layers.", "Easy start"],
+      ["7:45–8:25 AM", "Train to Arashiyama", "Walk 10 minutes to Misasagi (Exit 3), subway Tozai Line straight to Nijo (二条), then the JR Sagano Line to Saga-Arashiyama (嵯峨嵐山), about 35–40 minutes, roughly ¥500 per adult on Suica. Lifts at Nijo.", "Train"],
+      ["8:30–9:30 AM", "Arashiyama Bamboo Grove (竹林の小径)", "Still fairly quiet before about 9:30. The main path is paved. Optional: Okochi Sanso at the far end (about ¥1,000, includes matcha and a sweet) is much calmer.", "Bamboo"],
+      ["9:30–11:00 AM", "Togetsukyo Bridge, riverside & matcha", "Autumn leaves may still be out. Matcha drinks and soft-serve on the main street (check sweets for ゼラチン and 洋酒). The riverside upstream is calmer than the bridge.", "Gentle walk"],
+      ["11:00–11:20 AM", "Kimono Forest", "The colourful pillars at Randen Arashiyama station, a quick flat stop.", "Easy"],
+      ["11:30 AM–1:00 PM", "Lunch at Yoshiya Arashiyama & baby rest", "Halal-certified options plus a prayer room and wudu facilities: pray Zohor and Asar together (jamak). Take your time here: it is the baby's main rest and feed of the day. Reserve and reconfirm ahead.", "Halal + prayer"],
+      ["1:15–2:00 PM", "Train to Fushimi Inari", "JR Sagano Line from Saga-Arashiyama to Kyoto (about 15 minutes), then the JR Nara Line to Inari (稲荷), 2 stops (about 5 minutes), roughly ¥400 per adult. Inari Station is right in front of the shrine gate.", "Train"],
+      ["2:00–3:30 PM", "Fushimi Inari Taisha (伏見稲荷大社)", "Free. The lower gates are crowded in the afternoon, but it thins out quickly once you climb: walk the Senbon Torii and go as far as everyone likes (the Yotsutsuji viewpoint is about 30–40 minutes up). Steps all the way: carrier only, leave the stroller folded at the bottom. Light fades around 4:30.", "Torii gates"],
+      ["3:45–4:30 PM", "Home", "Walk to Keihan Fushimi-Inari Station, Keihan Main Line to Sanjo-Keihan, then the Tozai Line to Misasagi, about 35–40 minutes, roughly ¥500. Two taxis (about 20 minutes, roughly ¥2,500–3,000 each) if everyone is tired.", "Home"],
+      ["4:30–6:00 PM", "Rest", "Pray Maghrib and Isyak together (jamak) at the house.", "Rest"],
+      ["6:30 PM", "Dinner", "Easy dinner from the supermarket near Misasagi Exit 2 (open until 8 PM), or, if you have energy, Halal Wagyu Ramen Shinjuku-tei Gion (Tozai Line Misasagi to Higashiyama, 5 minutes).", "Flexible", [{ label: "Shinjuku-tei Gion booking", url: "https://www.tablecheck.com/shinjukutei-gionkyoto" }]],
       ["8:00 PM", "Pack for Osaka", "Taxis to JR Yamashina leave at 9:30 tomorrow.", "Prep"]
     ],
-    tip: "The only way to enjoy Fushimi Inari and the Bamboo Grove without big crowds is to be early. If anyone is too tired for a 6:30 start, swap the order: Bamboo Grove first at about 8:00, then Fushimi Inari after lunch, climbing past the first gates where it thins out."
+    tip: "Order chosen for crowds: the Bamboo Grove is best early, while at Fushimi Inari you escape the crowds by climbing. No rental car needed today; every leg is a short train ride."
   },
   {
     number: "Day 08",
@@ -674,7 +674,7 @@ placesRoot.addEventListener("click", event => {
 
 applyPlaceFilters();
 
-const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Inari+Bamboo", "To Osaka", "Osaka", "Osaka", "Home"];
+const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Bamboo+Inari", "To Osaka", "Osaka", "Osaka", "Home"];
 const dayRail = document.querySelector("[data-day-rail]");
 const dayCount = document.querySelector("[data-day-count]");
 const dayPrev = document.querySelector("[data-day-prev]");

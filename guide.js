@@ -93,16 +93,15 @@ const dayGuide = [
   },
   { // Day 07 · Thu 3 Dec
     legs: [
-      ["Airbnb → Fushimi Inari", "Walk to Misasagi, Tozai Line to Sanjo-Keihan, Keihan Main Line to Fushimi-Inari", "Leave at 6:30 AM. About 35–40 min, roughly ¥500 per adult. Backup: two taxis (about 20 min, ¥2,500–3,000 each)."],
-      ["Fushimi Inari → Arashiyama", "JR Inari → Kyoto, then JR Sagano Line → Saga-Arashiyama", "About 35 min with the change, roughly ¥400 on Suica. Lifts at Kyoto Station."],
-      ["Saga-Arashiyama → Bamboo Grove → Togetsukyo → Yoshiya → Kimono Forest", "Walk", "About 10 minutes between each, mostly flat."],
-      ["Arashiyama → Airbnb", "JR Sagano Line to Nijo, then subway Tozai Line to Misasagi", "About 35–45 min with one change, roughly ¥500 per adult. 10-min walk from Misasagi Exit 3. A direct taxi is about 40–60 min and ¥6,000–8,000 per car."],
-      ["Airbnb → Gion (dinner, optional)", "Tozai Line Misasagi ↔ Higashiyama", "About 5 min each way."]
+      ["Airbnb → Arashiyama", "Walk to Misasagi, Tozai Line to Nijo, JR Sagano Line to Saga-Arashiyama", "Leave at 7:45 AM. About 35–40 min with one change, roughly ¥500 per adult."],
+      ["Saga-Arashiyama → Bamboo Grove → Togetsukyo → Kimono Forest → Yoshiya", "Walk", "About 10 minutes between each, mostly flat."],
+      ["Arashiyama → Fushimi Inari", "JR Sagano Line to Kyoto, JR Nara Line to Inari", "About 25–30 min with one change, roughly ¥400 per adult. Inari Station is opposite the shrine gate."],
+      ["Fushimi Inari → Airbnb", "Keihan Main Line to Sanjo-Keihan, Tozai Line to Misasagi", "About 35–40 min, roughly ¥500. Two taxis (about 20 min) if tired."]
     ],
     solat: [
-      "Subuh: at the Airbnb before leaving at 6:30 AM (Subuh about 5:30, sunrise about 6:50).",
+      "Subuh: at the Airbnb before leaving (Subuh about 5:30, sunrise about 6:50).",
       "Zohor + Asar: jamak at Yoshiya Arashiyama, which has a prayer room and wudu facilities, at about 12:00 PM.",
-      "Maghrib + Isyak: jamak at Shinjuku-tei Gion's prayer room at about 6:00 PM, or at the Airbnb."
+      "Maghrib + Isyak: jamak at the Airbnb after getting home, about 5:00 PM."
     ]
   },
   { // Day 08 · Fri 4 Dec

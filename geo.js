@@ -448,13 +448,12 @@ const GEO = {
   {
    "stay": "kyoto",
    "stops": [
-    "fushimi_inari",
     "saga",
     "bamboo",
     "togetsukyo",
-    "yoshiya",
     "kimono",
-    "shinjukutei_gion"
+    "yoshiya",
+    "fushimi_inari"
    ]
   },
   {
