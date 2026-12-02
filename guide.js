@@ -132,10 +132,14 @@ const dayGuide = [
   },
   { // Day 10 · Sun 6 Dec
     legs: [
-      ["Airbnb → your one outing", "Train or taxi", "Choose the closest saved place. Keep it under 30 minutes each way."]
+      ["Airbnb → Amerikamura", "Osaka Metro Nagahori Tsurumi-ryokuchi Line, Taisho → Shinsaibashi, then 5-min walk", "About 15–20 min door to door. Two taxis about 15 min if tired."],
+      ["Amerikamura → Horie", "Walk (about 5–10 min west)", "Flat, calmer streets."],
+      ["Horie → Airbnb", "Metro from Shinsaibashi or Nishi-Ohashi to Taisho, or two taxis", "About 15–20 min."]
     ],
     solat: [
-      "Five prayers at the Airbnb, with the two jamak pairs: Zohor + Asar at lunch time, and Maghrib + Isyak after dinner."
+      "Subuh: at the Airbnb.",
+      "Zohor + Asar: jamak at lunch, about 1:00 PM, at a halal restaurant with prayer space (check Halal Gourmet Japan).",
+      "Maghrib + Isyak: jamak at the Airbnb after the early dinner."
     ]
   },
   { // Day 11 · Mon 7 Dec

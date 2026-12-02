@@ -277,6 +277,8 @@ const GEO = {
    "label": "Osaka Castle Park",
    "kind": "sight"
   },
+  "amemura": {"lat": 34.6720, "lng": 135.4985, "label": "Amerikamura (Triangle Park)", "kind": "shop"},
+  "horie": {"lat": 34.6738, "lng": 135.4922, "label": "Horie / Orange Street (approx)", "kind": "shop"},
   "shinsaibashi": {
    "lat": 34.66929,
    "lng": 135.5013,
@@ -373,6 +375,8 @@ const GEO = {
   "kimono": "A compact, mostly flat afternoon next to the Randen station.",
   "shinosaka": "Shinkansen station. On Day 11, take a 6:30–7:00 AM Nozomi to Tokyo.",
   "osaka_castle": "Park and exterior views are easier with a baby than the castle museum.",
+  "amemura": "Thrift, street art and Triangle Park. Busy on Sundays: carrier rather than stroller.",
+  "horie": "Calmer boutiques and cafés. Pin is approximate.",
   "shinsaibashi": "Covered shopping arcade, about 600 m, flat and rain-proof. Very busy on Saturdays: use the carrier and agree a meeting point.",
   "dotonbori": "Neon canal at dusk. Crowded and loud. Pray Maghrib here at dusk, or jamak Maghrib + Isyak at the Airbnb later.",
   "taisho": "Osaka Loop Line station near your Airbnb."
@@ -480,7 +484,10 @@ const GEO = {
   {
    "stay": "osaka",
    "stops": [
-    "shinsaibashi"
+    "shinsaibashi",
+    "amemura",
+    "horie",
+    "taisho"
    ]
   },
   {

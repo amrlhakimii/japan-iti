@@ -194,18 +194,20 @@ const days = [
   {
     number: "Day 10",
     date: "Sun · 6 Dec",
-    title: "A spare Osaka day",
+    title: "Amerikamura & Horie",
     category: "osaka",
-    lede: "Last full day, and tomorrow starts around 5 AM. Keep today easy, pack tonight, and be in bed early.",
+    lede: "Last full day, and tomorrow's taxis come at 5 AM. A slow morning, then an afternoon of thrift and street culture in Amerikamura and Horie, an early dinner and an early night.",
     events: [
-      ["9:00 AM", "Slow breakfast", "No fixed plan. Decide the day from sleep and weather.", "Flexible"],
-      ["10:30 AM–12:30 PM", "One easy outing", "Pick a department store, a favourite from the Places list or a warm indoor stop. If shopping ran short yesterday, go back to Shinsaibashi-suji early.", "One area"],
-      ["12:30–2:30 PM", "Lunch, prayer & baby reset", "Choose a confirmed halal-friendly meal and protect the full reset window.", "Reset"],
-      ["3:00–5:00 PM", "Free afternoon", "Shopping, laundry or an early return to the Airbnb. Buy breakfast and snacks for tomorrow's train.", "Open plan"],
-      ["6:00 PM", "Early dinner", "Eat early and keep it simple.", "Early night"],
-      ["7:00–8:30 PM", "Pack & set out clothes", "Pack everything tonight. Keep passports, feeds, nappies and one change of clothes in the cabin bag, and charge phones. Be asleep by 9:00 PM.", "Departure prep"]
+      ["9:00 AM", "Slow breakfast", "No rush. Most Amemura shops open around 11–12.", "Flexible"],
+      ["11:00–11:30 AM", "Metro to Shinsaibashi", "Osaka Metro Nagahori Tsurumi-ryokuchi Line from Taisho to Shinsaibashi (about 10–12 minutes), then a 5-minute walk west to Amerikamura. Two taxis (about 15 minutes) if everyone is tired.", "Metro"],
+      ["11:30 AM–1:00 PM", "Amerikamura (アメリカ村)", "Start at Triangle Park (三角公園), see the Peace on Earth mural and the mini Statue of Liberty, then thrift: 2nd STREET, RAGTAG and small vintage shops for used Japanese and US brands (check tags and condition; usually no returns). Big Step mall for a warm break. Narrow, busy streets on Sundays: carrier rather than stroller.", "Thrift & street culture"],
+      ["1:00–2:15 PM", "Halal lunch, Zohor + Asar (jamak) & baby reset", "Namba and Shinsaibashi have several halal restaurants: pick one with a prayer space on Halal Gourmet Japan and reconfirm hours. Takoyaki around Triangle Park is not halal-certified.", "Halal + prayer"],
+      ["2:15–4:00 PM", "Horie & Orange Street (堀江・立花通り)", "Just west of Amemura: calmer boutiques, sneaker and select shops, and cafés. Good for a coffee or matcha stop.", "Boutiques"],
+      ["4:00–5:00 PM", "Back to the Airbnb", "Metro from Shinsaibashi (or Nishi-Ohashi) back to Taisho, or two taxis. Buy breakfast and snacks for tomorrow's early train on the way.", "Home"],
+      ["6:00 PM", "Early dinner", "Eat early and keep it simple. Pray Maghrib + Isyak together (jamak).", "Early night"],
+      ["7:00–8:30 PM", "Pack & set out clothes", "Pack everything tonight. Keep passports, tax-free receipts, feeds, nappies and one change of clothes in the cabin bag, and charge phones. Be asleep by 9:00 PM.", "Departure prep"]
     ],
-    tip: "Book the two taxis for 6:00 AM the night before (use an app such as GO, or ask the host). Reserve the Shinkansen and Narita Express seats now, because early trains fill up."
+    tip: "Confirm tomorrow's 5:00 AM taxis to Shin-Osaka tonight (Tatsu or the GO app). Shinkansen and Narita Express seats are already booked on Klook. Bring passports for tax-free shopping today."
   },
   {
     number: "Day 11",
@@ -676,7 +678,7 @@ placesRoot.addEventListener("click", event => {
 
 applyPlaceFilters();
 
-const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Bamboo+Inari", "To Osaka", "Osaka", "Osaka", "Home"];
+const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Bamboo+Inari", "To Osaka", "Osaka", "Amemura", "Home"];
 const dayRail = document.querySelector("[data-day-rail]");
 const dayCount = document.querySelector("[data-day-count]");
 const dayPrev = document.querySelector("[data-day-prev]");
