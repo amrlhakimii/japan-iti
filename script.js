@@ -136,22 +136,24 @@ const days = [
   {
     number: "Day 07",
     date: "Thu · 3 Dec",
-    title: "Quiet east Kyoto",
+    title: "Fushimi Inari & Arashiyama bamboo",
     category: "kyoto",
-    lede: "Arashiyama swapped for the quieter east side, close to your Airbnb: Bishamon-do's maple steps, the Nanzen-ji aqueduct and Keage Incline, halal lunch with a prayer room in Gion, and Gion Shirakawa at dusk.",
+    lede: "Beat the crowds by starting very early: the torii gates of Fushimi Inari at 7 AM, then the Arashiyama Bamboo Grove before mid-morning, halal lunch with a prayer room, and a quiet afternoon.",
     events: [
-      ["8:30–8:45 AM", "Taxis to Bishamon-do", "About 10 minutes from the Airbnb (two taxis, roughly ¥1,200–1,500 each), or about 25 minutes on foot. Arrive early, before the autumn visitors.", "Taxi"],
-      ["8:45–9:45 AM", "Bishamon-do (毘沙門堂)", "Famous in late November and early December for the red maple-leaf carpet on the stone steps. The approach and steps are free; the hall interior is a small fee. Far quieter than Arashiyama. Steps: carrier rather than stroller.", "Autumn leaves"],
-      ["10:00–10:20 AM", "Tozai Line to Keage", "Walk or taxi to Yamashina Station, then the subway Tozai Line to Keage (蹴上), about 10 minutes, roughly ¥260 on Suica. Lifts at both stations.", "Subway"],
-      ["10:20–11:45 AM", "Keage Incline & Nanzen-ji aqueduct", "Walk up the old railway track of the Keage Incline (free, flat, great photos), then into Nanzen-ji's grounds for the brick aqueduct (水路閣) and autumn colours. Grounds and aqueduct are free; the Sanmon gate climb is optional and steep. Skip Eikan-do next door: it is the crowded one.", "Quiet walk"],
-      ["11:45 AM–12:15 PM", "Philosopher's Path (south end), optional", "A short, flat canal-side stroll if everyone has energy; otherwise go straight to lunch.", "Optional"],
-      ["12:30–1:45 PM", "Lunch at Gion Naritaya, Zohor + Asar (jamak)", "Halal ramen in Rinka-cho, Higashiyama, about 10 minutes by taxi from Nanzen-ji. Listed with an on-site prayer room and wudu area: pray Zohor then Asar together. Reconfirm hours.", "Halal + prayer", [{ label: "Gion Naritaya in Maps", url: "https://www.google.com/maps/search/?api=1&query=Gion+Naritaya+Halal+Ramen+Kyoto" }]],
-      ["1:45–4:00 PM", "Back to the Airbnb to rest", "Tozai Line from Higashiyama to Misasagi, about 5 minutes, then the 13-minute walk. Feed and nap.", "Rest"],
-      ["4:30–5:45 PM", "Gion Shirakawa at dusk", "Tozai Line Misasagi to Higashiyama, then a short walk. The willow-lined Shirakawa canal and its stone bridge are calmer than Hanami-koji; skip Kiyomizu-dera, which is very crowded. Lanterns come on around sunset.", "Quiet evening"],
-      ["6:00–7:15 PM", "Dinner at Halal Wagyu Ramen Shinjuku-tei Gion", "Halal-certified, with a prayer room and wudu area, about a minute from the Gion bus stop. Pray Maghrib and Isyak together (jamak). Reserve on TableCheck and reconfirm hours.", "Halal + prayer", [{ label: "Shinjuku-tei Gion booking", url: "https://www.tablecheck.com/shinjukutei-gionkyoto" }]],
-      ["7:30 PM", "Home & pack for Osaka", "Tozai Line Higashiyama → Misasagi. Pack tonight: taxis to JR Yamashina leave at 9:30 tomorrow.", "Prep"]
+      ["Before 6:40 AM", "Subuh & quick breakfast", "Kyoto Subuh is about 5:30 AM and sunrise about 6:50 AM. Pack the carrier, a feed and warm layers.", "Early start"],
+      ["6:45 AM", "Taxis to Fushimi Inari", "Two taxis from the Airbnb, about 20 minutes over the hill, roughly ¥2,500–3,000 each. Mornings are the only quiet time here.", "Taxi"],
+      ["7:10–8:30 AM", "Fushimi Inari Taisha (伏見稲荷大社)", "Open 24 hours and free. Walk the Senbon Torii (thousands of red gates) while it is still quiet; the higher you go, the fewer people. Turning back at the Yotsutsuji viewpoint (about 30–40 minutes up) is plenty. Steps all the way: carrier only, leave the stroller folded at the bottom.", "Torii gates"],
+      ["8:40–9:15 AM", "Train to Arashiyama", "JR Inari to Kyoto (about 5 minutes), then the JR Sagano Line to Saga-Arashiyama (about 15 minutes), roughly ¥400 in total on Suica.", "Train"],
+      ["9:20–10:15 AM", "Arashiyama Bamboo Grove (竹林の小径)", "Weekday mid-morning is busier than dawn but manageable. The main path is paved. Optional: Okochi Sanso at the far end (about ¥1,000, includes matcha and a sweet) is much calmer.", "Bamboo"],
+      ["10:15–11:15 AM", "Togetsukyo Bridge & riverside", "Autumn leaves may still be out. Matcha drinks and soft-serve on the main street (check sweets for ゼラチン and 洋酒). The riverside upstream is calmer than the bridge.", "Gentle walk"],
+      ["11:30 AM–12:45 PM", "Lunch at Yoshiya Arashiyama", "Halal-certified options plus a prayer room and wudu facilities: pray Zohor and Asar together (jamak). Reserve and reconfirm ahead.", "Halal + prayer"],
+      ["12:45–1:15 PM", "Kimono Forest", "The colourful pillars at Randen Arashiyama station, a quick flat stop.", "Easy"],
+      ["1:30–2:30 PM", "Back to the Airbnb", "JR Saga-Arashiyama to Kyoto, then JR to Yamashina and a short taxi; or two taxis direct (about 40 minutes, roughly ¥6,000+ each) if everyone is tired.", "Home"],
+      ["2:30–5:00 PM", "Rest, feed & nap", "A long early day, so protect this block.", "Rest"],
+      ["6:00–7:15 PM", "Dinner at Halal Wagyu Ramen Shinjuku-tei Gion (optional)", "Halal-certified with a prayer room: pray Maghrib and Isyak together (jamak). Tozai Line Misasagi to Higashiyama, about 5 minutes. A short walk along Gion Shirakawa afterwards if you have energy. Otherwise eat near the Airbnb.", "Halal + prayer", [{ label: "Shinjuku-tei Gion booking", url: "https://www.tablecheck.com/shinjukutei-gionkyoto" }]],
+      ["8:00 PM", "Pack for Osaka", "Taxis to JR Yamashina leave at 9:30 tomorrow.", "Prep"]
     ],
-    tip: "Chosen for fewer crowds. Bishamon-do and the Nanzen-ji aqueduct are best in the morning; Gion Shirakawa is calmest just after sunset. If it rains, Nanzen-ji's covered halls and an earlier rest at the Airbnb keep the day easy."
+    tip: "The only way to enjoy Fushimi Inari and the Bamboo Grove without big crowds is to be early. If anyone is too tired for 6:45, swap the order: Bamboo Grove first at about 8:00, then Fushimi Inari after lunch, climbing past the first gates where it thins out."
   },
   {
     number: "Day 08",
@@ -503,7 +505,7 @@ const checklist = [
   "Book the Tokyo Station to Kawaguchiko highway bus on Klook for 1 Dec (about 9:50 AM, 6 adults)",
   "Book Shibuya Sky timed entry",
   "Choose priority streetwear stores and check release-day rules",
-  "Reserve Gyumon Ginza (Mon 30 Nov) and Shinjuku-tei Gion Kyoto (Thu 3 Dec dinner)",
+  "Reserve Gyumon Ginza (Mon 30 Nov) and Yoshiya Arashiyama (Thu 3 Dec lunch) and Shinjuku-tei Gion Kyoto (Thu 3 Dec dinner, optional)",
   "Confirm Airbnb luggage storage, cot and Yamato acceptance",
   "Check the Klook emails for the 7 Dec Nozomi 68 and Narita Express 15 vouchers, and save every QR code offline",
   "Pack carrier, compact stroller, rain cover, tissues and hand towel",
@@ -670,7 +672,7 @@ placesRoot.addEventListener("click", event => {
 
 applyPlaceFilters();
 
-const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Kyoto east", "To Osaka", "Osaka", "Osaka", "Home"];
+const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Inari+Bamboo", "To Osaka", "Osaka", "Osaka", "Home"];
 const dayRail = document.querySelector("[data-day-rail]");
 const dayCount = document.querySelector("[data-day-count]");
 const dayPrev = document.querySelector("[data-day-prev]");

@@ -93,16 +93,15 @@ const dayGuide = [
   },
   { // Day 07 · Thu 3 Dec
     legs: [
-      ["Airbnb → Bishamon-do", "Taxi (about 10 min) or walk (about 25 min)", "Two taxis, roughly ¥1,200–1,500 each. Leave at about 8:30 AM."],
-      ["Bishamon-do → Keage", "Walk or taxi to Yamashina Station, then Tozai Line to Keage", "About 10 min on the subway, roughly ¥260 on Suica. Lifts at both stations."],
-      ["Keage Incline → Nanzen-ji → Philosopher's Path (south end)", "Walk", "All flat and close together. Skip Eikan-do (crowded)."],
-      ["Nanzen-ji → Gion Naritaya", "Taxi (about 10 min)", "Lunch and prayer room."],
-      ["Gion → Airbnb", "Tozai Line Higashiyama → Misasagi (about 5 min), then 13-min walk", "Rest in the afternoon."],
-      ["Airbnb → Gion Shirakawa → Shinjuku-tei Gion → Airbnb", "Tozai Line Misasagi ↔ Higashiyama, short walks", "Evening out about 4:30–7:30 PM."]
+      ["Airbnb → Fushimi Inari", "Two taxis (about 20 min)", "Leave at 6:45 AM. Roughly ¥2,500–3,000 per car."],
+      ["Fushimi Inari → Arashiyama", "JR Inari → Kyoto, then JR Sagano Line → Saga-Arashiyama", "About 35 min with the change, roughly ¥400 on Suica. Lifts at Kyoto Station."],
+      ["Saga-Arashiyama → Bamboo Grove → Togetsukyo → Yoshiya → Kimono Forest", "Walk", "About 10 minutes between each, mostly flat."],
+      ["Arashiyama → Airbnb", "JR to Kyoto, JR to Yamashina, short taxi; or two taxis direct", "About 50 min by train, or about 40 min by taxi (roughly ¥6,000+ each)."],
+      ["Airbnb → Gion (dinner, optional)", "Tozai Line Misasagi ↔ Higashiyama", "About 5 min each way."]
     ],
     solat: [
-      "Subuh: at the Airbnb before leaving (Kyoto sunrise is about 6:50 AM).",
-      "Zohor + Asar: jamak at Gion Naritaya's prayer room at about 1:00 PM.",
+      "Subuh: at the Airbnb before the 6:45 AM taxis (Subuh about 5:30, sunrise about 6:50).",
+      "Zohor + Asar: jamak at Yoshiya Arashiyama, which has a prayer room and wudu facilities, at about 12:00 PM.",
       "Maghrib + Isyak: jamak at Shinjuku-tei Gion's prayer room at about 6:00 PM, or at the Airbnb."
     ]
   },
