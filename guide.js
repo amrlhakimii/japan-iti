@@ -81,14 +81,14 @@ const dayGuide = [
     legs: [
       ["Airbnb → Lawson Kawaguchiko", "Drive (short)", "Check out at about 9:15. Coffee and a quick Fuji photo at 9:30; customer parking only, never stop on the road."],
       ["Airbnb → Mishima", "Drive one-way (about 1 hr 15 min–1 hr 30 min)", "Leave Lawson at about 10:00 AM. Refuel near Mishima, then return the van at the Toyota Mishima Shinkansen Ext. shop by 12:30 PM. Reservation 99951151400. Your brother drives, and must be registered as driver at pickup. He needs his passport, International Driving Permit and Malaysian licence."],
-      ["Toyota shop → Mishima Station", "Walk or short taxi", "Walk to the Shinkansen entrance with the overnight bags. Eat lunch near the station and keep a buffer for traffic."],
+      ["Toyota shop → Mishima Station", "Walk or short taxi", "Walk to the Shinkansen entrance with the overnight bags. Lunch is in Kyoto; buy snacks for the train."],
       ["Mishima → Kyoto", "Hikari 713 (about 1 hr 51 min)", "Leaves Mishima at 1:46 PM, reaches Kyoto at 3:37 PM. Car 13, seats 3A–3C and 4A–4C."],
       ["Kyoto Station → Kyoto Airbnb (Yamashina)", "Subway to Misasagi, then 13-min walk (default); two taxis optional", "Only two suitcases and the stroller today. Best public route: Karasuma Line to Karasuma-Oike, Tozai Line to Misasagi (御陵), about 20–25 min and ¥260–290, then a 13-min walk. JR Yamashina is a 25–30 min walk, so add a short taxi from there. Taxi from Kyoto Station about 20 min, roughly ¥3,000–3,500 per car."]
     ],
     solat: [
       "Subuh: before the 6:45 AM departure, about 5:00–6:30.",
-      "Zohor + Asar: jamak taqdim at lunch near Mishima Station, about 12:30, before the train.",
-      "Maghrib + Isyak: jamak on arrival at the Kyoto Airbnb, about 6:15 PM (jamak ta'khir), or Maghrib on the Shinkansen and Isyak at the Airbnb."
+      "Zohor + Asar: jamak ta'khir at the Kyoto Tower prayer space (2 min from Kyoto Station Central Exit) at about 3:45 PM, before Maghrib at about 4:45. Or pray at Mishima before the 1:46 train.",
+      "Maghrib + Isyak: jamak at the Kyoto Airbnb after check-in, about 6:15 PM (jamak ta'khir)."
     ]
   },
   { // Day 07 · Thu 3 Dec
