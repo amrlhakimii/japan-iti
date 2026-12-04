@@ -164,17 +164,19 @@ const days = [
     date: "Fri · 4 Dec",
     title: "Kyoto to Osaka",
     category: "transit",
-    lede: "Taxi to JR Yamashina, the JR Special Rapid straight to Osaka, then taxis to the Airbnb. All the luggage travels with you today, so the plan keeps walking and transfers to a minimum.",
+    lede: "Uber to JR Yamashina, the Special Rapid straight to Osaka, taxis to the Airbnb and an early luggage drop at 12:00, then halal lunch, an easy afternoon and check-in at 4 PM.",
     events: [
       ["8:00 AM", "Slow breakfast & final pack", "Repack feeds, nappies and one change of clothes in the day bag. Leave the Kyoto annex tidy and follow the host's check-out instructions for the key.", "Easy start"],
-      ["9:30 AM", "Check out & taxis to JR Yamashina", "Checkout is before 10:00. Pre-booked taxis from the Airbnb to JR Yamashina Station, about 2 km and 5–10 minutes, roughly ¥1,000–1,300 per car (about ¥4,000–5,200 for four cars). Taxi plan for luggage-heavy transfers: 6 adults, 1 infant, 9–10 medium (24-inch) suitcases and 1 full-size foldable stroller. Budget four standard taxis, subject to confirmed capacity (ask whether two jumbo/van taxis can replace them), and request an infant car seat in one car.", "Taxi"],
-      ["10:00–10:45 AM", "JR Special Rapid Yamashina → Osaka", "新快速 (Special Rapid) on the JR Biwako/Kyoto Line towards 大阪, about 33–40 minutes direct, roughly ¥800–900 per adult on Suica (Yamashina is outside the cheaper Kyoto–Osaka fare; the gate shows the exact fare), no reservation. Use the JR station, not the subway. After the morning rush; board at the front or back car and keep the suitcases by the doors.", "Train"],
-      ["10:45–11:30 AM", "Taxis Osaka Station → Osaka Airbnb", "Taxi rank at Osaka Station, about 15–20 minutes to Izuo, roughly ¥2,500–3,000 per car (about ¥10,000–12,000 for four cars). Drop the luggage early only if the host has confirmed it.", "Taxi"],
-      ["11:30 AM–4:00 PM", "Lunch, prayer & baby reset", "With the bags dropped, eat and pray Zohor + Asar (jamak) nearby, and protect a full feed and nap window. If early drop-off is not possible, use Osaka Station coin lockers (large ones fill early) before taking the taxis later.", "Reset"],
-      ["4:00–5:00 PM", "Osaka check-in", "1-chōme-18-25 Izuo, Osaka 551-0031. The lockbox code comes from the host, so message Tatsu before arriving.", "Check-in"],
-      ["6:30 PM", "Simple dinner & early night", "Pick up easy food near the Airbnb and save sightseeing for tomorrow.", "Rest"]
+      ["9:30 AM", "Check out & Uber to JR Yamashina", "Uber booked for 9:30 (after the morning commuter rush) from the house to JR Yamashina Station. Remember the parcel: the Kyoto host is sending the item we left behind to the Osaka Airbnb.", "Taxi"],
+      ["~10:00 AM", "JR Special Rapid Yamashina → Osaka", "新快速 towards 大阪, stayed on one stop past Shin-Osaka to JR Osaka Station (cheaper taxis from there). Arrived early.", "Train"],
+      ["~11:30 AM–12:00 PM", "Taxis Osaka Station → Osaka Airbnb", "From the South Exit (南口) or Sakurabashi taxi ranks. Show drivers 大阪市大正区泉尾1-18-25. About 15–20 minutes, roughly ¥2,500–3,000 per car.", "Taxi"],
+      ["12:00 PM", "Drop the luggage at the Airbnb", "Early luggage drop at 12:00; full check-in is from 4:00 PM. Keep passports, valuables and baby essentials with you.", "Luggage"],
+      ["12:30–2:00 PM", "Halal lunch, Zohor + Asar (jamak)", "Namba and Shinsaibashi have the most halal options: Osaka Metro Nagahori Tsurumi-ryokuchi Line from Taisho to Shinsaibashi, about 10–12 minutes. Pick one with a prayer space on Halal Gourmet Japan and reconfirm hours.", "Halal + prayer"],
+      ["2:00–3:30 PM", "Easy afternoon (optional)", "Because you arrived early: a gentle first look at Shinsaibashi-suji (covered arcade, rain-proof) or simply rest. Save Osaka Castle and Dotonbori for tomorrow and Amerikamura for Sunday.", "Flexible"],
+      ["4:00 PM", "Osaka check-in", "Back to the Airbnb (metro to Taisho or taxi). Lockbox code from Tatsu. Feed the baby and rest.", "Check-in"],
+      ["6:30 PM", "Simple dinner & early night", "Easy food near the Airbnb. Pray Maghrib + Isyak together (jamak).", "Rest"]
     ],
-    tip: "Confirm early luggage drop-off with the Osaka host (Tatsu) before 4 Dec. Book the Kyoto taxis to Yamashina the day before through the host or the GO app."
+    tip: "Parcel from Kyoto: ask for delivery on Sat 5 Dec, 19:00–21:00 (cash on delivery) to 大阪市大正区泉尾1-18-25, host phone 06-7220-3598. It must arrive before you leave at 5 AM on 7 Dec."
   },
   {
     number: "Day 09",
