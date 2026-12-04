@@ -172,8 +172,9 @@ const days = [
       ["~11:30 AM–12:00 PM", "Taxis Osaka Station → Osaka Airbnb", "From the South Exit (南口) or Sakurabashi taxi ranks. Show drivers 大阪市大正区泉尾1-18-25. About 15–20 minutes, roughly ¥2,500–3,000 per car.", "Taxi"],
       ["12:00 PM", "Drop the luggage at the Airbnb", "Early luggage drop at 12:00; full check-in is from 4:00 PM. Keep passports, valuables and baby essentials with you.", "Luggage"],
       ["12:30–2:00 PM", "Halal lunch, Zohor + Asar (jamak)", "Namba and Shinsaibashi have the most halal options: Osaka Metro Nagahori Tsurumi-ryokuchi Line from Taisho to Shinsaibashi, about 10–12 minutes. Pick one with a prayer space on Halal Gourmet Japan and reconfirm hours.", "Halal + prayer"],
-      ["2:00–3:30 PM", "Easy afternoon (optional)", "Because you arrived early: a gentle first look at Shinsaibashi-suji (covered arcade, rain-proof) or simply rest. Save Osaka Castle and Dotonbori for tomorrow and Amerikamura for Sunday.", "Flexible"],
-      ["4:00 PM", "Osaka check-in", "Back to the Airbnb (metro to Taisho or taxi). Lockbox code from Tatsu. Feed the baby and rest.", "Check-in"],
+      ["2:00–3:00 PM", "Shinsaibashi-suji (心斎橋筋)", "The covered shopping arcade (rain-proof): UNIQLO, GU, sneaker shops, drugstores and Don Quijote. Bring passports for tax-free.", "Shopping"],
+      ["3:00–4:15 PM", "Walk west to Orange Street (立花通り, Horie)", "About 10–15 minutes on foot, passing through Amerikamura. Calm boutiques, select and sneaker shops, vintage, furniture and cafés; Horie Park nearby for a baby break. Look for jackets, trousers or a bag rather than more tees.", "Boutiques"],
+      ["4:30 PM", "Osaka check-in", "Metro from Nishi-Ohashi (西大橋) 2 stops to Taisho (大正), about 5 minutes, or a short taxi. Lockbox code from Tatsu. Feed the baby and rest.", "Check-in"],
       ["6:30 PM", "Simple dinner & early night", "Easy food near the Airbnb. Pray Maghrib + Isyak together (jamak).", "Rest"]
     ],
     tip: "Parcel from Kyoto: ask for delivery on Sat 5 Dec, 19:00–21:00 (cash on delivery) to 大阪市大正区泉尾1-18-25, host phone 06-7220-3598. It must arrive before you leave at 5 AM on 7 Dec."
