@@ -144,7 +144,7 @@ const dayGuide = [
   },
   { // Day 11 · Mon 7 Dec
     legs: [
-      ["Airbnb → Shin-Osaka", "Klook private transfer, 2 cars (about 20–25 min)", "Order RJX060731. Pickup 5:00 AM; at Shin-Osaka by about 5:25–5:30. Operator +81 90-8780-9888. Driver details by 6 PM on 6 Dec."],
+      ["Airbnb → Shin-Osaka", "Klook private transfer, 2 cars (about 20–25 min)", "Order RJX060731. Pickup 5:00 AM; at Shin-Osaka by about 5:25–5:30. Confirmed: 3 adults and 5 suitcases per car, stroller in Car 1, baby on lap. Drivers contact you on WhatsApp before 11 PM on 6 Dec. Operator +81 90-8780-9888."],
       ["Shin-Osaka → Tokyo", "Shinkansen Nozomi (about 2.5 hr)", "Nozomi 68, 6:33 AM to 8:57 AM. Booked on Klook with reserved ordinary-car seats (Car 4, seats 5A–C and 6A–C) and QR-code boarding."],
       ["Tokyo Station → Narita", "Narita Express (about 1 hr)", "Narita Express 15, 10:03 AM to 10:54 AM, car 10. Booked on Klook. You have about 66 minutes after the Shinkansen lands, so use lifts, and exchange the QR slips at a JR East machine if your voucher says so."],
       ["Narita → Shanghai → KLIA", "MU524, then MU8591 (operated by Shanghai Airlines FM863)", "MU524 Narita T2 13:50 → Pudong T1 16:30. About 7 h 40 min in Shanghai. MU8591 Pudong T1 00:10 on 8 Dec → KLIA T1 6:00 AM. Ask Narita for bags tagged through to KUL and both boarding passes; otherwise use the Pudong transfer desk (check-in closes 23:20)."]
