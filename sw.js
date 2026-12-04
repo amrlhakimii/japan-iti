@@ -1,4 +1,4 @@
-const VERSION = 'v84';
+const VERSION = 'v85';
 const SHELL_CACHE = `japan-shell-${VERSION}`;
 const RUNTIME_CACHE = `japan-runtime-${VERSION}`;
 const MAX_RUNTIME = 80;
