@@ -271,6 +271,8 @@ const GEO = {
    "label": "Shin-Osaka Station",
    "kind": "transport"
   },
+  "umeda": {"lat": 34.7025, "lng": 135.4959, "label": "Umeda (Osaka Station)", "kind": "shop"},
+  "kaiyukan": {"lat": 34.6545, "lng": 135.4290, "label": "Osaka Aquarium Kaiyukan", "kind": "sight"},
   "osaka_castle": {
    "lat": 34.68653,
    "lng": 135.52725,
@@ -374,6 +376,8 @@ const GEO = {
   "yoshiya": "Halal-certified with a prayer room and wudu facilities. Reserve ahead. Pin is approximate.",
   "kimono": "A compact, mostly flat afternoon next to the Randen station.",
   "shinosaka": "Shinkansen station. On Day 11, take a 6:30–7:00 AM Nozomi to Tokyo.",
+  "umeda": "Indoor department stores, Nintendo Osaka and Pokémon Center (Daimaru Umeda).",
+  "kaiyukan": "Whale sharks, indoors, baby-friendly.",
   "osaka_castle": "Park and exterior views are easier with a baby than the castle museum.",
   "amemura": "Thrift, street art and Triangle Park. Busy on Sundays: carrier rather than stroller.",
   "horie": "Calmer boutiques and cafés. Pin is approximate.",
@@ -476,17 +480,14 @@ const GEO = {
    "stay": "osaka",
    "stops": [
     "osaka_castle",
-    "shinsaibashi",
-    "dotonbori",
+    "umeda",
     "taisho"
    ]
   },
   {
    "stay": "osaka",
    "stops": [
-    "shinsaibashi",
-    "amemura",
-    "horie",
+    "kaiyukan",
     "taisho"
    ]
   },

@@ -182,35 +182,36 @@ const days = [
   {
     number: "Day 09",
     date: "Sat · 5 Dec",
-    title: "An easy Osaka day",
+    title: "Osaka Castle & Umeda",
     category: "osaka",
-    lede: "One main Osaka sight, a halal-checked lunch, a long reset, then the Shinsaibashi shopping street and Dotonbori at dusk.",
+    lede: "An easier day after walking 10 km+ on Friday (Shinsaibashi, Amerikamura, Horie, Dotonbori and Hard Rock are done): Osaka Castle in the morning, then indoor Umeda with lifts everywhere, and home by 7 PM for the Kyoto parcel.",
     events: [
-      ["9:00 AM", "Slow breakfast at the Airbnb", "Review energy and weather before choosing the plan.", "Flexible"],
-      ["10:30 AM–12:30 PM", "Osaka Castle Park", "Park and exterior views are easier with a baby than queueing inside. Paths are long but stroller-friendly.", "Main sight"],
-      ["12:30–2:30 PM", "Lunch, prayer & baby reset", "No Osaka restaurant has been shortlisted yet, so confirm a halal-friendly option the night before.", "Plan ahead"],
-      ["2:45–5:30 PM", "Shinsaibashi-suji shopping, then Dotonbori", "The family wants to shop here, so this is a planned stop. Go to Shinsaibashi Station and walk the covered arcade south (about 600 m), taking breaks in the shops. Finish at the canal and neon signs of Dotonbori around dusk. Saturday is packed, so use the carrier, agree a meeting point in case you get separated, and split into two groups if needed.", "Planned"],
-      ["6:30 PM", "Easy dinner", "Choose takeaway or a reservable place near the Airbnb rather than queueing in a crowd.", "Low pressure"]
+      ["9:00 AM", "Sleep in & slow breakfast", "Rest legs after yesterday.", "Easy start"],
+      ["10:30 AM", "JR Loop Line to Osakajokoen", "From Taisho (大正) via Tennoji to Osakajokoen (大阪城公園), about 20–25 minutes on Suica.", "Train"],
+      ["11:00 AM–12:30 PM", "Osaka Castle", "Walk the grounds and the great stone walls to the main keep. Going inside (museum and top-floor view) is about ¥600 and usually queues, so optional. Paths are long but stroller-friendly; take a taxi between gates if legs are tired.", "Main sight"],
+      ["12:45–1:00 PM", "JR Loop Line to Osaka Station (Umeda)", "About 10 minutes.", "Train"],
+      ["1:00–2:15 PM", "Halal lunch, Zohor + Asar (jamak)", "Pick a halal restaurant with prayer space in Umeda on Halal Gourmet Japan and reconfirm hours.", "Halal + prayer"],
+      ["2:15–4:30 PM", "Umeda, indoors", "Nintendo Osaka and Pokémon Center (Daimaru Umeda), plus Grand Front, LUCUA or Hankyu if anyone has energy. Lifts everywhere; plan sit-down breaks.", "Indoor"],
+      ["5:00 PM", "Home", "JR Loop Line Osaka → Taisho, about 11 minutes. Pray Maghrib (about 4:45) at home or in Umeda.", "Train"],
+      ["7:00–9:00 PM", "Receive the Kyoto parcel", "The item left in Kyoto arrives 19:00–21:00, cash on delivery: keep cash ready. Easy dinner, Maghrib + Isyak (jamak).", "Parcel"]
     ],
-    tip: "Do not add Nara or Kyoto on top of this. Osaka is the final base, so keep the trip's pace gentle."
+    tip: "If everyone is still tired, skip Umeda and come home after the castle."
   },
   {
     number: "Day 10",
     date: "Sun · 6 Dec",
-    title: "Amerikamura & Horie",
+    title: "Kaiyukan & packing",
     category: "osaka",
-    lede: "Last full day, and tomorrow's taxis come at 5 AM. A slow morning, then an afternoon of thrift and street culture in Amerikamura and Horie, an early dinner and an early night.",
+    lede: "Last full day, and tomorrow's cars come at 5 AM. A warm indoor morning at Osaka Aquarium Kaiyukan, then home early to pack.",
     events: [
-      ["9:00 AM", "Slow breakfast", "No rush. Most Amemura shops open around 11–12.", "Flexible"],
-      ["11:00–11:30 AM", "Metro to Shinsaibashi", "Osaka Metro Nagahori Tsurumi-ryokuchi Line from Taisho to Shinsaibashi (about 10–12 minutes), then a 5-minute walk west to Amerikamura. Two taxis (about 15 minutes) if everyone is tired.", "Metro"],
-      ["11:30 AM–1:00 PM", "Amerikamura (アメリカ村)", "Start at Triangle Park (三角公園), see the Peace on Earth mural and the mini Statue of Liberty, then thrift: 2nd STREET, RAGTAG and small vintage shops for used Japanese and US brands (check tags and condition; usually no returns). Big Step mall for a warm break. Narrow, busy streets on Sundays: carrier rather than stroller.", "Thrift & street culture"],
-      ["1:00–2:15 PM", "Halal lunch, Zohor + Asar (jamak) & baby reset", "Namba and Shinsaibashi have several halal restaurants: pick one with a prayer space on Halal Gourmet Japan and reconfirm hours. Takoyaki around Triangle Park is not halal-certified.", "Halal + prayer"],
-      ["2:15–4:00 PM", "Horie & Orange Street (堀江・立花通り)", "Just west of Amemura: calmer boutiques, sneaker and select shops, and cafés. Good for a coffee or matcha stop.", "Boutiques"],
-      ["4:00–5:00 PM", "Back to the Airbnb", "Metro from Shinsaibashi (or Nishi-Ohashi) back to Taisho, or two taxis. Buy breakfast and snacks for tomorrow's early train on the way.", "Home"],
-      ["6:00 PM", "Early dinner", "Eat early and keep it simple. Pray Maghrib + Isyak together (jamak).", "Early night"],
-      ["7:00–8:30 PM", "Pack & set out clothes", "Pack everything tonight. Keep passports, tax-free receipts, feeds, nappies and one change of clothes in the cabin bag, and charge phones. Be asleep by 9:00 PM.", "Departure prep"]
+      ["9:00 AM", "Slow breakfast", "No rush.", "Easy start"],
+      ["10:00–10:30 AM", "To Osaka Aquarium Kaiyukan", "JR Loop Line from Taisho to Bentencho (弁天町), then the Osaka Metro Chuo Line to Osakako (大阪港), about 20 minutes, then a 5-minute walk. Or a taxi, about 15 minutes.", "Train"],
+      ["10:30 AM–1:00 PM", "Osaka Aquarium Kaiyukan (海遊館)", "One of Japan's best aquariums, with whale sharks. Indoors, warm and great for the baby. Optional: the Tempozan Ferris wheel next door for bay views.", "Aquarium"],
+      ["1:00–2:00 PM", "Lunch, Zohor + Asar (jamak)", "Check Halal Gourmet Japan for the Tempozan / Osakako area, or eat back in Namba or near the Airbnb.", "Halal + prayer"],
+      ["2:30 PM", "Home", "Same route back, or a taxi.", "Home"],
+      ["3:00–8:30 PM", "Pack & set out clothes", "Pack all 10 suitcases (5 per car). Keep passports, tax-free receipts, feeds, nappies and one change of clothes in the cabin bag; charge phones. Keep WhatsApp on: the drivers message before 11 PM. Easy dinner, Maghrib + Isyak (jamak). Be asleep by 9:00 PM.", "Departure prep"]
     ],
-    tip: "Confirm tomorrow's 5:00 AM taxis to Shin-Osaka tonight (Tatsu or the GO app). Shinkansen and Narita Express seats are already booked on Klook. Bring passports for tax-free shopping today."
+    tip: "Klook transfer RJX060731: 5:00 AM pickup, 2 cars. If the drivers have not messaged by about 10 PM, contact the operator on +81 90-8780-9888 or Klook."
   },
   {
     number: "Day 11",
@@ -681,7 +682,7 @@ placesRoot.addEventListener("click", event => {
 
 applyPlaceFilters();
 
-const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Bamboo+Inari", "To Osaka", "Osaka", "Amemura", "Home"];
+const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Bamboo+Inari", "To Osaka", "Castle+Umeda", "Kaiyukan", "Home"];
 const dayRail = document.querySelector("[data-day-rail]");
 const dayCount = document.querySelector("[data-day-count]");
 const dayPrev = document.querySelector("[data-day-prev]");

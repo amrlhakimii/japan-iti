@@ -120,26 +120,25 @@ const dayGuide = [
   },
   { // Day 09 · Sat 5 Dec
     legs: [
-      ["Airbnb → Osaka Castle Park", "JR Osaka Loop Line from Taisho", "About 25 min. Get off at Osakajokoen Station. Check the lift."],
-      ["Castle Park → Shinsaibashi-suji → Dotonbori", "Train (about 20–30 min, one transfer) or taxi, then walk", "Get off at Shinsaibashi, walk the covered arcade south for about 10 minutes to Dotonbori. Crowded and loud: use the carrier, not the stroller."],
-      ["Dotonbori → Airbnb", "Metro Nagahori Tsurumi-ryokuchi Line to Taisho (about 15 min)", "Go back before 7:00 PM."]
+      ["Airbnb → Osaka Castle", "JR Osaka Loop Line, Taisho → Osakajokoen (via Tennoji)", "About 20–25 min. Check the lift."],
+      ["Osaka Castle → Umeda", "JR Osaka Loop Line, Osakajokoen → Osaka", "About 10 min."],
+      ["Umeda → Airbnb", "JR Osaka Loop Line, Osaka → Taisho", "About 11 min. Home by 7 PM for the parcel."]
     ],
     solat: [
       "Subuh: before breakfast.",
-      "Zohor + Asar: jamak at a halal restaurant or a quiet corner, about 12:30–2:00 PM. Check the Halal Gourmet Japan app for prayer space near your lunch spot.",
-      "Maghrib + Isyak: jamak at the Airbnb when you get home, about 7:00 PM (jamak ta'khir), or Maghrib at Dotonbori at dusk."
+      "Zohor + Asar: jamak at lunch in Umeda, about 1:00 PM, at a halal restaurant with prayer space.",
+      "Maghrib + Isyak: jamak at the Airbnb after getting home (jamak ta'khir)."
     ]
   },
   { // Day 10 · Sun 6 Dec
     legs: [
-      ["Airbnb → Amerikamura", "Osaka Metro Nagahori Tsurumi-ryokuchi Line, Taisho → Shinsaibashi, then 5-min walk", "About 15–20 min door to door. Two taxis about 15 min if tired."],
-      ["Amerikamura → Horie", "Walk (about 5–10 min west)", "Flat, calmer streets."],
-      ["Horie → Airbnb", "Metro from Shinsaibashi or Nishi-Ohashi to Taisho, or two taxis", "About 15–20 min."]
+      ["Airbnb → Kaiyukan", "JR Loop Line Taisho → Bentencho, then Osaka Metro Chuo Line → Osakako", "About 20 min, then a 5-min walk. Taxi about 15 min."],
+      ["Kaiyukan → Airbnb", "Same route back, or taxi", "Home by about 2:30 PM to pack."]
     ],
     solat: [
       "Subuh: at the Airbnb.",
-      "Zohor + Asar: jamak at lunch, about 1:00 PM, at a halal restaurant with prayer space (check Halal Gourmet Japan).",
-      "Maghrib + Isyak: jamak at the Airbnb after the early dinner."
+      "Zohor + Asar: jamak at lunch, about 1:00 PM.",
+      "Maghrib + Isyak: jamak at the Airbnb after dinner."
     ]
   },
   { // Day 11 · Mon 7 Dec
