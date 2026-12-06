@@ -200,15 +200,16 @@ const days = [
   {
     number: "Day 10",
     date: "Sun · 6 Dec",
-    title: "Kaiyukan & packing",
+    title: "Umeda & packing",
     category: "osaka",
-    lede: "Last full day, and tomorrow's cars come at 5 AM. A warm indoor morning at Osaka Aquarium Kaiyukan, then home early to pack.",
+    lede: "Last full day, and tomorrow's cars come at 5 AM. Umeda for the Yonex showroom and Nintendo Osaka, then home early to pack.",
     events: [
-      ["9:00 AM", "Slow breakfast", "No rush.", "Easy start"],
-      ["10:00–10:30 AM", "To Osaka Aquarium Kaiyukan", "JR Loop Line from Taisho to Bentencho (弁天町), then the Osaka Metro Chuo Line to Osakako (大阪港), about 20 minutes, then a 5-minute walk. Or a taxi, about 15 minutes.", "Train"],
-      ["10:30 AM–1:00 PM", "Osaka Aquarium Kaiyukan (海遊館)", "One of Japan's best aquariums, with whale sharks. Indoors, warm and great for the baby. Optional: the Tempozan Ferris wheel next door for bay views.", "Aquarium"],
-      ["1:00–2:00 PM", "Lunch, Zohor + Asar (jamak)", "Check Halal Gourmet Japan for the Tempozan / Osakako area, or eat back in Namba or near the Airbnb.", "Halal + prayer"],
-      ["2:30 PM", "Home", "Same route back, or a taxi.", "Home"],
+      ["9:00 AM", "Slow breakfast", "Last full day.", "Easy start"],
+      ["~10:30 AM", "JR Loop Line to Osaka Station (Umeda)", "From Taisho (大正), about 11 minutes on Suica.", "Train"],
+      ["11:00 AM–12:15 PM", "YONEX OSAKA SHOWROOM", "Grand Front Osaka South Building B1, just north of Osaka Station. Yonex's largest showroom: racquets, shoes, apparel and accessories; staff speak English. Stick to the RM 100 (about ¥3,400) rule unless it is something you really want; grips, socks, towels and shuttles fit the budget.", "Shopping"],
+      ["12:30–1:30 PM", "Halal lunch, Zohor + Asar (jamak)", "Pick a halal restaurant with prayer space in Umeda on Halal Gourmet Japan and reconfirm hours.", "Halal + prayer"],
+      ["1:30–2:30 PM", "Nintendo Osaka", "Daimaru Umeda 13F (South Gate Building, directly on Osaka Station). Pokémon Center Osaka is on the same floor. Small Osaka or Nintendo goods fit the budget.", "Shopping"],
+      ["2:45 PM", "Home", "JR Loop Line Osaka → Taisho, about 11 minutes.", "Train"],
       ["3:00–8:30 PM", "Pack & set out clothes", "Pack all 10 suitcases (5 per car). Keep passports, tax-free receipts, feeds, nappies and one change of clothes in the cabin bag; charge phones. Keep WhatsApp on: the drivers message before 11 PM. Easy dinner, Maghrib + Isyak (jamak). Be asleep by 9:00 PM.", "Departure prep"]
     ],
     tip: "Klook transfer RJX060731: 5:00 AM pickup, 2 cars. If the drivers have not messaged by about 10 PM, contact the operator on +81 90-8780-9888 or Klook."
@@ -682,7 +683,7 @@ placesRoot.addEventListener("click", event => {
 
 applyPlaceFilters();
 
-const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Bamboo+Inari", "To Osaka", "Castle+Umeda", "Kaiyukan", "Home"];
+const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Bamboo+Inari", "To Osaka", "Castle+Umeda", "Umeda", "Home"];
 const dayRail = document.querySelector("[data-day-rail]");
 const dayCount = document.querySelector("[data-day-count]");
 const dayPrev = document.querySelector("[data-day-prev]");

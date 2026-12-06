@@ -132,12 +132,13 @@ const dayGuide = [
   },
   { // Day 10 · Sun 6 Dec
     legs: [
-      ["Airbnb → Kaiyukan", "JR Loop Line Taisho → Bentencho, then Osaka Metro Chuo Line → Osakako", "About 20 min, then a 5-min walk. Taxi about 15 min."],
-      ["Kaiyukan → Airbnb", "Same route back, or taxi", "Home by about 2:30 PM to pack."]
+      ["Airbnb → Umeda", "JR Osaka Loop Line, Taisho → Osaka", "About 11 min."],
+      ["Osaka Station → YONEX showroom → Nintendo Osaka", "Walk", "Grand Front South Building B1 is just north of the station; Daimaru Umeda 13F is on the station's south side, about 5–10 min apart."],
+      ["Umeda → Airbnb", "JR Osaka Loop Line, Osaka → Taisho", "About 11 min. Home by about 3 PM to pack."]
     ],
     solat: [
       "Subuh: at the Airbnb.",
-      "Zohor + Asar: jamak at lunch, about 1:00 PM.",
+      "Zohor + Asar: jamak at lunch in Umeda, about 1:00 PM.",
       "Maghrib + Isyak: jamak at the Airbnb after dinner."
     ]
   },

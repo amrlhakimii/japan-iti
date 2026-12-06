@@ -487,7 +487,7 @@ const GEO = {
   {
    "stay": "osaka",
    "stops": [
-    "kaiyukan",
+    "umeda",
     "taisho"
    ]
   },
