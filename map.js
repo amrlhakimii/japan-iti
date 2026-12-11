@@ -85,7 +85,7 @@
     var day = GEO.days[index];
     var el = document.getElementById("map-" + index);
     if (!el || !day || typeof L === "undefined") return null;
-    var stay = day.stay ? GEO.places[STAYS[day.stay].place] : null;
+    var stay = day.stay && STAYS[day.stay].place ? GEO.places[STAYS[day.stay].place] : null;
     var stops = day.stops.map(function (k) { return GEO.places[k]; }).filter(function (p) { return p && p.lat; });
     var all = stops.slice();
     if (stay && (!stops.length || stops.some(function (p) { return hav(p, stay) < 12; }))) all.push(stay);
@@ -116,7 +116,7 @@
     });
     if (stay) {
       L.marker([stay.lat, stay.lng], { icon: L.divIcon({ className: "pin pin-stay", html: "<span>" + ico("home", 18) + "</span>", iconSize: [38, 38], iconAnchor: [19, 19] }), zIndexOffset: 800 })
-        .addTo(map).bindPopup("<strong>Your stay</strong><br>" + esc(STAYS[day.stay].name));
+        .addTo(map).bindPopup("<strong>Your stay</strong>");
     }
     state.fit = function () {
       if (all.length) {
@@ -310,8 +310,8 @@
     var stayHtml = "";
     if (stay) {
       stayHtml = '<article class="stay-card">' +
-        '<div class="stay-top"><div class="stay-art" aria-hidden="true">' + ico("home", 32) + '</div><div class="stay-info"><h4>Your stay</h4><p>Hosted by ' + esc(stay.host) + '</p><p class="stay-dates">' + esc(stay.dates) + '</p></div></div>' +
-        '<div class="stay-actions"><span class="stay-city">' + esc(stay.city) + '</span><button type="button" class="stay-btn" data-flyto="stay">View on map</button><a class="stay-btn" href="' + gmaps(stay) + '" target="_blank" rel="noreferrer">Google Maps ↗</a></div>' +
+        '<div class="stay-top"><div class="stay-art" aria-hidden="true">' + ico("home", 32) + '</div><div class="stay-info"><h4>Your stay</h4><p>' + esc(stay.city) + ' base</p><p class="stay-dates">' + esc(stay.dates) + '</p></div></div>' +
+        '<div class="stay-actions"><span class="stay-city">' + esc(stay.city) + '</span><span class="stay-note">Add your own address in Cards</span></div>' +
         '</article>' +
         '<div class="stay-times"><div class="time-card"><span>Check-in</span><strong>' + esc(stay.checkIn) + '</strong></div><div class="time-card"><span>Checkout</span><strong>' + esc(stay.checkOut) + '</strong></div></div>';
     }

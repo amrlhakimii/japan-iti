@@ -13,18 +13,6 @@ const GEO = {
    "label": "Narita Airport T2",
    "kind": "transport"
   },
-  "nippori": {
-   "lat": 35.72801,
-   "lng": 139.77138,
-   "label": "Nippori Station",
-   "kind": "transport"
-  },
-  "kameari_stn": {
-   "lat": 35.76625,
-   "lng": 139.84828,
-   "label": "Kameari Station",
-   "kind": "transport"
-  },
   "karemen": {
    "lat": 35.6987,
    "lng": 139.7715,
@@ -38,19 +26,6 @@ const GEO = {
    "label": "Ginza",
    "kind": "transport"
   },
-  "gu_ginza": {
-   "lat": 35.67091,
-   "lng": 139.76424,
-   "label": "GU Ginza",
-   "kind": "shop"
-  },
-  "onitsuka": {
-   "lat": 35.6725,
-   "lng": 139.7635,
-   "label": "Onitsuka Tiger Ginza",
-   "kind": "shop",
-   "approx": true
-  },
   "itsuki": {
    "lat": 35.6735,
    "lng": 139.7635,
@@ -63,19 +38,6 @@ const GEO = {
    "lng": 139.76678,
    "label": "Matsuya Ginza (prayer room)",
    "kind": "prayer"
-  },
-  "uniqlo_ginza": {
-   "lat": 35.6702,
-   "lng": 139.76343,
-   "label": "UNIQLO Ginza",
-   "kind": "shop"
-  },
-  "polene": {
-   "lat": 35.6704,
-   "lng": 139.764,
-   "label": "Polène Ginza",
-   "kind": "shop",
-   "approx": true
   },
   "gyumon": {
    "lat": 35.6693,
@@ -94,7 +56,7 @@ const GEO = {
    "lat": 35.5918,
    "lng": 139.7456,
    "label": "Ohi Racecourse Flea Market (approx)",
-   "kind": "shop"
+   "kind": "sight"
   },
   "asakusa_stn": {
    "lat": 35.7106,
@@ -125,25 +87,6 @@ const GEO = {
    "lng": 139.6993,
    "label": "Meiji Shrine",
    "kind": "sight"
-  },
-  "palace_tokyo": {
-   "lat": 35.6683,
-   "lng": 139.7071,
-   "label": "Palace Tokyo / Cat Street (approx)",
-   "kind": "shop"
-  },
-  "donki_shibuya": {
-   "lat": 35.66045,
-   "lng": 139.69784,
-   "label": "MEGA Don Quijote",
-   "kind": "shop"
-  },
-  "kith": {
-   "lat": 35.662,
-   "lng": 139.7019,
-   "label": "Kith Tokyo",
-   "kind": "shop",
-   "approx": true
   },
   "master_chicken": {
    "lat": 35.6613,
@@ -226,14 +169,54 @@ const GEO = {
    "label": "Kyoto Station",
    "kind": "transport"
   },
-  "yasaka_pagoda": {"lat": 34.9986, "lng": 135.7792, "label": "Yasaka Pagoda & Ninenzaka", "kind": "sight"},
-  "fushimi_inari": {"lat": 34.9671, "lng": 135.7727, "label": "Fushimi Inari Taisha", "kind": "sight"},
-  "bishamondo": {"lat": 34.9963, "lng": 135.8132, "label": "Bishamon-do (approx)", "kind": "sight"},
-  "keage": {"lat": 35.0090, "lng": 135.7905, "label": "Keage Incline", "kind": "sight"},
-  "nanzenji": {"lat": 35.0112, "lng": 135.7937, "label": "Nanzen-ji & aqueduct", "kind": "sight"},
-  "gion_naritaya": {"lat": 35.0046, "lng": 135.7810, "label": "Gion Naritaya halal ramen (approx)", "kind": "food"},
-  "shirakawa": {"lat": 35.0060, "lng": 135.7760, "label": "Gion Shirakawa", "kind": "sight"},
-  "shinjukutei_gion": {"lat": 35.0040, "lng": 135.7765, "label": "Shinjuku-tei Gion halal ramen (approx)", "kind": "food"},
+  "yasaka_pagoda": {
+   "lat": 34.9986,
+   "lng": 135.7792,
+   "label": "Yasaka Pagoda & Ninenzaka",
+   "kind": "sight"
+  },
+  "fushimi_inari": {
+   "lat": 34.9671,
+   "lng": 135.7727,
+   "label": "Fushimi Inari Taisha",
+   "kind": "sight"
+  },
+  "bishamondo": {
+   "lat": 34.9963,
+   "lng": 135.8132,
+   "label": "Bishamon-do (approx)",
+   "kind": "sight"
+  },
+  "keage": {
+   "lat": 35.009,
+   "lng": 135.7905,
+   "label": "Keage Incline",
+   "kind": "sight"
+  },
+  "nanzenji": {
+   "lat": 35.0112,
+   "lng": 135.7937,
+   "label": "Nanzen-ji & aqueduct",
+   "kind": "sight"
+  },
+  "gion_naritaya": {
+   "lat": 35.0046,
+   "lng": 135.781,
+   "label": "Gion Naritaya halal ramen (approx)",
+   "kind": "food"
+  },
+  "shirakawa": {
+   "lat": 35.006,
+   "lng": 135.776,
+   "label": "Gion Shirakawa",
+   "kind": "sight"
+  },
+  "shinjukutei_gion": {
+   "lat": 35.004,
+   "lng": 135.7765,
+   "label": "Shinjuku-tei Gion halal ramen (approx)",
+   "kind": "food"
+  },
   "saga": {
    "lat": 35.02066,
    "lng": 135.68099,
@@ -271,97 +254,64 @@ const GEO = {
    "label": "Shin-Osaka Station",
    "kind": "transport"
   },
-  "umeda": {"lat": 34.7025, "lng": 135.4959, "label": "Umeda (Osaka Station)", "kind": "shop"},
-  "kaiyukan": {"lat": 34.6545, "lng": 135.4290, "label": "Osaka Aquarium Kaiyukan", "kind": "sight"},
+  "umeda": {
+   "lat": 34.7025,
+   "lng": 135.4959,
+   "label": "Umeda (Osaka Station)",
+   "kind": "sight"
+  },
+  "kaiyukan": {
+   "lat": 34.6545,
+   "lng": 135.429,
+   "label": "Osaka Aquarium Kaiyukan",
+   "kind": "sight"
+  },
   "osaka_castle": {
    "lat": 34.68653,
    "lng": 135.52725,
    "label": "Osaka Castle Park",
    "kind": "sight"
   },
-  "amemura": {"lat": 34.6720, "lng": 135.4985, "label": "Amerikamura (Triangle Park)", "kind": "shop"},
-  "horie": {"lat": 34.6738, "lng": 135.4922, "label": "Horie / Orange Street (approx)", "kind": "shop"},
   "shinsaibashi": {
    "lat": 34.66929,
    "lng": 135.5013,
    "label": "Shinsaibashi-suji",
-   "kind": "shop"
+   "kind": "sight"
   },
   "dotonbori": {
    "lat": 34.66903,
    "lng": 135.50157,
    "label": "Dotonbori",
    "kind": "sight"
-  },
-  "taisho": {
-   "lat": 34.66605,
-   "lng": 135.47889,
-   "label": "Taisho Station",
-   "kind": "transport"
-  },
-  "stay_tokyo": {
-   "lat": 35.76385,
-   "lng": 139.8486,
-   "label": "Tokyo Airbnb",
-   "kind": "stay"
-  },
-  "stay_fuji": {
-   "lat": 35.50308,
-   "lng": 138.75042,
-   "label": "Kawaguchiko Airbnb",
-   "kind": "stay"
-  },
-  "stay_kyoto": {
-   "lat": 34.99615,
-   "lng": 135.79705,
-   "label": "Kyoto Airbnb",
-   "kind": "stay",
-   "approx": true
-  },
-  "stay_osaka": {
-   "lat": 34.6628,
-   "lng": 135.4673,
-   "label": "Osaka Airbnb",
-   "kind": "stay",
-   "approx": true
   }
  },
  "notes": {
-  "klia": "Check-in island A closes 11:15 PM for the 12:15 AM flight. Pray Maghrib and Isyak at the surau.",
-  "narita2": "Pray Zohor + Asar (jamak) in the airport prayer room before meeting the van. Your driver takes you to the Airbnb door.",
-  "nippori": "Change from the Keisei Skyliner to the JR Joban Line here. Use the station lifts.",
-  "kameari_stn": "The van drops you at the Airbnb door, so you do not need a train or walk. The Airbnb is at 3-20-4 Kameari (125-0061). This pin marks Kameari Station only, so use Maps for the exact door; buy water and easy breakfast nearby.",
+  "klia": "Check your airline's check-in cutoff for overnight flights. Pray Maghrib and Isyak at the surau.",
+  "narita2": "Pray Zohor + Asar (jamak) in the airport prayer room before meeting your transfer.",
   "karemen": "Halal ramen in Kanda/Akihabara. If everyone is tired, pick a closer halal dinner or delivery.",
   "ginza_stn": "Use the lifts. Everything today is within about 10 minutes on foot from here.",
-  "gu_ginza": "Pick two priority shops only. Everything else is a bonus.",
-  "onitsuka": "Check the exact store address on the day, as this pin is approximate.",
   "itsuki": "Ginza INZ 1, 2F. Usually queues, no reservations. One adult lines up while the other settles the baby.",
   "matsuya": "Rooftop prayer room with wudu. Zohor + Asar (jamak) here at about 2:00 PM. Maghrib + Isyak jamak at home.",
-  "uniqlo_ginza": "Explore a few floors, then take a coffee break. Do not try to cover the whole building.",
-  "polene": "Allow queue time. One adult browses while the other takes a quiet stroller loop. Pin is approximate.",
   "gyumon": "6-12-1 Ginza, B1F. Reserve ahead and check the basement entrance for lifts. Pin is approximate.",
   "ohi_flea": "Outdoor and cash-heavy. Use the carrier. Check the organiser page for the date and rain cancellation. Pin is approximate.",
-  "asakusa_stn": "Toei Asakusa Line from Daimon arrives here. Home is the Tobu Skytree Line to Kita-Senju, then the Joban/Chiyoda Line to Kameari.",
+  "asakusa_stn": "Toei Asakusa Line from Daimon arrives here. Tobu Skytree and Ginza lines also stop here.",
   "shunpudou": "Halal wagyu ramen and beef cutlet, 2-6-11 Asakusa. Prayer space with wudu sink. Pin is approximate; use the Maps link.",
-  "sushi_ken": "Halal sushi dinner from about 5 PM, near Asakusa Station Exit A1. Call 03-5246-6547 to confirm Sunday hours. Pin is approximate.",
+  "sushi_ken": "Halal sushi dinner from about 5 PM, near Asakusa Station Exit A1. Call ahead to confirm Sunday hours. Pin is approximate.",
   "sensoji": "Very crowded on Sundays: use the carrier. Free entry. Lit up after sunset.",
   "meiji_shrine": "Calm forest walk on gravel paths. Carrier is easier than the stroller.",
-  "palace_tokyo": "Streetwear from about 11 AM. Walk down Cat Street to Shibuya afterwards. Pin is approximate.",
-  "donki_shibuya": "Tight aisles: use a carrier and park or fold the stroller if asked.",
-  "kith": "In Miyashita Park, with a rooftop park on top: the family meeting point at about 12:50 PM. Pin is approximate.",
   "master_chicken": "Halal-certified lunch at 33-10 Udagawacho, B1F. Stroller access may be awkward. Pin is approximate.",
   "camii": "Tokyo's mosque. Pray Zohor + Asar (jamak) here at about 2:10 PM. Check opening hours and visiting rules first.",
   "crossing": "View once from street level. Do not repeat it with a stroller.",
   "shibuya_sky": "Timed ticket for about sunset. Strollers must be stored, so bring the carrier.",
   "shinjuku": "Fuji Excursion leaves at 9:30 AM. Allow 20 minutes to find the platform, and use the lifts.",
-  "kawaguchiko_stn": "Collect the rental car after lunch on Day 05. On Day 06 take the Fujikyu bus to Mishima from the station bus area.",
-  "lawson": "Official viewing area. Skip it if crowded. Pin is approximate.",
+  "kawaguchiko_stn": "Collect the rental car after lunch on Day 05. The Fujikyu bus to Mishima, the no-car backup, leaves from the station bus area.",
+  "lawson": "Customer car park, so keep the photo stop quick and never stop on the road. Pin is approximate.",
   "oishi": "Flat lakeside paths, a café and toilets with an easy Fuji view.",
   "honcho": "Go early for light traffic and clear Fuji views. Photos from the pavement only. Pin is approximate.",
   "arakura": "A few minutes from Honcho Street. The pagoda viewpoint is about 400 steps: carrier only, optional.",
   "yamanakako": "The farthest stop, so it comes after the nearby ones. This is likely the coldest part of the trip.",
   "mishima": "Fujikyu bus stops at the station. Then take the Shinkansen to Kyoto.",
-  "kyoto_stn": "Taxi from here to the Airbnb, or take the JR line. Luggage storage is available in the station.",
+  "kyoto_stn": "Pray at the Kyoto Tower prayer space opposite the Central Exit. Taxis and luggage storage are at the station.",
   "yasaka_pagoda": "Classic Kyoto photo at dusk. Stone slopes: carrier rather than stroller.",
   "fushimi_inari": "Open 24 hours, free. Go early; steps all the way, carrier only.",
   "bishamondo": "Maple-leaf carpet on the steps in early December. Quieter than Arashiyama. Pin is approximate.",
@@ -375,15 +325,13 @@ const GEO = {
   "togetsukyo": "Flat and scenic. Skip Monkey Park, which is a steep climb with a baby.",
   "yoshiya": "Halal-certified with a prayer room and wudu facilities. Reserve ahead. Pin is approximate.",
   "kimono": "A compact, mostly flat afternoon next to the Randen station.",
-  "shinosaka": "Shinkansen station. On Day 11, take a 6:30–7:00 AM Nozomi to Tokyo.",
-  "umeda": "Indoor department stores, Nintendo Osaka and Pokémon Center (Daimaru Umeda).",
-  "kaiyukan": "Whale sharks, indoors, baby-friendly.",
+  "shinosaka": "Shinkansen station. On Day 11, take an early Nozomi to Tokyo.",
+  "umeda": "Indoor department stores, Nintendo Osaka and Pokémon Center (Daimaru Umeda), with lifts everywhere.",
+  "kaiyukan": "Whale sharks, indoors and calm, with ramps and lifts. Buy timed tickets online.",
   "osaka_castle": "Park and exterior views are easier with a baby than the castle museum.",
-  "amemura": "Thrift, street art and Triangle Park. Busy on Sundays: carrier rather than stroller.",
-  "horie": "Calmer boutiques and cafés. Pin is approximate.",
-  "shinsaibashi": "Covered shopping arcade, about 600 m, flat and rain-proof. Very busy on Saturdays: use the carrier and agree a meeting point.",
-  "dotonbori": "Neon canal at dusk. Crowded and loud. Pray Maghrib here at dusk, or jamak Maghrib + Isyak at the Airbnb later.",
-  "taisho": "Osaka Loop Line station near your Airbnb."
+  "shinsaibashi": "Covered arcade, about 600 m, flat and rain-proof. Very busy at weekends: use the carrier and agree a meeting point.",
+  "dotonbori": "Neon canal at dusk. Crowded and loud. Pray Maghrib nearby at dusk, or jamak Maghrib + Isyak at your stay later.",
+  "tokyo_stn": "Big station: allow 20 minutes to find your platform or the Yaesu south bus terminal, and use the lifts."
  },
  "days": [
   {
@@ -396,7 +344,6 @@ const GEO = {
    "stay": "tokyo",
    "stops": [
     "narita2",
-    "kameari_stn",
     "karemen"
    ]
   },
@@ -404,12 +351,8 @@ const GEO = {
    "stay": "tokyo",
    "stops": [
     "ginza_stn",
-    "gu_ginza",
-    "onitsuka",
     "itsuki",
     "matsuya",
-    "uniqlo_ginza",
-    "polene",
     "gyumon"
    ]
   },
@@ -427,8 +370,6 @@ const GEO = {
    "stay": "tokyo",
    "stops": [
     "meiji_shrine",
-    "palace_tokyo",
-    "kith",
     "master_chicken",
     "camii",
     "crossing",
@@ -439,7 +380,7 @@ const GEO = {
   {
    "stay": "fuji",
    "stops": [
-    "shinjuku",
+    "tokyo_stn",
     "kawaguchiko_stn",
     "lawson",
     "oishi"
@@ -449,8 +390,6 @@ const GEO = {
    "stay": "kyoto",
    "stops": [
     "lawson",
-    "yamanakako",
-    "kawaguchiko_stn",
     "mishima",
     "kyoto_stn"
    ]
@@ -473,22 +412,21 @@ const GEO = {
    "stay": "osaka",
    "stops": [
     "kyoto_stn",
-    "shinosaka"
+    "shinsaibashi",
+    "dotonbori"
    ]
   },
   {
    "stay": "osaka",
    "stops": [
     "osaka_castle",
-    "umeda",
-    "taisho"
+    "umeda"
    ]
   },
   {
    "stay": "osaka",
    "stops": [
-    "umeda",
-    "taisho"
+    "kaiyukan"
    ]
   },
   {
@@ -503,39 +441,27 @@ const GEO = {
 };
 const STAYS = {
  "tokyo": {
-  "name": "Home in Katsushika City",
-  "host": "Harbor Stone",
   "dates": "27 Nov – 1 Dec",
-  "checkIn": "After 15:00",
-  "checkOut": "Before 10:00",
-  "place": "stay_tokyo",
+  "checkIn": "Usually after 15:00",
+  "checkOut": "Usually before 10:00",
   "city": "Tokyo"
  },
  "fuji": {
-  "name": "Private HOUSE Beautiful Mt.Fuji View",
-  "host": "Aya",
   "dates": "1 – 2 Dec",
-  "checkIn": "After 16:00",
-  "checkOut": "Before 10:00",
-  "place": "stay_fuji",
+  "checkIn": "Usually after 15:00",
+  "checkOut": "Usually before 10:00",
   "city": "Kawaguchiko"
  },
  "kyoto": {
-  "name": "Kyoto annex (別館)",
-  "host": "Steven",
   "dates": "2 – 4 Dec",
-  "checkIn": "After 15:00",
-  "checkOut": "Before 10:00",
-  "place": "stay_kyoto",
+  "checkIn": "Usually after 15:00",
+  "checkOut": "Usually before 10:00",
   "city": "Kyoto"
  },
  "osaka": {
-  "name": "Home in Osaka",
-  "host": "Tatsu",
   "dates": "4 – 7 Dec",
-  "checkIn": "After 16:00",
-  "checkOut": "Before 10:00",
-  "place": "stay_osaka",
+  "checkIn": "Usually after 15:00",
+  "checkOut": "Usually before 10:00",
   "city": "Osaka"
  }
 };

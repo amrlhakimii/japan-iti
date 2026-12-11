@@ -5,12 +5,12 @@
   var ALLERGY_KEY = "japan-family-allergies";
   var HOTEL_KEY = "japan-family-hotels";
 
-  // Default stays, from the Airbnb bookings. Edits saved in localStorage override these.
+  // Empty stays to fill in on each device. Edits are saved in localStorage.
   var DEFAULT_HOTELS = [
-    { label: "Tokyo stay (27 Nov–1 Dec)", name: "Home in Katsushika City", address: "3-chōme-20-4 Kameari, Katsushika City, Tokyo 125-0061, Japan" },
-    { label: "Kawaguchiko stay (1–2 Dec)", name: "Private HOUSE Beautiful Mt.Fuji View", address: "2625-2 Kodachi, Fujikawaguchiko-machi, Minamitsuru-gun, Yamanashi 401-0302, Japan" },
-    { label: "Kyoto stay (2–4 Dec)", name: "Kyoto annex (別館)", address: "79-4 Kitakazanyamadachō, Yamashina Ward, Kyoto 607-8472, Japan" },
-    { label: "Osaka stay (4–7 Dec)", name: "Home in Osaka", address: "1-chōme-18-25 Izuo, Osaka 551-0031, Japan" }
+    { label: "Tokyo stay", name: "", address: "" },
+    { label: "Fuji stay", name: "", address: "" },
+    { label: "Kyoto stay", name: "", address: "" },
+    { label: "Osaka stay", name: "", address: "" }
   ];
 
   var PHRASES = {

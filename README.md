@@ -1,6 +1,6 @@
 # Japan, Slowly
 
-A personal, single-page family trip itinerary for a 12-day Japan trip covering Tokyo, Mount Fuji, Kyoto and Osaka, paced for travelling with a baby. It was built for private use by the author's family rather than as a general-purpose product.
+A single-page sample itinerary for a 12-day Japan trip covering Tokyo, Mount Fuji, Kyoto and Osaka, paced for travelling with a baby and planned around halal food and prayer times. It holds no bookings or personal details, so anyone can use it as a starting point for their own trip.
 
 ## Features
 
@@ -10,7 +10,7 @@ Pages are switched by hash route (`router.js`): Home, Plan, Places, Guide, Cards
 - A "today" section driven by the trip dates (`today.js`).
 - Interactive maps (Leaflet with MapLibre GL) using pre-generated coordinates (`geo.js`), walking routes (`routes.js`) and place photos from Wikimedia Commons (`photos.js`).
 - Pocket travel guide and pre-departure notes.
-- Cards for stays and other details; edits are saved in `localStorage`.
+- "Show this to staff" cards with Japanese phrases; add your own stay addresses, which are saved in `localStorage` on your device only.
 - Expense tracker in yen with a configurable exchange rate and per-category budget, saved in `localStorage`.
 - Installable and offline-capable as a PWA (web manifest and service worker `sw.js`).
 

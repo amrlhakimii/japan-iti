@@ -6,8 +6,8 @@ const days = [
     category: "transit",
     lede: "Keep tonight simple: a calm airport arrival, an easy check-in and as much rest as possible before boarding.",
     events: [
-      ["7:30 PM", "Leave for KLIA Terminal 1", "Allow extra time for the baby, luggage and a feeding stop. Check-in closes at 11:15 PM, so do not cut it fine.", "Travel"],
-      ["9:00 PM", "Arrive at KLIA1 · check-in island A", "MU8584 departs 12:15 AM. Check in early, clear security, refill water and change the baby before heading to the gate.", "Baby reset"]
+      ["7:30 PM", "Leave for KLIA", "Allow extra time for the baby, luggage and a feeding stop. Check your airline's check-in cutoff and do not cut it fine.", "Travel"],
+      ["9:00 PM", "Arrive at KLIA & check in", "For an overnight flight, check in early, clear security, refill water and change the baby before heading to the gate.", "Baby reset"]
     ],
     tip: "Pack one complete baby change, milk/feed supplies and adult essentials in a small pouch that stays under the seat."
   },
@@ -16,19 +16,19 @@ const days = [
     date: "Fri · 27 Nov",
     title: "Touchdown, Tokyo",
     category: "transit",
-    lede: "Arrival day has only one goal: reach the Airbnb comfortably. Dinner stays flexible depending on everyone’s energy.",
+    lede: "Arrival day has only one goal: reach your stay comfortably. Dinner stays flexible depending on everyone’s energy.",
     events: [
-      ["12:15–5:40 AM", "Flight MU8584 KUL → Shanghai Pudong", "Departs KLIA T1 at 12:15 AM and lands at PVG T1 at 5:40 AM. Keep a fresh nappy and one feed ready for descent. Recent arrivals average about 30 minutes late.", "Flight"],
-      ["5:40–9:10 AM", "Shanghai transit", "A 3 h 30 min connection at PVG Terminal 1, with bags checked through to Narita (no need to collect and re-check). Change, feed and let the baby stretch near the gate. Do not plan shopping during this connection.", "Reset"],
-      ["9:10 AM–12:50 PM", "Flight Shanghai → Narita", "MU523 departs PVG T1 at 9:10 AM and lands at Narita T2 at 12:50 PM (Tokyo is 1 hour ahead), per your booking.", "Flight"],
+      ["12:15–5:40 AM", "Flight Kuala Lumpur → Shanghai", "Example overnight connection via Shanghai Pudong. Keep a fresh nappy and one feed ready for descent.", "Flight"],
+      ["5:40–9:10 AM", "Shanghai transit", "A comfortable connection of about 3 hours, with bags checked through to Narita if your ticket allows. Change, feed and let the baby stretch near the gate.", "Reset"],
+      ["9:10 AM–12:50 PM", "Flight Shanghai → Narita", "Lands at Narita around midday. Tokyo is 1 hour ahead of Kuala Lumpur.", "Flight"],
       ["12:50–2:20 PM", "Immigration, luggage & Suica", "Open the Visit Japan Web QR code prepared before departure, then collect bags. Use digital Suica if your phone supports it; otherwise buy a physical IC card. Allow 90 minutes.", "Airport", [{ label: "Prepare arrival QR", url: "https://services.digital.go.jp/en/visit-japan-web/" }]],
-      ["2:20–3:30 PM", "Private van, Narita T2 → Kameari", "Booked on Klook with Deren International (UYX696452). The driver tracks MU523 and waits 90 minutes from landing, then ¥2,000 per 30 minutes. About 1 hour to the Airbnb door. The voucher shows the T2 arrivals hall with counters A and B but does not say which one, so confirm the meeting point and a rear-facing baby seat with the operator beforehand. Max 9 passengers and 9 bags.", "Booked"],
-      ["4:30–5:00 PM", "Van drops you at the Airbnb", "The driver takes you to the Airbnb door, so there is no train or walk. Address: 3-20-4 Kameari, Katsushika City, Tokyo 125-0061, a 3-minute walk (220 m) from Kameari Station. Follow the host's key or lockbox instructions. Maghrib starts at about 4:30 PM: pray it on arrival, and jamak it with Isyak after 6:00 PM if you prefer.", "Door-to-door", [{ label: "Open Airbnb in Maps", url: "https://www.google.com/maps/search/?api=1&query=3-20-4+Kameari+Katsushika+City+Tokyo+125-0061" }]],
+      ["2:20–3:30 PM", "Private van to your Tokyo stay", "For a larger group with luggage, a pre-booked private van is the easiest door-to-door option: no trains or walking on arrival. Most operators track your flight and include some free waiting time. Confirm the meeting point and a rear-facing baby seat in writing beforehand.", "Book ahead"],
+      ["4:30 PM", "Arrive at your stay", "Follow the host's key or lockbox instructions. Maghrib starts at about 4:30 PM: pray it on arrival, and jamak it with Isyak after 6:00 PM if you prefer.", "Door-to-door"],
       ["5:00–6:30 PM", "Check in, feed & rest", "Unpack only the first-night essentials and let the baby settle.", "Rest"],
-      ["6:45–8:00 PM", "Dinner at Halal Karemen King", "The restaurant is in Kanda/Akihabara, about 35 minutes each way (Joban Line to Kita-Senju, then Hibiya Line to Akihabara). If everyone is tired, switch to a closer halal dinner or delivery.", "Halal"],
-      ["8:30 PM", "Convenience-store breakfast", "Pick up water, fruit, yoghurt, bread and easy snacks near the Airbnb.", "Flexible"]
+      ["6:45–8:00 PM", "Dinner at Halal Karemen King", "Halal wagyu ramen in Kanda/Akihabara. If everyone is tired, switch to a closer halal dinner or delivery.", "Halal"],
+      ["8:30 PM", "Convenience-store breakfast", "Pick up water, fruit, yoghurt, bread and easy snacks near your stay.", "Flexible"]
     ],
-    tip: "Best arrival choice: private door-to-door transfer for a larger group, but ask in writing whether an age-appropriate baby seat is provided. The van takes you to the Airbnb door, so you do not need trains or a walk on arrival."
+    tip: "Best arrival choice: private door-to-door transfer for a larger group, but ask in writing whether an age-appropriate baby seat is provided. Otherwise the Skyliner or Narita Express plus a taxi is much cheaper."
   },
   {
     number: "Day 02",
@@ -37,18 +37,15 @@ const days = [
     category: "tokyo",
     lede: "Ginza works well with a stroller: wide pavements, department-store lifts, nursing rooms and plenty of indoor breaks.",
     events: [
-      ["8:30 AM", "Breakfast at the Airbnb", "Eat before leaving and pack one feed plus a full baby change.", "Easy start"],
-      ["9:15 AM", "Train to Ginza", "3-minute walk to Kameari, then Joban Line to Kita-Senju and Hibiya Line to Ginza, about 35–45 minutes. Use station lifts even if the route is slightly longer.", "Transit"],
-      ["10:00 AM–12:30 PM", "Ginza shopping loop", "GU, Onitsuka Tiger and nearby stores. Choose two priority shops; treat everything else as a bonus.", "Stroller-friendly"],
+      ["8:30 AM", "Breakfast at your stay", "Eat before leaving and pack one feed plus a full baby change.", "Easy start"],
+      ["9:15 AM", "Train to Ginza", "Ginza, Hibiya and Yurakucho stations all work. Use station lifts even if the route is slightly longer.", "Transit"],
+      ["10:00 AM–12:30 PM", "Ginza stroll", "Walk Chuo-dori and browse the department stores at your own pace. On weekend afternoons the street may be closed to traffic.", "Stroller-friendly"],
       ["1:00 PM", "Lunch at Tendon Itsuki", "Ginza INZ 1, 2F. It can queue and does not usually take reservations, so one adult can line up while the other settles the baby.", "Halal"],
       ["2:00 PM", "Prayer at Matsuya Ginza", "Rooftop prayer room with wudu facilities. Reconfirm same-day access and department-store hours.", "Prayer"],
       ["2:30–3:00 PM", "Feed & nappy reset", "Use Matsuya or another department store’s family facilities before continuing.", "Baby reset"],
-      ["3:00–4:15 PM", "UNIQLO Ginza & coffee", "Explore a few floors, then pause at the café rather than trying to cover the whole building.", "Indoor"],
-      ["After UNIQLO", "Dover Street Market Ginza", "Bought here on 28 Nov: a Palace Realtree cap and a BAPE x Dover Street Market Ginza T-shirt. DSMG is a few minutes from UNIQLO Ginza and stocks Palace, BAPE, Supreme and more across several floors.", "Bought"],
-      ["4:30–5:30 PM", "Polène Ginza", "Allow queue time. One adult can browse while the other takes a quiet stroller loop.", "Shopping"],
-      ["5:30–6:30 PM", "Unscheduled rest window", "Sit, feed or return early. This buffer protects the dinner plan.", "Rest"],
-      ["6:30–8:00 PM", "Dinner at Gyumon Ginza", "Skipped on 28 Nov and moved to Monday 30 Nov. You also visited Don Quijote Ginza before going home.", "Moved"],
-      ["8:00 PM", "Return to the Airbnb", "Skip extra shopping if the baby is overstimulated.", "Home"]
+      ["3:00–5:30 PM", "Free time & coffee", "Pick one or two places to browse, then pause at a café. One adult can explore while the other takes a quiet stroller loop.", "Indoor"],
+      ["5:30–6:30 PM", "Unscheduled rest window", "Sit, feed or return early. This buffer protects the evening.", "Rest"],
+      ["6:30 PM", "Easy dinner & head back", "Gyumon Ginza is nearby for halal wagyu (reserve ahead), or keep it simple and call it a day early if the baby is overstimulated.", "Home"]
     ],
     tip: "Ginza’s pedestrian paradise may operate on weekend afternoons, but crossings can still be crowded. Department stores are your best base for lifts and baby rooms."
   },
@@ -59,53 +56,50 @@ const days = [
     category: "tokyo",
     lede: "An early outdoor flea market at Ohi Racecourse, then old Tokyo in Asakusa: Sensoji, Nakamise-dori and the temple at sunset. Confirm the market is running before you leave, as it can be cancelled in rain.",
     events: [
-      ["8:00 AM", "Flea market group leaves", "The baby, her dad (and her mum if she stays) sleep in after the late night and join at lunch. Everyone else walks 3 minutes to Kameari Station. Ohi is far, about 1 hour 5–15 minutes by train with two changes (Hibiya/Yurakucho and Hamamatsucho), so a taxi is worth it if the baby is fussy. Bring cash and warm layers.", "Early start"],
-      ["Morning", "Baby group rests at the Airbnb", "Sleep in, feed and pack a full change. Share live locations with the flea market group.", "Rest"],
-      ["9:30–11:30 AM", "Ohi Racecourse Flea Market", "Tokyo's biggest flea market, at Oi Keibajo-mae Station (Tokyo Monorail). It is outdoors and cash-heavy. Use the carrier on the crowded rows. Check the organiser's page the night before for the date, hours (about 8:45 AM–2:15 PM) and any rain cancellation.", "Flea market", [{ label: "Ohi flea market info", url: "https://tokyocheapo.com/events/ohi-racecourse-flea-market/" }]],
-      ["11:30 AM–12:15 PM", "Both groups head to Asakusa", "Flea market group: monorail to Hamamatsucho, walk to Daimon, then the Toei Asakusa Line straight to Asakusa, about 45 minutes. Baby group: leave the Airbnb at 11:30, Joban/Chiyoda Line to Kita-Senju, then the Tobu Skytree Line to Asakusa, about 30–35 minutes, or a taxi (roughly ¥3,500–4,500). Meet at Shunpudou.", "Transit"],
-      ["12:15–1:30 PM", "Lunch at Shunpudou, then Zohor + Asar (jamak)", "Halal Wagyu Ramen & Beef Cutlet Shunpudou, 2-6-11 Asakusa, a few minutes from the station near Nakamise-dori. Listed as no pork and no alcohol, with a prayer space (mat and wudu sink): ask staff to show you, and pray Zohor then Asar together (jamak taqdim). Try the beef cutlet. Arrive by 12:30 to beat the Sunday queue, and reconfirm hours. Backup: Sushi Ken Asakusa (halal sushi, prayer space).", "Halal · Prayer", [{ label: "Shunpudou in Maps", url: "https://www.google.com/maps/search/?api=1&query=Shunpudou+Halal+Wagyu+Ramen+2-6-11+Asakusa+Taito+Tokyo" }]],
-      ["1:30–3:00 PM", "Kaminarimon, Nakamise-dori & Sensoji", "Walk under the giant lantern gate, along the snack and souvenir street to the main hall and pagoda. Free entry; omikuji fortunes are about ¥100. Very crowded on Sundays, so use the carrier. Check snack ingredients for halal.", "Sight"],
-      ["3:00–4:15 PM", "Choose one: Sumida River & Skytree view, or Kappabashi", "Walk to the riverside for the Tokyo Skytree view, or about 15 minutes to Kappabashi for Japanese knives, kitchenware and plastic food models (many shops close on Sundays, so check). Or simply rest in a café.", "Flexible"],
-      ["4:30 PM", "Sensoji at dusk & Maghrib", "The temple is lit up after sunset and quieter. Pray Maghrib on time in a quiet corner, or at home with Isyak (jamak).", "Prayer"],
-      ["5:00–6:15 PM", "Dinner at Asakusa Sushi Ken", "Halal-certified sushi at 2-11-4 Asakusa, about 1 minute from Asakusa Station Exit A1. Sunday dinner reportedly from 5:00 PM, but one listing says closed Sundays, so call 03-5246-6547 in the morning and ask about a table for 6 plus a baby. Alcohol is served to other diners. Backup: Naritaya (halal ramen) near Sensoji.", "Halal", [{ label: "Sushi Ken in Maps", url: "https://www.google.com/maps/search/?api=1&query=Asakusa+Sushi+Ken+2-11-4+Asakusa+Taito+Tokyo" }]],
-      ["6:30 PM", "Head home", "Tobu Skytree Line from Asakusa to Kita-Senju, then the Joban/Chiyoda Line to Kameari, about 30 minutes. If the baby is tired, her group can skip dinner and go home earlier.", "Home"]
+      ["8:00 AM", "Split up for the morning", "The market is a long trip from most of Tokyo, so it can work well to split up: whoever is keen goes early, and the baby and a carer sleep in and join at lunch. Bring cash and warm layers.", "Early start"],
+      ["9:30–11:30 AM", "Ohi Racecourse Flea Market", "One of Tokyo's biggest flea markets, at Oi Keibajo-mae Station (Tokyo Monorail). It is outdoors and cash-heavy. Use the carrier on the crowded rows. Check the organiser's page the night before for the date, hours (about 8:45 AM–2:15 PM) and any rain cancellation.", "Flea market", [{ label: "Ohi flea market info", url: "https://tokyocheapo.com/events/ohi-racecourse-flea-market/" }]],
+      ["11:30 AM–12:15 PM", "Everyone heads to Asakusa", "From the market: monorail to Hamamatsucho, walk to Daimon, then the Toei Asakusa Line straight to Asakusa, about 45 minutes. Share live locations and meet at the restaurant.", "Transit"],
+      ["12:15–1:30 PM", "Lunch at Shunpudou, then Zohor + Asar (jamak)", "Halal Wagyu Ramen & Beef Cutlet Shunpudou, 2-6-11 Asakusa, near Nakamise-dori. Listed as no pork and no alcohol, with a prayer space (mat and wudu sink): ask staff to show you, and pray Zohor then Asar together (jamak taqdim). Arrive by 12:30 to beat the Sunday queue, and reconfirm hours.", "Halal · Prayer", [{ label: "Shunpudou in Maps", url: "https://www.google.com/maps/search/?api=1&query=Shunpudou+Halal+Wagyu+Ramen+2-6-11+Asakusa+Taito+Tokyo" }]],
+      ["1:30–3:00 PM", "Kaminarimon, Nakamise-dori & Sensoji", "Walk under the giant lantern gate, along the snack street to the main hall and pagoda. Free entry; omikuji fortunes are about ¥100. Very crowded on Sundays, so use the carrier. Check snack ingredients for halal.", "Sight"],
+      ["3:00–4:15 PM", "Choose one: Sumida River & Skytree view, or Kappabashi", "Walk to the riverside for the Tokyo Skytree view, or about 15 minutes to Kappabashi for kitchenware and plastic food models (many shops close on Sundays). Or simply rest in a café.", "Flexible"],
+      ["4:30 PM", "Sensoji at dusk & Maghrib", "The temple is lit up after sunset and quieter. Pray Maghrib on time in a quiet corner, or later with Isyak (jamak).", "Prayer"],
+      ["5:00–6:15 PM", "Dinner at Asakusa Sushi Ken", "Halal-certified sushi at 2-11-4 Asakusa, about 1 minute from Asakusa Station Exit A1. Sunday hours vary between listings, so call ahead about a table for a group with a baby. Alcohol is served to other diners. Backup: Naritaya (halal ramen) near Sensoji.", "Halal", [{ label: "Sushi Ken in Maps", url: "https://www.google.com/maps/search/?api=1&query=Asakusa+Sushi+Ken+2-11-4+Asakusa+Taito+Tokyo" }]],
+      ["6:30 PM", "Head home", "If the baby is tired, skip dinner and go back earlier.", "Home"]
     ],
-    tip: "If the flea market is cancelled, everyone has a slow morning and meets in Asakusa for lunch. Bring cash for the market, and dress warmly as it is outdoors. Akihabara was covered on arrival night."
+    tip: "If the flea market is cancelled, everyone has a slow morning and meets in Asakusa for lunch. Bring cash for the market, and dress warmly as it is outdoors."
   },
   {
     number: "Day 04",
     date: "Mon · 30 Nov",
     title: "Harajuku & Shibuya",
     category: "tokyo",
-    lede: "Leave after the morning rush, start in Harajuku, shop your way down Cat Street to Shibuya, then halal lunch, prayer and Shibuya Sky at sunset. The family has their own easy options while the streetwear runs.",
+    lede: "Leave after the morning rush, start at Meiji Jingu, stroll down through Harajuku to Shibuya, then halal lunch, prayer and Shibuya Sky at sunset.",
     events: [
-      ["11:00 AM", "Train to Harajuku", "Late start on the day. 3-minute walk to Kameari, then the Chiyoda Line straight to Meiji-jingumae (Harajuku) with no change, about 45 minutes. Meiji Shrine is skipped.", "Transit"],
-      ["11:45 AM–12:30 PM", "Harajuku streetwear: Cat Street (Palace optional)", "You already have the Palace cap from DSMG, so Palace is optional. Walk down Cat Street towards Shibuya, browsing on the way. Family break nearby: Kiddy Land (toys, Sanrio, Ghibli) on Omotesando, or the free rooftop terrace at Tokyu Plaza Omotesando for sitting and feeding.", "Streetwear"],
-      ["12:30–1:15 PM", "Shibuya streetwear: Supreme, Kith, BAPE, Stüssy", "At the bottom of Cat Street. Pick your must-haves so queues do not take over. Family break: the rooftop park at Miyashita Park (same building as Kith), or Shibuya Parco for the Pokémon Center and Nintendo Tokyo. Meet everyone at Miyashita Park at about 1:10 PM.", "Streetwear"],
+      ["10:30 AM", "Train to Harajuku", "Late start, after the weekday rush. Head for Harajuku (JR) or Meiji-jingumae (Chiyoda and Fukutoshin lines).", "Transit"],
+      ["11:00 AM–12:00 PM", "Meiji Jingu", "A calm forest shrine right next to Harajuku Station. The approach is long gravel, so the carrier is smoother than the stroller.", "Sight"],
+      ["12:00–1:10 PM", "Omotesando & Cat Street to Shibuya", "Walk down Omotesando and the quieter Cat Street towards Shibuya. Family breaks: Kiddy Land (toys, Sanrio, Ghibli) on Omotesando, the free rooftop terrace at Tokyu Plaza Omotesando, or the rooftop park at Miyashita Park at the Shibuya end.", "Stroll"],
       ["1:20–2:00 PM", "Lunch at Master Chicken", "Halal-certified casual lunch at 33-10 Udagawacho, B1F. Access may be awkward with a stroller.", "Halal"],
       ["2:10–3:00 PM", "Prayer, feed & indoor rest", "Taxi about 10 minutes to Tokyo Camii for Zohor + Asar (jamak), or use a suitable prayer space or family facility nearby. Keep this block protected.", "Reset"],
       ["3:00–3:20 PM", "Shibuya Crossing & Hachiko", "View once from street level; there is no need to repeat the crossing with a stroller.", "Icon"],
       ["3:30–5:00 PM", "Shibuya Sky", "Book a timed entry around sunset. Outdoor areas can close in bad weather; strollers must be stored, so bring the carrier.", "Book ahead", [{ label: "Book official ticket", url: "https://www.shibuya-scramble-square.com/sky/ticket/" }]],
-      ["5:00–5:30 PM", "Ginza Line to Ginza", "Tokyo Metro Ginza Line straight from Shibuya to Ginza, about 16 minutes, no change. You already did Don Quijote in Ginza on Saturday, so MEGA Don Quijote Shibuya is optional (open 24 hours).", "Transit"],
-      ["5:30–7:00 PM", "Dinner at Gyumon Ginza", "Halal wagyu yakiniku at 6-12-1 Ginza, B1F, moved here from Saturday. Reserve ahead for 6 plus a baby, and check whether the basement entrance has lift access. Reconfirm hours and payment.", "Halal", [{ label: "Gyumon in Maps", url: "https://www.google.com/maps/search/?api=1&query=Halal+Gyumon+Ginza+6-12-1+Ginza+Chuo+Tokyo" }]],
-      ["7:30 PM", "Train home", "Hibiya Line from Ginza to Kita-Senju, then the Joban/Chiyoda Line to Kameari, about 35–45 minutes. After 7:30 the trains are calmer. Buy breakfast near the Airbnb.", "Home"],
-      ["8:30–10:00 PM", "Pack & send 8 suitcases from 7-Eleven", "Pack the 8 suitcases, keep everything for 1–2 Dec in the Fuji bags, then take them to a 7-Eleven near Kameari Station by Yamato. Delivery: 12月2日 18時〜20時 (2 Dec, 6–8 PM), after you check in at about 4:30 PM, because a night drop-off is normally collected the next day. 7-Eleven only takes up to size 160 (length + width + height ≤ 160 cm, ≤ 25 kg); 24-inch cases are usually size 140–160 (about ¥2,210–2,530 each to Kyoto, minus ¥100 each for sending 2 or more together, so roughly ¥17,000–20,000 for 8). Show the Yamato PDF. Keep the receipt and message Steven the tracking number.", "Luggage"],
-      ["10:00 PM", "Pack for Fuji", "Prepare the overnight bags and keep warm layers accessible. Leave at 7:45 AM tomorrow.", "Prep"]
+      ["5:00–5:30 PM", "Ginza Line to Ginza (optional)", "Tokyo Metro Ginza Line straight from Shibuya to Ginza, about 16 minutes, no change. Shibuya Parco (Pokémon Center, Nintendo Tokyo) is an indoor alternative if it rains.", "Transit"],
+      ["5:30–7:00 PM", "Dinner at Gyumon Ginza", "Halal wagyu yakiniku at 6-12-1 Ginza, B1F. Reserve ahead, and check whether the basement entrance has lift access. Reconfirm hours and payment.", "Halal", [{ label: "Gyumon in Maps", url: "https://www.google.com/maps/search/?api=1&query=Halal+Gyumon+Ginza+6-12-1+Ginza+Chuo+Tokyo" }]],
+      ["7:30 PM", "Train home & send the luggage", "After 7:30 the trains are calmer. Tonight, forward the big suitcases to your Kyoto stay with Yamato from a convenience store, keeping overnight bags for Fuji.", "Home"]
     ],
-    tip: "Most streetwear stores open around 11 AM. Reconfirm hours and release-day entry rules; Supreme, Palace and other limited drops can involve queues or lotteries. Share live locations so the family can meet you easily."
+    tip: "Yamato from a 7-Eleven takes cases up to size 160 (length + width + height ≤ 160 cm, ≤ 25 kg), and a night drop-off is usually collected the next day. Ask for delivery on the evening you arrive in Kyoto, and send the tracking number to your host."
   },
   {
     number: "Day 05",
     date: "Tue · 1 Dec",
     title: "Tokyo to Fuji",
     category: "fuji",
-    lede: "Take the highway bus from Tokyo Station to Kawaguchiko, collect the van after lunch, then keep the first afternoon light and local.",
+    lede: "Take the highway bus from Tokyo Station to Kawaguchiko, collect the car after lunch, then keep the first afternoon light and local.",
     events: [
-      ["7:45 AM", "Check out & travel to Tokyo Station", "3-minute walk to Kameari, Joban Line to Kita-Senju, then the JR Joban Line (Ueno-Tokyo Line) through to Tokyo Station, about 40–45 minutes. This avoids the long underground walk from Otemachi. It is weekday rush hour, so use the lifts. Carry only overnight bags, because the big suitcases are forwarded to Kyoto by Yamato.", "Travel"],
-      ["9:20–9:50 AM", "Find the highway bus terminal", "The JR Bus Expressway Bus Terminal is on the Yaesu south side. Reviewers say it is hard to find, so arrive 30 minutes early with the Klook voucher on your phone.", "Early arrival"],
-      ["9:50–11:50 AM", "Highway bus to Kawaguchiko", "Bus 0115-01, about 2 hours, 6 adults, one Klook order (ref FSS898620). Seats 2A–2D and 3C–3D. Suitcases go in the lower hold. Traffic can add time, so keep the baby feed ready.", "Booked"],
-      ["11:50 AM–12:30 PM", "Lunch near the station", "The Lawson is right outside Kawaguchiko Station. Eat nearby, and ask the Airbnb host about early bag drop before check-in.", "Reset"],
-      ["12:30–1:15 PM", "Collect rental car", "Toyota Fujikawaguchiko Shop, a 7-minute walk from the station, open 8:00 AM to 8:00 PM. One-way plan: return it at the Toyota Mishima Shinkansen Ext. shop at 12:30 PM tomorrow. Take the brother's passport with a Narita landing stamp, International Driving Permit and Malaysian licence. W2 class, infant seat, no winter tyres. Reservation 99951151400, ¥36,190. Roslina is the renter and card holder, so she comes to the counter with her passport and card. Register the brother as the driver before signing, and add the Double Protection Package (¥1,650).", "Child seat required", [{ label: "Reserve Toyota car", url: "https://rent.toyota.co.jp/eng/reservation/index01.aspx" }, { label: "First-time rental guide", url: "https://rent.toyota.co.jp/eng/guide/" }]],
+      ["7:45 AM", "Check out & travel to Tokyo Station", "It is weekday rush hour, so use the lifts and leave plenty of time. Carry only overnight bags, because the big suitcases are forwarded to Kyoto by Yamato.", "Travel"],
+      ["9:20–9:50 AM", "Find the highway bus terminal", "The JR Bus Expressway Bus Terminal is on the Yaesu south side. Reviewers say it is hard to find, so arrive 30 minutes early with your ticket on your phone.", "Early arrival"],
+      ["9:50–11:50 AM", "Highway bus to Kawaguchiko", "About 2 hours with reserved seats. Bags go in the lower hold. Traffic can add time, so keep the baby feed ready.", "Book ahead"],
+      ["11:50 AM–12:30 PM", "Lunch near the station", "The Lawson is right outside Kawaguchiko Station. Eat nearby, and ask your host about early bag drop before check-in.", "Reset"],
+      ["12:30–1:15 PM", "Collect rental car", "Toyota Rent a Car Fujikawaguchiko Shop is a 7-minute walk from the station. A one-way rental to Mishima avoids backtracking. Every driver needs their passport, an International Driving Permit and their home licence, and must be registered at the counter before signing. Reserve an infant seat with the car, and consider the extra protection package.", "Child seat required", [{ label: "Reserve Toyota car", url: "https://rent.toyota.co.jp/eng/reservation/index01.aspx" }, { label: "First-time rental guide", url: "https://rent.toyota.co.jp/eng/guide/" }]],
       ["1:30–2:15 PM", "Lawson Kawaguchiko photo stop", "Use the official viewing area and respect barriers. If crowded, skip it—there are better lake views ahead.", "Quick stop"],
       ["2:30–4:00 PM", "Lake Kawaguchi & Oishi Park", "Flat lakeside paths, café, toilets and an easy Fuji view make this ideal for the first afternoon.", "Stroller-friendly"],
       ["4:00–4:45 PM", "The Park Café / warm drink", "Feed the baby and warm up before sunset temperatures drop.", "Warm-up"],
@@ -118,22 +112,22 @@ const days = [
     date: "Wed · 2 Dec",
     title: "Fuji morning, Kyoto evening",
     category: "fuji",
-    lede: "A slow morning, coffee and a quick Fuji photo at Lawson Kawaguchiko, drive the van to Mishima, return it by 12:30 and take Hikari 713 at 1:46 PM to Kyoto.",
+    lede: "A slow morning, coffee and a quick Fuji photo at Lawson Kawaguchiko, drive to Mishima, return the car by 12:30 and take the 1:46 PM Hikari to Kyoto.",
     events: [
-      ["Morning", "Sleep in, slow breakfast & pack", "Honcho Street and Chureito Pagoda are skipped: you already have your Fuji photos. Pack the overnight bags and load the car.", "Easy"],
-      ["9:15 AM", "Check out", "Checkout is by 10:00, so leaving at 9:15 is fine. Check that nothing is left behind.", "Checkout"],
-      ["9:30–9:50 AM", "Lawson Kawaguchiko: coffee & Fuji photo", "Grab a Lawson coffee (Machi Café) and take the Fuji-behind-Lawson photo from the pavement or designated spot. It is a customer car park and gets busy, so keep it quick and never stop on the road; Aidil can stay with the car.", "Quick stop"],
-      ["10:30 AM–12:00 PM", "Drive to Mishima", "Left Fuji at about 10:30. About 1 hr 15 min–1 hr 30 min. Insert the ETC card before leaving; tolls are paid at the return counter. Only Aidil drives. Refuel near the Toyota Mishima shop before returning.", "Drive"],
-      ["12:30 PM", "Return the van at Mishima", "Toyota Mishima Shinkansen Ext. shop, due back at 12:30 PM. Aim to return it by about 12:00 to keep a buffer for the 1:46 PM train. Allow time for inspection and repacking.", "Car return"],
-      ["12:30–1:30 PM", "Walk to Mishima Station & buffer", "The Toyota shop is on the Shinkansen (north) side, a few minutes from the station. Lunch is in Kyoto, so just grab snacks and drinks for the train (especially for the baby) and be at the platform by about 1:30.", "Buffer"],
-      ["1:46–3:37 PM", "Hikari 713 Mishima → Kyoto", "About 1 h 51 min. Reserved ordinary car, 6 adults, Klook order 5603694494 (RM 1,767.49), QR boarding. Car 13, seats 3A–3C and 4A–4C, reservation 2931. Platform 5.", "Booked", [{ label: "Check trains", url: "https://smart-ex.jp/en/" }]],
+      ["Morning", "Sleep in, slow breakfast & pack", "Honcho Street and Chureito Pagoda (about 400 steps, long queues) are optional; skip them if you already have your Fuji photos. Pack the overnight bags and load the car.", "Easy"],
+      ["9:15 AM", "Check out", "Checkout is usually by 10:00. Check that nothing is left behind.", "Checkout"],
+      ["9:30–9:50 AM", "Lawson Kawaguchiko: coffee & Fuji photo", "Grab a coffee and take the Fuji-behind-Lawson photo from the pavement or designated spot. It is a customer car park and gets busy, so keep it quick and never stop on the road; the driver can stay with the car.", "Quick stop"],
+      ["10:30 AM–12:00 PM", "Drive to Mishima", "About 1 hr 15 min–1 hr 30 min. Insert the ETC card before leaving; tolls are paid at the return counter. Check the weather and roads first; winter tyres are worth it in December. Refuel near the Toyota Mishima shop before returning.", "Drive"],
+      ["12:30 PM", "Return the car at Mishima", "Toyota Mishima Shinkansen Ext. shop. Aim to return it by about 12:00 to keep a buffer for the 1:46 PM train. Allow time for inspection and repacking.", "Car return"],
+      ["12:30–1:30 PM", "Walk to Mishima Station & buffer", "The Toyota shop is on the Shinkansen (north) side, a few minutes from the station. Lunch is in Kyoto, so grab snacks and drinks for the train and be at the platform by about 1:30.", "Buffer"],
+      ["1:46–3:37 PM", "Hikari Mishima → Kyoto", "About 1 h 51 min. Reserve seats in an ordinary car, and pick seats at the end of the car for the stroller and luggage space.", "Book ahead", [{ label: "Check trains", url: "https://smart-ex.jp/en/" }]],
       ["3:40–4:00 PM", "Zohor + Asar (jamak) at Kyoto Tower", "Asar ends at Maghrib (about 4:45 PM), so pray first. The Kyoto Tower prayer space is about 2 minutes on foot from the Central Exit, opposite the station. Pray Zohor then Asar together (jamak ta'khir).", "Prayer"],
-      ["4:00–5:00 PM", "Late lunch near Kyoto Station", "Halal options: Gyumon Kyoto Station (halal wagyu ramen & gyukatsu), 5W Kyoto Station (halal wagyu burgers, about 5–6 minutes on foot, Hachijo side), or Café Le Temps at Hotel Granvia, right at the Central Gate with certified halal menus (11 AM–11 PM), easiest with the suitcases. Reconfirm hours.", "Halal", [{ label: "Gyumon Kyoto Station", url: "https://autoreserve.com/en/restaurants/zetJB2rN9o7h5EJHMzry" }, { label: "5W Kyoto Station", url: "https://www.tablecheck.com/5wkyotostation" }]],
-      ["5:00–5:45 PM", "Kyoto Station → Kyoto Airbnb", "Light load today: only two suitcases and the stroller, because the rest is forwarded by Yamato. Host's recommended route: JR from Kyoto Station platform 2 or 3 one stop to Yamashina (山科), then the subway Tozai Line one stop to Misasagi (御陵). Take Exit 3 and the lift to the ground, turn left and walk straight about 10 minutes (Lawson by the station, a 7-Eleven after about 5 minutes, then a bamboo patch, then the house). The host says not to follow Google Maps for this walk. Or two taxis from the Kyoto Station rank (about 20 minutes, roughly ¥3,000–3,500 per car) if it is cold, raining or everyone is tired. Door code and Wi-Fi are in the host's House Guide PDF.", "Flexible"],
-      ["5:45 PM", "Kyoto check-in", "Check-in opens at 3:00 PM. The 8 Yamato suitcases arrive today with no time slot (the real 12-digit tracking numbers are on the customer copies of the shipping forms, not the 7-Eleven receipt); Steven's staff may receive them in the morning. If there is a missed-delivery slip (不在票), request redelivery for this evening.", "Check-in"],
-      ["7:00 PM", "Light dinner & early night", "After the late lunch, keep dinner light (snacks or takeaway). Pray Maghrib and Isyak together (jamak). Tomorrow starts at 6:45 AM for Fushimi Inari.", "Rest"]
+      ["4:00–5:00 PM", "Late lunch near Kyoto Station", "Halal options: Gyumon Kyoto Station (halal wagyu ramen & gyukatsu), 5W Kyoto Station (halal wagyu burgers, Hachijo side), or Café Le Temps at Hotel Granvia, right at the Central Gate with certified halal menus, easiest with suitcases. Reconfirm hours.", "Halal", [{ label: "Gyumon Kyoto Station", url: "https://autoreserve.com/en/restaurants/zetJB2rN9o7h5EJHMzry" }, { label: "5W Kyoto Station", url: "https://www.tablecheck.com/5wkyotostation" }]],
+      ["5:00–5:45 PM", "Kyoto Station → your stay", "Follow your host's route rather than Google Maps for the last walk, as hosts know the easiest entrance. Taxis from the Kyoto Station rank are worth it if it is cold, raining or everyone is tired.", "Flexible"],
+      ["5:45 PM", "Kyoto check-in", "If you forwarded luggage with Yamato and find a missed-delivery slip (不在票), request redelivery for this evening.", "Check-in"],
+      ["7:00 PM", "Light dinner & early night", "After the late lunch, keep dinner light. Pray Maghrib and Isyak together (jamak). Tomorrow starts early for the Bamboo Grove.", "Rest"]
     ],
-    tip: "Plan: one-way van to Mishima, then Hikari 713 at 1:46 PM. If the drive runs late, the next Hikari 717 leaves at 3:46 PM, and the Klook ticket is changeable. Fall back to the Fujikyu highway bus if the weather or roads look bad."
+    tip: "Plan: one-way car to Mishima, then the 1:46 PM Hikari. If the drive runs late, take the next Hikari; buy a changeable ticket. Fall back to the Fujikyu highway bus if the weather or roads look bad."
   },
   {
     number: "Day 07",
@@ -143,96 +137,91 @@ const days = [
     lede: "Bamboo Grove first while it is still quiet, Togetsukyo and halal lunch with a prayer room in Arashiyama, then Fushimi Inari's torii gates in the afternoon, and an evening walk through Higashiyama with halal dinner in Gion.",
     events: [
       ["Before 7:45 AM", "Subuh & breakfast", "Kyoto Subuh is about 5:30 AM. Pack the carrier, a feed and warm layers.", "Easy start"],
-      ["7:45–9:00 AM", "Train to Arashiyama", "On the day the Tozai Line was packed with the 8 AM commuter rush; it eases after Karasuma-Oike. Walk 10 minutes to Misasagi (Exit 3), subway Tozai Line straight to Nijo (二条), then the JR Sagano Line to Saga-Arashiyama (嵯峨嵐山), about 35–40 minutes, roughly ¥500 per adult on Suica. Lifts at Nijo.", "Train"],
-      ["9:12–9:50 AM", "Arashiyama Bamboo Grove (竹林の小径)", "Arrived 9:12, just ahead of the main crowds (from about 9:30–10:00). Go straight in and take photos at the far end towards Okochi Sanso, which is quieter; point the camera upward for people-free shots. The main path is paved. Optional: Okochi Sanso at the far end (about ¥1,000, includes matcha and a sweet) is much calmer.", "Bamboo"],
-      ["10:00–11:00 AM", "Togetsukyo Bridge, riverside & matcha", "Autumn leaves may still be out. Coffee and matcha: % Arabica Kyoto Arashiyama by the river (famous latte, expect a short queue), and matcha lattes and matcha soft-serve along the main street towards the station. Drinks are usually fine; check sweets for ゼラチン and 洋酒. The riverside upstream is calmer than the bridge.", "Coffee & matcha"],
+      ["7:45–9:00 AM", "Train to Arashiyama", "Head for Saga-Arashiyama (嵯峨嵐山) on the JR Sagano Line, via Kyoto Station or Nijo. Expect packed subway trains in the 8 AM commuter rush.", "Train"],
+      ["9:00–9:50 AM", "Arashiyama Bamboo Grove (竹林の小径)", "Arrive by about 9:15, ahead of the main crowds (from about 9:30–10:00). Go straight in and take photos at the far end towards Okochi Sanso, which is quieter; point the camera upward for people-free shots. The main path is paved. Optional: Okochi Sanso (about ¥1,000, includes matcha and a sweet) is much calmer.", "Bamboo"],
+      ["10:00–11:00 AM", "Togetsukyo Bridge, riverside & matcha", "Coffee and matcha: % Arabica Kyoto Arashiyama by the river (expect a short queue), and matcha lattes and soft-serve along the main street. Drinks are usually fine; check sweets for ゼラチン and 洋酒. The riverside upstream is calmer than the bridge.", "Coffee & matcha"],
       ["11:00–11:20 AM", "Kimono Forest", "The colourful pillars at Randen Arashiyama station, a quick flat stop.", "Easy"],
-      ["11:30 AM–1:00 PM", "Lunch at Yoshiya Arashiyama & baby rest", "Halal-certified options plus a prayer room and wudu facilities: pray Zohor and Asar together (jamak). Take your time here: it is the baby's main rest and feed of the day. Reserve and reconfirm ahead.", "Halal + prayer"],
-      ["1:15–2:00 PM", "Train to Fushimi Inari", "JR Sagano Line from Saga-Arashiyama to Kyoto (about 15 minutes), then the JR Nara Line to Inari (稲荷), 2 stops (about 5 minutes), roughly ¥400 per adult. Inari Station is right in front of the shrine gate.", "Train"],
-      ["2:00–3:30 PM", "Fushimi Inari Taisha (伏見稲荷大社)", "Free. The lower gates are crowded in the afternoon, but it thins out quickly once you climb: walk the Senbon Torii and go as far as everyone likes (the Yotsutsuji viewpoint is about 30–40 minutes up). Steps all the way: carrier only, leave the stroller folded at the bottom. Light fades around 4:30. On the way back down, the shop street outside the gate sells matcha soft-serve and drinks.", "Torii gates"],
-      ["3:45–4:30 PM", "Home", "Walk to Keihan Fushimi-Inari Station, Keihan Main Line to Sanjo-Keihan, then the Tozai Line to Misasagi, about 35–40 minutes, roughly ¥500. Two taxis (about 20 minutes, roughly ¥2,500–3,000 each) if everyone is tired.", "Home"],
-      ["4:30–5:15 PM", "Rest", "Feed the baby and warm up. Pray Maghrib (about 4:45) at the house.", "Rest"],
-      ["5:15–5:30 PM", "Tozai Line to Higashiyama", "Misasagi to Higashiyama (東山), about 5 minutes, roughly ¥260.", "Subway"],
-      ["5:30–7:00 PM", "Higashiyama evening walk", "Calmer after the day crowds, with lanterns on. Route: Gion Shirakawa canal (白川), Hanami-koji (花見小路), Yasaka Shrine (八坂神社), the quiet stone lanes of Ishibe-koji and Nene-no-michi, then Yasaka Pagoda (八坂の塔) and Ninenzaka/Sannenzaka (二年坂・三年坂). Shops there close around 5–6 PM, but the streets are prettiest at dusk. Slopes and stone steps: carrier rather than stroller. Matcha stops: Starbucks Kyoto Ninenzaka Yasaka Chaya, in a 100-year-old townhouse with tatami rooms (matcha latte), and Gion Tsujiri for matcha soft-serve and parfaits. Check closing times; drinks are usually fine, check sweets for ゼラチン and 洋酒.", "Old Kyoto & matcha"],
-      ["7:00–8:00 PM", "Dinner at Halal Wagyu Ramen Shinjuku-tei Gion", "Halal-certified with a prayer room and wudu area: pray Isyak there (or Maghrib + Isyak together if you did not pray at home). Reserve on TableCheck and reconfirm hours.", "Halal + prayer", [{ label: "Shinjuku-tei Gion booking", url: "https://www.tablecheck.com/shinjukutei-gionkyoto" }]],
-      ["8:00–8:30 PM", "Home & pack for Osaka", "Keihan Line from Gion-Shijo one stop to Sanjo-Keihan, then the Tozai Line to Misasagi; or two taxis (about 15 minutes). Pack tonight: taxis to JR Yamashina leave at 9:30 tomorrow.", "Home"]
+      ["11:30 AM–1:00 PM", "Lunch at Yoshiya Arashiyama & baby rest", "Halal-certified options plus a prayer room and wudu facilities: pray Zohor and Asar together (jamak). Take your time: it is the baby's main rest and feed of the day. Reserve and reconfirm ahead.", "Halal + prayer"],
+      ["1:15–2:00 PM", "Train to Fushimi Inari", "JR Sagano Line from Saga-Arashiyama to Kyoto (about 15 minutes), then the JR Nara Line to Inari (稲荷), 2 stops. Inari Station is right in front of the shrine gate.", "Train"],
+      ["2:00–3:30 PM", "Fushimi Inari Taisha (伏見稲荷大社)", "Free. The lower gates are crowded in the afternoon, but it thins out quickly once you climb: walk the Senbon Torii and go as far as everyone likes (the Yotsutsuji viewpoint is about 30–40 minutes up). Steps all the way: carrier only. Light fades around 4:30.", "Torii gates"],
+      ["3:45–5:15 PM", "Back to your stay & rest", "Feed the baby and warm up. Pray Maghrib (about 4:45). Take taxis if everyone is tired.", "Rest"],
+      ["5:30–7:00 PM", "Higashiyama evening walk", "Calmer after the day crowds, with lanterns on. Route: Gion Shirakawa canal (白川), Hanami-koji (花見小路), Yasaka Shrine (八坂神社), the stone lanes of Ishibe-koji and Nene-no-michi, then Yasaka Pagoda (八坂の塔) and Ninenzaka/Sannenzaka (二年坂・三年坂). Shops close around 5–6 PM, but the streets are prettiest at dusk. Slopes and steps: carrier rather than stroller. Matcha stops: Starbucks Kyoto Ninenzaka Yasaka Chaya in a 100-year-old townhouse, and Gion Tsujiri.", "Old Kyoto & matcha"],
+      ["7:00–8:00 PM", "Dinner at Halal Wagyu Ramen Shinjuku-tei Gion", "Halal-certified with a prayer room and wudu area: pray Isyak there. Reserve on TableCheck and reconfirm hours.", "Halal + prayer", [{ label: "Shinjuku-tei Gion booking", url: "https://www.tablecheck.com/shinjukutei-gionkyoto" }]],
+      ["8:00–8:30 PM", "Home & pack for Osaka", "Keihan Line or taxis back. Pack tonight for tomorrow's move.", "Home"]
     ],
-    tip: "Order chosen for crowds: the Bamboo Grove is best early, while at Fushimi Inari you escape the crowds by climbing. No rental car needed today; every leg is a short train ride."
+    tip: "Order chosen for crowds: the Bamboo Grove is best early, while at Fushimi Inari you escape the crowds by climbing. No car needed today; every leg is a short train ride."
   },
   {
     number: "Day 08",
     date: "Fri · 4 Dec",
     title: "Kyoto to Osaka",
     category: "transit",
-    lede: "Uber to JR Yamashina, the Special Rapid straight to Osaka, taxis to the Airbnb and an early luggage drop at 12:00, then halal lunch, an easy afternoon and check-in at 4 PM.",
+    lede: "A short train to Osaka, an early luggage drop if your host allows it, halal lunch, then the Shinsaibashi arcade and Dotonbori before check-in.",
     events: [
-      ["8:00 AM", "Slow breakfast & final pack", "Repack feeds, nappies and one change of clothes in the day bag. Leave the Kyoto annex tidy and follow the host's check-out instructions for the key.", "Easy start"],
-      ["9:30 AM", "Check out & Uber to JR Yamashina", "Uber booked for 9:30 (after the morning commuter rush) from the house to JR Yamashina Station. Remember the parcel: the Kyoto host is sending the item we left behind to the Osaka Airbnb.", "Taxi"],
-      ["~10:00 AM", "JR Special Rapid Yamashina → Osaka", "新快速 towards 大阪, stayed on one stop past Shin-Osaka to JR Osaka Station (cheaper taxis from there). Arrived early.", "Train"],
-      ["~11:30 AM–12:00 PM", "Taxis Osaka Station → Osaka Airbnb", "From the South Exit (南口) or Sakurabashi taxi ranks. Show drivers 大阪市大正区泉尾1-18-25. About 15–20 minutes, roughly ¥2,500–3,000 per car.", "Taxi"],
-      ["12:00 PM", "Drop the luggage at the Airbnb", "Early luggage drop at 12:00; full check-in is from 4:00 PM. Keep passports, valuables and baby essentials with you.", "Luggage"],
-      ["12:30–2:00 PM", "Lunch at Halal Ramen Naniwaya, Zohor + Asar (jamak)", "2-7-22 Nishi-Shinsaibashi (Amerikamura area), certified halal ramen plus a wagyu yakiniku rice bowl, with a prayer space for customers. Weekday lunch is about 12:00–15:00. Metro from Taisho to Shinsaibashi, about 10 minutes, then a short walk.", "Halal + prayer"],
-      ["2:00–3:00 PM", "Shinsaibashi-suji (心斎橋筋)", "The covered shopping arcade (rain-proof): UNIQLO, GU, sneaker shops, drugstores and Don Quijote. Bring passports for tax-free.", "Shopping"],
-      ["3:00–4:15 PM", "Walk west to Orange Street (立花通り, Horie)", "About 10–15 minutes on foot, passing through Amerikamura. Calm boutiques, select and sneaker shops, vintage, furniture and cafés; Horie Park nearby for a baby break. Look for jackets, trousers or a bag rather than more tees.", "Boutiques"],
-      ["4:30 PM", "Osaka check-in", "Metro from Nishi-Ohashi (西大橋) 2 stops to Taisho (大正), about 5 minutes, or a short taxi. Lockbox code from Tatsu. Feed the baby and rest.", "Check-in"],
-      ["6:30 PM", "Simple dinner & early night", "Easy food near the Airbnb. Pray Maghrib + Isyak together (jamak).", "Rest"]
+      ["8:00 AM", "Slow breakfast & final pack", "Repack feeds, nappies and one change of clothes in the day bag. Follow your host's check-out instructions for the key.", "Easy start"],
+      ["9:30 AM", "Check out & taxi to the station", "Leave after the morning commuter rush. Book a taxi or Uber ahead for a group with luggage.", "Taxi"],
+      ["~10:00 AM", "JR Special Rapid to Osaka", "新快速 towards 大阪, about 30–40 minutes, no reservation; tap in with Suica. Ride to JR Osaka Station rather than Shin-Osaka for an easier taxi on to most parts of the city.", "Train"],
+      ["~11:30 AM", "Taxis to your Osaka stay", "From the South Exit (南口) taxi rank. Show drivers the address in Japanese (keep it in the Cards page).", "Taxi"],
+      ["12:00 PM", "Drop the luggage", "Many hosts allow an early bag drop before the 3–4 PM check-in; ask a few days ahead. Keep passports, valuables and baby essentials with you.", "Luggage"],
+      ["12:30–2:00 PM", "Lunch at Halal Ramen Naniwaya, Zohor + Asar (jamak)", "2-7-22 Nishi-Shinsaibashi (Amerikamura area), certified halal ramen plus a wagyu yakiniku rice bowl, with a prayer space for customers. Weekday lunch is about 12:00–15:00.", "Halal + prayer"],
+      ["2:00–3:30 PM", "Shinsaibashi-suji (心斎橋筋)", "The covered arcade, about 600 m and rain-proof. Walk it south at an easy pace with breaks. Bring passports if you plan tax-free purchases.", "Arcade"],
+      ["3:30–4:15 PM", "Dotonbori", "The canal, the Glico sign and the neon at the south end of the arcade. Crowded and loud: use the carrier, and agree a meeting point in case you get separated.", "Sight"],
+      ["4:30 PM", "Osaka check-in", "If your stay uses a lockbox, message the host for the code before arriving. Feed the baby and rest.", "Check-in"],
+      ["6:30 PM", "Simple dinner & early night", "Easy food near your stay. Pray Maghrib + Isyak together (jamak).", "Rest"]
     ],
-    tip: "Parcel from Kyoto: ask for delivery on Sat 5 Dec, 19:00–21:00 (cash on delivery) to 大阪市大正区泉尾1-18-25, host phone 06-7220-3598. It must arrive before you leave at 5 AM on 7 Dec."
+    tip: "Check-out and check-in are several hours apart, so the luggage plan is the whole day. Sort it with both hosts before leaving Kyoto."
   },
   {
     number: "Day 09",
     date: "Sat · 5 Dec",
     title: "Osaka Castle & Umeda",
     category: "osaka",
-    lede: "An easier day after walking 10 km+ on Friday (Shinsaibashi, Amerikamura, Horie, Dotonbori and Hard Rock are done): Osaka Castle in the morning, then indoor Umeda with lifts everywhere, and home by 7 PM for the Kyoto parcel.",
+    lede: "An easier day: Osaka Castle in the morning, then indoor Umeda with lifts everywhere, and home early.",
     events: [
       ["9:00 AM", "Sleep in & slow breakfast", "Rest legs after yesterday.", "Easy start"],
-      ["10:30 AM", "JR Loop Line to Osakajokoen", "From Taisho (大正) via Tennoji to Osakajokoen (大阪城公園), about 20–25 minutes on Suica.", "Train"],
+      ["10:30 AM", "JR Loop Line to Osakajokoen", "Get off at Osakajokoen (大阪城公園) on Suica. Check the lift.", "Train"],
       ["11:00 AM–12:30 PM", "Osaka Castle", "Walk the grounds and the great stone walls to the main keep. Going inside (museum and top-floor view) is about ¥600 and usually queues, so optional. Paths are long but stroller-friendly; take a taxi between gates if legs are tired.", "Main sight"],
       ["12:45–1:00 PM", "JR Loop Line to Osaka Station (Umeda)", "About 10 minutes.", "Train"],
       ["1:00–2:15 PM", "Halal lunch, Zohor + Asar (jamak)", "Pick a halal restaurant with prayer space in Umeda on Halal Gourmet Japan and reconfirm hours.", "Halal + prayer"],
-      ["2:15–4:30 PM", "Umeda, indoors", "Nintendo Osaka and Pokémon Center (Daimaru Umeda), plus Grand Front, LUCUA or Hankyu if anyone has energy. Lifts everywhere; plan sit-down breaks.", "Indoor"],
-      ["5:00 PM", "Home", "JR Loop Line Osaka → Taisho, about 11 minutes. Pray Maghrib (about 4:45) at home or in Umeda.", "Train"],
-      ["7:00–9:00 PM", "Receive the Kyoto parcel", "The item left in Kyoto arrives 19:00–21:00, cash on delivery: keep cash ready. Easy dinner, Maghrib + Isyak (jamak).", "Parcel"]
+      ["2:15–4:30 PM", "Umeda, indoors", "Nintendo Osaka and Pokémon Center (Daimaru Umeda 13F), plus Grand Front Osaka, LUCUA or Hankyu if anyone has energy. Lifts everywhere; plan sit-down breaks.", "Indoor"],
+      ["5:00 PM", "Home", "Pray Maghrib (about 4:45) in Umeda or at your stay. Easy dinner, Maghrib + Isyak (jamak).", "Train"]
     ],
     tip: "If everyone is still tired, skip Umeda and come home after the castle."
   },
   {
     number: "Day 10",
     date: "Sun · 6 Dec",
-    title: "Umeda & packing",
+    title: "Aquarium & packing",
     category: "osaka",
-    lede: "Last full day, and tomorrow's cars come at 5 AM. Umeda for the Yonex showroom and Nintendo Osaka, then home early to pack.",
+    lede: "Last full day, and tomorrow starts around 5 AM. One easy indoor outing, then home early to pack.",
     events: [
-      ["9:00 AM", "Slow breakfast", "Last full day.", "Easy start"],
-      ["~10:30 AM", "JR Loop Line to Osaka Station (Umeda)", "From Taisho (大正), about 11 minutes on Suica.", "Train"],
-      ["11:00 AM–12:15 PM", "YONEX OSAKA SHOWROOM", "Grand Front Osaka South Building B1, just north of Osaka Station. Yonex's largest showroom: racquets, shoes, apparel and accessories; staff speak English. Stick to the RM 100 (about ¥3,400) rule unless it is something you really want; grips, socks, towels and shuttles fit the budget.", "Shopping"],
-      ["12:30–1:30 PM", "Halal lunch, Zohor + Asar (jamak)", "Pick a halal restaurant with prayer space in Umeda on Halal Gourmet Japan and reconfirm hours.", "Halal + prayer"],
-      ["1:30–2:30 PM", "Nintendo Osaka", "Daimaru Umeda 13F (South Gate Building, directly on Osaka Station). Pokémon Center Osaka is on the same floor. Small Osaka or Nintendo goods fit the budget.", "Shopping"],
-      ["2:45 PM", "Home", "JR Loop Line Osaka → Taisho, about 11 minutes.", "Train"],
-      ["3:00–8:30 PM", "Pack & set out clothes", "Pack all 10 suitcases (5 per car). Keep passports, tax-free receipts, feeds, nappies and one change of clothes in the cabin bag; charge phones. Keep WhatsApp on: the drivers message before 11 PM. Easy dinner, Maghrib + Isyak (jamak). Be asleep by 9:00 PM.", "Departure prep"]
+      ["9:00 AM", "Slow breakfast", "Last full day. Decide from sleep and weather.", "Easy start"],
+      ["10:00 AM–12:30 PM", "Osaka Aquarium Kaiyukan", "One of the world's largest aquariums, at Osakako Station (Chuo Line). Indoor, dim and calm, with ramps and lifts throughout, so it suits a stroller and a baby. Buy timed tickets online to skip the queue.", "Indoor"],
+      ["12:30–1:30 PM", "Halal lunch, Zohor + Asar (jamak)", "Check Halal Gourmet Japan for options near Osakako or back in the city, and reconfirm hours.", "Halal + prayer"],
+      ["2:00 PM", "Home", "Or pick a favourite from the Places list if everyone still has energy.", "Train"],
+      ["3:00–8:30 PM", "Pack & set out clothes", "Pack everything tonight. Keep passports, tax-free receipts, feeds, nappies and one change of clothes in the cabin bag, and charge phones. Keep your messaging app on for the transfer driver. Easy dinner, Maghrib + Isyak (jamak). Be asleep by 9:00 PM.", "Departure prep"]
     ],
-    tip: "Klook transfer RJX060731: 5:00 AM pickup, 2 cars. If the drivers have not messaged by about 10 PM, contact the operator on +81 90-8780-9888 or Klook."
+    tip: "Book the early-morning transfer or taxis to Shin-Osaka a day or two ahead, and confirm the night before. A private transfer with a commercial (green-plate) vehicle fits a larger group with luggage."
   },
   {
     number: "Day 11",
     date: "Mon · 7 Dec",
     title: "Osaka to Tokyo to home",
     category: "transit",
-    lede: "Taxi to Shin-Osaka, the 6:33 AM Nozomi to Tokyo, the 10:03 Narita Express, then the 1:50 PM flight to Shanghai, an overnight connection and MU8591 at 00:10, landing at KLIA at 6:00 AM on 8 Dec. Both trains are booked on Klook, and you reach Narita at about 10:54 AM.",
+    lede: "Early transfer to Shin-Osaka, a Nozomi to Tokyo, the Narita Express, then an early-afternoon flight. Reserve both trains ahead, and you reach Narita before 11 AM.",
     events: [
-      ["4:15 AM", "Wake up", "Feed the baby, dress and do a last check of the Airbnb. Checkout is before 10:00, so leaving early is fine; follow the host's key and lockbox instructions.", "Early start"],
-      ["5:00 AM", "Klook private transfer to Shin-Osaka", "Booked on Klook, order RJX060731: 2 private cars (Group of 1–6 each, RM 611.58 total), Osaka City to Shin-Osaka Station, pickup 5:00 AM. Confirmed by Klook with the operator: Car 1 takes 3 adults + the baby on a lap (green-plate commercial vehicle, so no child seat needed), 5 suitcases and the stroller; Car 2 takes 3 adults and 5 suitcases. Drivers message on WhatsApp before 11 PM on 6 Dec, so keep WhatsApp on that evening. Operator +81 90-8780-9888. About 20–25 minutes, so at Shin-Osaka by about 5:25–5:30. Take everything, since the next bag drop is at Narita.", "Booked"],
-      ["5:30–6:20 AM", "Subuh prayer at Shin-Osaka", "Osaka Subuh begins at about 5:25 AM, after you leave the Airbnb. Pray at Shin-Osaka Station in a quiet corner with a portable mat, then head to the Shinkansen gates by about 6:15.", "Prayer"],
-      ["6:33–8:57 AM", "Shinkansen Nozomi 68 Shin-Osaka → Tokyo", "Booked on Klook: reserved ordinary car, 6 adults, Car 4 seats 5A–C and 6A–C, QR-code boarding. About 2 h 24 min. Feed the baby on the train.", "Booked"],
-      ["9:00–10:03 AM", "Tokyo Station → Narita Express 15", "You have about 66 minutes. Use the lifts to the Narita Express platform. Your Klook slips may need a QR scan at a JR East machine for the basic fare ticket, so follow the voucher's how-to-use notes and allow 10 minutes. Board car 10 at 10:03: seats 1-A to 1-D, 2-C and 2-D.", "Booked"],
-      ["10:54–11:15 AM", "Narita check-in & bag drop", "The train reaches Narita Terminal 2-3 at 10:54. MU524 departs Narita Terminal 2 at 1:50 PM per your booking. Ask for bags tagged through to KUL and for both boarding passes (MU524 and MU8591). Do the tax-free departure steps first if you bought tax-free goods.", "Check-in"],
+      ["4:15 AM", "Wake up", "Feed the baby, dress and do a last check of the room. Follow your host's key and lockbox instructions.", "Early start"],
+      ["5:00 AM", "Transfer to Shin-Osaka", "Pre-booked private transfer or taxis, about 20–25 minutes. Take everything, since the next bag drop is at Narita.", "Book ahead"],
+      ["5:30–6:20 AM", "Subuh prayer at Shin-Osaka", "Osaka Subuh begins at about 5:25 AM. Pray at Shin-Osaka Station in a quiet corner with a portable mat, then head to the Shinkansen gates by about 6:15.", "Prayer"],
+      ["6:33–8:57 AM", "Nozomi Shin-Osaka → Tokyo", "Reserved ordinary-car seats, about 2 h 24 min. Feed the baby on the train.", "Book ahead"],
+      ["9:00–10:03 AM", "Tokyo Station → Narita Express", "About an hour to transfer. Use the lifts to the Narita Express platform. Some online tickets need exchanging at a JR East machine, so allow 10 minutes.", "Book ahead"],
+      ["10:54–11:15 AM", "Narita check-in & bag drop", "The train reaches Narita Terminal 2 before 11 AM, leaving plenty of time for an early-afternoon flight. Ask for bags tagged through to your final airport and for all boarding passes. Do the tax-free departure steps first if you bought tax-free goods.", "Check-in"],
       ["11:15 AM–12:45 PM", "Zohor + Asar (jamak), feed & nappy", "Use the airport prayer room after bag drop. Tokyo Zohor is about 11:30 AM, so pray Zohor then Asar together (jamak taqdim) before boarding.", "Prayer + reset"],
-      ["1:50–4:30 PM", "Flight Tokyo → Shanghai", "Lands at 4:30 PM Shanghai time. Asar is already done with the jamak, so just rest and feed the baby.", "Flight"],
-      ["4:30 PM–12:10 AM", "Shanghai transit (about 7 h 40 min)", "Rescheduled: the old 45-minute connection is gone. Stay airside in Pudong T1 international transfer if your bags are tagged through and you hold both boarding passes. If not, use the transfer desk; Shanghai Airlines check-in (economy counters H01–H13, J01–J13, L01–L26, M15–M22) closes at 23:20. Find a quiet spot near the gate for the baby, eat dinner, and pray Maghrib + Isyak together (jamak) at about 5:00–6:30 PM.", "Long layover"],
-      ["12:10–6:00 AM (8 Dec)", "Flight MU8591 Shanghai → KLIA", "MU8591, operated by Shanghai Airlines as FM863. Departs Pudong T1 at 00:10 on Tue 8 Dec and lands at KLIA T1 at 6:00 AM. Pray Subuh at the KLIA surau after landing, before sunrise at about 7:10.", "Flight"]
+      ["1:50–4:30 PM", "Flight Tokyo → Shanghai", "Asar is already done with the jamak, so just rest and feed the baby.", "Flight"],
+      ["Evening", "Shanghai transit", "Avoid very short connections with a baby; aim for at least 90 minutes. On a long layover, stay airside if bags are tagged through, find a quiet spot near the gate, and pray Maghrib + Isyak together (jamak).", "Transit"],
+      ["Overnight", "Flight Shanghai → KLIA", "Pray Subuh at the KLIA surau after landing if it is still before sunrise.", "Flight"]
     ],
-    tip: "If the Shinkansen runs late, the Narita Express is the next thing to slip. A later Narita Express usually leaves about 30 minutes after, and would still get you to Narita by about 11:30. Ask Narita check-in to tag bags through to KLIA and to print the MU8591 boarding pass too."
+    tip: "If the Shinkansen runs late, the Narita Express is the next thing to slip. A later Narita Express usually leaves about 30 minutes after. Ask Narita check-in to tag bags through to your final airport."
   }
 ];
 
@@ -241,15 +230,15 @@ const photo = id => `https://unsplash.com/photos/${id}/download?force=true&w=120
 const dayImages = [
   { id: "5tQvtADmmyg", alt: "Interior architecture at Kuala Lumpur International Airport", label: "KLIA · the journey begins" },
   { id: "8Tlrh8aPFw0", alt: "Shinjuku streets illuminated at night", label: "Shinjuku · first night" },
-  { id: "DcklCt6hau8", alt: "Ginza avenue with pedestrians and city traffic", label: "Ginza · shopping day" },
-  null,
+  { id: "DcklCt6hau8", alt: "Ginza avenue with pedestrians and city traffic", label: "Ginza · a gentle day" },
+  { id: "Fy3OG2l2KwE", alt: "Visitors walking through the Sensoji temple grounds", label: "Asakusa · Sensoji" },
   { id: "keRAW9X0OlM", alt: "Shibuya Crossing illuminated by signs at night", label: "Shibuya · city lights" },
   { id: "J_7o0_1S-PM", alt: "Mount Fuji reflected in Lake Kawaguchi", label: "Kawaguchiko · Fuji arrival" },
-  { id: "EylXr_kvBFU", alt: "Chureito Pagoda with Mount Fuji in the distance", label: "Fujiyoshida · early Fuji views" },
+  { id: "EylXr_kvBFU", alt: "Chureito Pagoda with Mount Fuji in the distance", label: "Fujiyoshida · Fuji views" },
   { id: "HmNssAygTlw", alt: "Path beneath tall bamboo in Arashiyama", label: "Arashiyama · bamboo and river" },
-  { id: "Qiw63GpWN6w", alt: "Traditional wooden buildings along a quiet Kyoto street", label: "Kyoto · last morning" },
+  { id: "Qiw63GpWN6w", alt: "Traditional wooden buildings along a quiet Kyoto street", label: "Kyoto · to Osaka" },
   { id: "hM6BYCsEFkA", alt: "White walls and ornate roofs of Osaka Castle", label: "Osaka · castle park" },
-  { id: "QXcQ99G1PSw", alt: "Neon signs reflected in the Dotonbori canal at night", label: "Osaka · a spare day" },
+  { id: "QXcQ99G1PSw", alt: "Neon signs reflected in the Dotonbori canal at night", label: "Osaka · last full day" },
   { id: "7diobitpahY", alt: "Airport departure board displaying flight information", label: "Departure day · journey home" }
 ];
 
@@ -263,8 +252,8 @@ const places = [
     alt: "Ginza avenue with pedestrians and city traffic",
     time: "3–6 hours",
     access: "Excellent with stroller",
-    summary: "Wide pavements, flagship shops, cafés and department-store baby rooms make this the easiest shopping district for the group.",
-    note: "Best match: Day 02. Add Dover Street Market Ginza at 6-9-5 Ginza for multi-brand streetwear, then use Matsuya or another department store as the reset base."
+    summary: "Wide pavements, flagship stores, cafés and department-store baby rooms make this the easiest central district to explore with a stroller.",
+    note: "Best match: Day 02. Use Matsuya or another department store as the reset base for feeds and prayer."
   },
   {
     id: "sensoji",
@@ -276,7 +265,7 @@ const places = [
     time: "2–3 hours",
     access: "Stroller; carrier in crowds",
     summary: "Temple courtyards, Nakamise shopping street and atmospheric side lanes offer the strongest old-Tokyo experience on the route.",
-    note: "Not in the plan. Add it on a spare Tokyo day, after lunch, and stay for dusk if everyone is comfortable."
+    note: "Best match: Day 03 after lunch. Stay for dusk, when the temple is lit up and quieter."
   },
   {
     id: "shibuya",
@@ -291,28 +280,16 @@ const places = [
     note: "Best match: Day 04. Shibuya Sky closes its outdoor deck in poor weather."
   },
   {
-    id: "streetwear-loop",
-    name: "Shibuya streetwear loop",
-    region: "tokyo",
-    kinds: ["planned", "rain"],
-    image: "umxLHwRtAfQ",
-    alt: "Busy fashion and shopping street in Harajuku",
-    time: "2–3 hours",
-    access: "Compact shops; expect queues",
-    summary: "Start at Kith Tokyo in Miyashita Park, then walk through Jinnan for Stüssy Shibuya and Supreme Shibuya before finishing at BAPE Shibuya.",
-    note: "Addresses: Kith, 6-20-10 Jingumae; Stüssy, 1-14-5 Jinnan; Supreme, 1-18-2 Jinnan; BAPE, 13-17 Udagawacho. For another half-day, add Palace Tokyo plus Supreme and Stüssy Harajuku."
-  },
-  {
     id: "meiji",
     name: "Meiji Jingu and Harajuku",
     region: "tokyo",
-    kinds: ["spare"],
+    kinds: ["planned"],
     image: "uw2g-yJTvIU",
     alt: "Traditional wooden architecture at Meiji Jingu",
     time: "2–3 hours",
     access: "Long gravel approach",
     summary: "A calm forest shrine beside energetic Harajuku. Visit the shrine first, then decide whether the shopping streets feel manageable.",
-    note: "Good spare-time choice near Shibuya. A carrier is smoother than a stroller on gravel."
+    note: "Best match: Day 04 morning, before Shibuya. A carrier is smoother than a stroller on gravel."
   },
   {
     id: "skytree",
@@ -402,25 +379,25 @@ const places = [
     id: "fushimi",
     name: "Fushimi Inari",
     region: "kyoto",
-    kinds: ["spare"],
+    kinds: ["planned"],
     image: "HmqChFEBNXc",
     alt: "Path through orange torii gates at Fushimi Inari",
     time: "1.5–3 hours",
     access: "Carrier beyond lower shrine",
     summary: "Walk only the lower torii-gate loop for the signature atmosphere; there is no need to climb the full mountain.",
-    note: "Strong Day 07 option before 8 AM or late afternoon, or a quick early stop before leaving Kyoto on Day 08. Avoid the midday crowd."
+    note: "Best match: Day 07 afternoon. The crowds thin out quickly once you start climbing."
   },
   {
     id: "gion",
     name: "Gion and Hanamikoji",
     region: "kyoto",
-    kinds: ["spare"],
+    kinds: ["planned"],
     image: "Qiw63GpWN6w",
     alt: "Traditional wooden buildings along a quiet Kyoto street",
     time: "1–2 hours",
     access: "Mostly flat streets",
     summary: "Traditional streets are most atmospheric around late afternoon, especially when combined with the Shirakawa canal rather than a rushed attraction list.",
-    note: "Respect private property and no-photo signs. Do not photograph geiko or maiko without permission."
+    note: "Best match: Day 07 evening walk. Respect private property and no-photo signs. Do not photograph geiko or maiko without permission."
   },
   {
     id: "kiyomizu",
@@ -462,7 +439,7 @@ const places = [
     id: "osaka-castle",
     name: "Osaka Castle Park",
     region: "osaka",
-    kinds: ["spare"],
+    kinds: ["planned"],
     image: "hM6BYCsEFkA",
     alt: "White walls and ornate roofs of Osaka Castle",
     time: "2–3 hours",
@@ -474,13 +451,13 @@ const places = [
     id: "dotonbori",
     name: "Dotonbori and Namba",
     region: "osaka",
-    kinds: ["spare"],
+    kinds: ["planned"],
     image: "QXcQ99G1PSw",
     alt: "Neon signs reflected in the Dotonbori canal at night",
     time: "2–3 hours",
     access: "Flat but very crowded",
     summary: "The canal, signs and surrounding streets deliver classic Osaka energy, best seen before the late-evening crowds build.",
-    note: "Best match: Day 09 or 10 around dusk. Use the carrier and confirm a halal meal beforehand."
+    note: "Best match: Day 08 afternoon, at the south end of Shinsaibashi-suji. Use the carrier and confirm a halal meal beforehand."
   },
   {
     id: "nara-park",
@@ -509,28 +486,24 @@ const places = [
 ];
 
 const checklist = [
-  "Complete Visit Japan Web and save the arrival QR code",
-  "Set up the eSIM, offline maps and digital Suica",
+  "Complete Visit Japan Web for every traveller and save each QR code offline on two devices",
+  "Set up an eSIM, offline maps and a digital Suica",
   "Prepare an arrival cash buffer and coin pouch",
-  "Message the Narita van operator (Klook UYX696452) to arrange a rear-facing baby seat for the 7-month-old, and ask where the driver meets you",
-  "Book the Tokyo Station to Kawaguchiko highway bus on Klook for 1 Dec (about 9:50 AM, 6 adults)",
+  "Book the airport transfer and ask in writing for a rear-facing baby seat and the meeting point",
+  "Book the Tokyo Station to Kawaguchiko highway bus (sales usually open about a month ahead)",
+  "Book a one-way rental car with an infant seat, and get an International Driving Permit for each driver",
+  "Reserve the Shinkansen and Narita Express seats",
   "Book Shibuya Sky timed entry",
-  "Choose priority streetwear stores and check release-day rules",
-  "Reserve Gyumon Ginza (Mon 30 Nov) and Yoshiya Arashiyama (Thu 3 Dec lunch) and Shinjuku-tei Gion Kyoto (Thu 3 Dec dinner, optional)",
-  "Confirm Airbnb luggage storage, cot and Yamato acceptance",
-  "Check the Klook emails for the 7 Dec Nozomi 68 and Narita Express 15 vouchers, and save every QR code offline",
+  "Reserve Gyumon Ginza, Yoshiya Arashiyama and Shinjuku-tei Gion",
+  "Confirm luggage storage, early bag drop, a cot and Yamato acceptance with each stay",
+  "Check whether an infant counts towards each stay's guest limit",
+  "Make sure the infant's ticket name matches the passport exactly",
+  "Avoid flight connections shorter than about 90 minutes with a baby",
+  "Check transit and arrival-card rules for any connecting airport",
   "Pack carrier, compact stroller, rain cover, tissues and hand towel",
   "Check prayer times, weather, market status and restaurant hours",
-  "Return rescheduled to MU8591 (FM863), Shanghai 00:10 → KLIA 6:00 AM on 8 Dec: arrange the KLIA pickup for about 7:00 AM on 8 Dec and pack an overnight transit kit for the baby",
-  "Confirm the infant's ticket name matches her passport (the name-change request was cancelled)",
-  "Confirm the infant does not count towards the 6-guest limit at the Tokyo and Kyoto Airbnbs",
-  "Decide on any Airbnb changes before the cancellation deadlines: Tokyo 20 Nov, Fuji 24 Nov, Kyoto 25 Nov, Osaka 27 Nov",
-  "Save all 7 Visit Japan Web QR codes offline (one per traveller) on two devices",
-  "Check the Shanghai arrival-card rule for airside transit on the China NIA site",
-  "7 Dec Shin-Osaka transfer confirmed (Klook RJX060731, 2 cars, 5:00 AM, 5 suitcases each, stroller in Car 1, baby on lap): watch WhatsApp for the drivers before 11 PM on 6 Dec; tell Tatsu no taxis are needed",
-  "Book the 4 Dec taxis from the Kyoto Airbnb to JR Yamashina for about 9:30 AM (same group, luggage and infant seat); use the Osaka Station taxi rank on arrival",
-  "Ask the Osaka host (Tatsu) to confirm early luggage drop-off on 4 Dec at about 11:15 AM",
-  "Message the Fuji, Tokyo and Kyoto hosts about van parking and Yamato forwarding of the big suitcases"
+  "Book early-morning taxis a day or two ahead and confirm the night before",
+  "Keep each stay's address in Japanese on the Cards page for taxi drivers"
 ];
 
 const esc = t => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;");
@@ -683,7 +656,7 @@ placesRoot.addEventListener("click", event => {
 
 applyPlaceFilters();
 
-const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Bamboo+Inari", "To Osaka", "Castle+Umeda", "Umeda", "Home"];
+const dayShort = ["KLIA", "Tokyo", "Ginza", "Flea+Asakusa", "Harajuku", "Fuji", "To Kyoto", "Bamboo+Inari", "To Osaka", "Castle+Umeda", "Aquarium", "Home"];
 const dayRail = document.querySelector("[data-day-rail]");
 const dayCount = document.querySelector("[data-day-count]");
 const dayPrev = document.querySelector("[data-day-prev]");

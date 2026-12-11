@@ -1,7 +1,7 @@
 {
   "name": "Japan, Slowly",
   "short_name": "Japan Slowly",
-  "description": "A relaxed, baby-friendly Japan family itinerary for Tokyo, Mount Fuji and Kyoto.",
+  "description": "A relaxed, baby-friendly Japan itinerary for Tokyo, Mount Fuji, Kyoto and Osaka.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
